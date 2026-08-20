@@ -1,0 +1,70 @@
+﻿
+==== SetRGBLevel(Int32,Int32,Int32) ====
+  0000 ldstr "Runtime exception"
+  0005 newobj Exception::.ctor
+  000A throw 
+
+==== SetRGBColor(Int32,Int32,Int32) ====
+  0000 ldstr "Runtime exception"
+  0005 newobj Exception::.ctor
+  000A throw 
+
+==== SetBrightness_EC(UInt32,Boolean) ====
+  0000 ldstr "Runtime exception"
+  0005 newobj Exception::.ctor
+  000A throw 
+
+==== StartRainbowMode() ====
+  0000 ldstr "Runtime exception"
+  0005 newobj Exception::.ctor
+  000A throw 
+
+==== StopRainbowMode() ====
+  0000 ldstr "Runtime exception"
+  0005 newobj Exception::.ctor
+  000A throw 
+
+==== StartBreathingMode(Int32) ====
+  0000 ldstr "Runtime exception"
+  0005 newobj Exception::.ctor
+  000A throw 
+
+==== StopBreathingMode() ====
+  0000 ldstr "Runtime exception"
+  0005 newobj Exception::.ctor
+  000A throw 
+
+==== WriteECRAM(UInt16,UInt64,String) ====
+  0000 ldstr "Runtime exception"
+  0005 newobj Exception::.ctor
+  000A throw 
+
+==== ReadECRAM(UInt16,UInt64&) ====
+  0000 ldstr "Runtime exception"
+  0005 newobj Exception::.ctor
+  000A throw 
+
+==== SetColorMode(SAVE_EC_LIGHTING_EFFECT_DATA) ====
+  0000 ldstr "Runtime exception"
+  0005 newobj Exception::.ctor
+  000A throw 
+
+==== Translate_EC_EffectIndex(RGBKB_Effect) ====
+  0000 ldstr "Runtime exception"
+  0005 newobj Exception::.ctor
+  000A throw 
+
+==== RGBValueToLevel(Int32,String,Int32,Int32) ====
+  0000 ldstr "Runtime exception"
+  0005 newobj Exception::.ctor
+  000A throw 
+
+==== RunEffct(Byte,Byte) ====
+  0000 ldstr "Runtime exception"
+  0005 newobj Exception::.ctor
+  000A throw 
+
+==== SetPowerDisable_EC(Boolean) ====
+  0000 ldstr "Runtime exception"
+  0005 newobj Exception::.ctor
+  000A throw 

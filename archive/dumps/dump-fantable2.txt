@@ -1,0 +1,35 @@
+
+====================================================================================================
+MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.GetEcFanTable
+  token=0x06001a08  signature=MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.GetEcFanTable(MyControlCenter.MyFan.FanTable.CustomizeTable ByRef)
+  native=0x7fff40f89e30  hotSize=1405  codeBytes=1407
+  direct calls to EC transports: 8
+-- end MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.GetEcFanTable (321 instructions) --
+
+====================================================================================================
+MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.SetEcFanTable_Gpu
+  token=0x06001a0b  signature=MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.SetEcFanTable_Gpu(MyControlCenter.MyFan.FanTable.CustomizeTable)
+  native=0x7fff40f8aba0  hotSize=614  codeBytes=615
+  direct calls to EC transports: 4
+-- end MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.SetEcFanTable_Gpu (150 instructions) --
+
+====================================================================================================
+MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.IsReadyToRead
+  token=0x06001a12  signature=MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.IsReadyToRead()
+  native=0x7fff40f97c50  hotSize=279  codeBytes=279
+  direct calls to EC transports: 2
+0x7fff40f97cce: mov r8d,0F5Dh    [EC 0xf5d]
+0x7fff40f97d2f: mov r8d,0F5Eh    [EC 0xf5e]
+-- end MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.IsReadyToRead (74 instructions) --
+
+====================================================================================================
+MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.RefreshDefaultFanTable
+  token=0x06001a13  signature=MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.RefreshDefaultFanTable(MyControlCenter.MyFan.FanTable.CustomizeTable ByRef, Byte)
+  native=0x7fff40f97d80  hotSize=608  codeBytes=609
+  direct calls to EC transports: 3
+0x7fff40f97df4: mov r8d,0F5Fh    [EC 0xf5f]
+0x7fff40f97e5d: mov r8d,0F5Dh    [EC 0xf5d]
+0x7fff40f97ecc: mov r8d,0F5Eh    [EC 0xf5e]
+-- end MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.RefreshDefaultFanTable (144 instructions) --
+
+-- selected 4 method(s) --

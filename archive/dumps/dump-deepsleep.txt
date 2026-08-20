@@ -1,0 +1,38 @@
+
+====================================================================================================
+MyControlCenter.CustomizeCtrl+<>c.<SetDeepSleepAsync>b__40_0
+  token=0x06000c9e  signature=MyControlCenter.CustomizeCtrl+<>c.<SetDeepSleepAsync>b__40_0()
+  native=0x7fff40c55200  hotSize=229  codeBytes=231
+-- end MyControlCenter.CustomizeCtrl+<>c.<SetDeepSleepAsync>b__40_0 (50 instructions) --
+
+====================================================================================================
+MyControlCenter.CustomizeCtrl+<SetDeepSleepAsync>d__40.MoveNext
+  token=0x06000ca5  signature=MyControlCenter.CustomizeCtrl+<SetDeepSleepAsync>d__40.MoveNext()
+  native=0xffffffffffffffff  hotSize=6  codeBytes=0
+  (no native code captured)
+
+====================================================================================================
+MyControlCenter.CustomizeCtrl+<SetDeepSleepAsync>d__40.MoveNext
+  token=0x06000ca5  signature=MyControlCenter.CustomizeCtrl+<SetDeepSleepAsync>d__40.MoveNext()
+  native=0x7fff40c56000  hotSize=526  codeBytes=528
+-- end MyControlCenter.CustomizeCtrl+<SetDeepSleepAsync>d__40.MoveNext (131 instructions) --
+
+====================================================================================================
+MyControlCenter.MySettingManager+<>c__DisplayClass97_0.<SetDeepSleepTime>b__0
+  token=0x06001223  signature=MyControlCenter.MySettingManager+<>c__DisplayClass97_0.<SetDeepSleepTime>b__0()
+  native=0x7fff40dd1f60  hotSize=1017  codeBytes=1017
+-- end MyControlCenter.MySettingManager+<>c__DisplayClass97_0.<SetDeepSleepTime>b__0 (216 instructions) --
+
+====================================================================================================
+MyControlCenter.MySettingManager+<SetDeepSleepTime>d__97.MoveNext
+  token=0x06001234  signature=MyControlCenter.MySettingManager+<SetDeepSleepTime>d__97.MoveNext()
+  native=0xffffffffffffffff  hotSize=6  codeBytes=0
+  (no native code captured)
+
+====================================================================================================
+MyControlCenter.MySettingManager+<SetDeepSleepTime>d__97.MoveNext
+  token=0x06001234  signature=MyControlCenter.MySettingManager+<SetDeepSleepTime>d__97.MoveNext()
+  native=0x7fff40de48c0  hotSize=581  codeBytes=582
+-- end MyControlCenter.MySettingManager+<SetDeepSleepTime>d__97.MoveNext (155 instructions) --
+
+-- selected 6 method(s) --

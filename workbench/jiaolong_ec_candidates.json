@@ -1,0 +1,1713 @@
+{
+  "machine": {
+    "product": "JIAOLONG Series",
+    "board": "JIAOLONG Series-X6DR55xx-B2",
+    "family": "DRR",
+    "bios": "N.1.40MRO56",
+    "ec_firmware": "1.46",
+    "project_id": 26,
+    "project_id_hex": "0x1A",
+    "keyboard_id": 1,
+    "keyboard_solution": "SingleZone/EC",
+    "cpu": "AMD Ryzen 7 8840HX",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU"
+  },
+  "source_catalog": "gcu_ec_write_sites.json",
+  "source_facts": "jiaolong-machine-facts.json",
+  "safety": "Static candidate report only; no GCUService method invoked and no EC/ACPI write performed.",
+  "selection": {
+    "selected_fan_manager": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML",
+    "basis": [
+      "ProjectID=0x1A / non-commercial path",
+      "RamFan1p5Support=1",
+      "CustomizeTarget=56, which falls through the recovered MyFanCtrl constructor branch to CML",
+      "IsAMDPlatform=1 and IsNvGpu=1"
+    ],
+    "not_proof_of_execution": "Use a same-process Frida capture and GcuRuntimeMap --capture to promote a method to runtime-confirmed."
+  },
+  "known_machine_values": {
+    "0x07A7": 145,
+    "0x07A8": 145,
+    "0x07A9": 174,
+    "0x0743": 0,
+    "0x0744": 50,
+    "0x07E8": 16,
+    "0x078C": 128,
+    "0x07A6": 41
+  },
+  "registry_support": {
+    "CustomizeTarget": 56,
+    "BridgeType": 0,
+    "ProjectID": 26,
+    "IsAMDPlatform": 1,
+    "IsNvGpu": 1,
+    "RamFan1p5Support": 1,
+    "FanSettingsSupport": 1,
+    "TurboModeSupport": 1,
+    "IsTurboSubModeSupport": 1,
+    "FanBoostBtnSupport": 1,
+    "AcRecoverySwitchSupport": 1,
+    "AcRecoverySwitchBiosSupport": 0,
+    "IsSmartBalanceSupport": 0,
+    "iGPUModeOnlySupport": 1,
+    "DGPUDirectConnectionSupport": 1,
+    "KeyboardSupport": 1,
+    "RGBLightbarSupport": 0,
+    "LightbarSupport": 0
+  },
+  "address_notes": {
+    "0x0706": "custom-mode selector candidate",
+    "0x0726": "AC recovery bit 0x08",
+    "0x0743": "GPU configurable-TGP/Dynamic-Boost control candidate",
+    "0x0744": "GPU configurable-TGP target/offset candidate",
+    "0x0745": "GPU Dynamic Boost total-processing-power target candidate",
+    "0x0746": "GPU Dynamic Boost maximum TGP candidate",
+    "0x0751": "fan mode/FanBoost; Linux verified",
+    "0x0767": "RGB commit and shutdown USB power bit 0x10",
+    "0x0769": "keyboard RGB red level",
+    "0x076A": "keyboard RGB green level",
+    "0x076B": "keyboard RGB blue level",
+    "0x0783": "shared Intel/other PL1 candidate; do not use for this AMD path",
+    "0x0784": "shared Intel/other PL2 candidate; do not use for this AMD path",
+    "0x0785": "shared Intel/other PL4 candidate; do not use for this AMD path",
+    "0x078C": "keyboard brightness/power; Linux path dynamically verified in Windows",
+    "0x07A5": "power LED/overboost status candidate",
+    "0x07A6": "battery health mode bits 0x30; Windows verified",
+    "0x07A7": "AMD SPL observation",
+    "0x07A8": "AMD sPPT observation",
+    "0x07A9": "AMD fPPT observation",
+    "0x07C5": "Whisper/safety/keyboard preparation shared candidate",
+    "0x07D0": "internal battery threshold candidate; not user free limit",
+    "0x07E8": "platform mode raw observation"
+  },
+  "selected_feature_count": 74,
+  "comparison_feature_count": 60,
+  "selected_features": {
+    "GCUService.MyFan.Overclocking.GpuFeatures.SetGpuConfigurableTGPTarget": {
+      "token": "0x06000bdd",
+      "signature": "GCUService.MyFan.Overclocking.GpuFeatures.SetGpuConfigurableTGPTarget(Int32, Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0744"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "GCUService.MyFan.Overclocking.GpuFeatures.SetGpuConfigurableTgpFunCtrlEnable": {
+      "token": "0x06000bdc",
+      "signature": "GCUService.MyFan.Overclocking.GpuFeatures.SetGpuConfigurableTgpFunCtrlEnable(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0743"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "GCUService.MyFan.Overclocking.GpuFeatures.SetGpuDynamicBoostEnable": {
+      "token": "0x06000bdf",
+      "signature": "GCUService.MyFan.Overclocking.GpuFeatures.SetGpuDynamicBoostEnable(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0743"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "GCUService.MyFan.Overclocking.GpuFeatures.SetGpuDynamicBoostFunCtrlEnable": {
+      "token": "0x06000bde",
+      "signature": "GCUService.MyFan.Overclocking.GpuFeatures.SetGpuDynamicBoostFunCtrlEnable(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0743"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "GCUService.MyFan.Overclocking.GpuFeatures.SetGpuDynamicBoostMaxinumTGP": {
+      "token": "0x06000be1",
+      "signature": "GCUService.MyFan.Overclocking.GpuFeatures.SetGpuDynamicBoostMaxinumTGP(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0746"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "GCUService.MyFan.Overclocking.GpuFeatures.SetGpuDynamicBoostTotalProcessingPowerTarget": {
+      "token": "0x06000be0",
+      "signature": "GCUService.MyFan.Overclocking.GpuFeatures.SetGpuDynamicBoostTotalProcessingPowerTarget(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0745"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "GCUService.MyFan.Overclocking.GpuFeatures.SetGpuWhisperModeMainSwitch": {
+      "token": "0x06000be8",
+      "signature": "GCUService.MyFan.Overclocking.GpuFeatures.SetGpuWhisperModeMainSwitch(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07C5"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "GCUService.MyFan.Overclocking.GpuFeatures.SetSuperPerformance": {
+      "token": "0x06000be3",
+      "signature": "GCUService.MyFan.Overclocking.GpuFeatures.SetSuperPerformance(Boolean)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0728"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "GCUService.MyFan.Overclocking.GpuFeatures.SetWhisperModeStatusDisable": {
+      "token": "0x06000be9",
+      "signature": "GCUService.MyFan.Overclocking.GpuFeatures.SetWhisperModeStatusDisable()",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07C6"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "GCUService.MySystem.BatteryProtection2.SetBatteryChargingLimit_Down": {
+      "token": "0x06000a7c",
+      "signature": "GCUService.MySystem.BatteryProtection2.SetBatteryChargingLimit_Down(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07D0"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "GCUService.MySystem.BatteryProtection2.SetBatteryChargingLimit_Up": {
+      "token": "0x06000a7a",
+      "signature": "GCUService.MySystem.BatteryProtection2.SetBatteryChargingLimit_Up(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07B9"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "GCUService.MySystem.BatteryProtection2.SetHealthProtectionHigh": {
+      "token": "0x06000a76",
+      "signature": "GCUService.MySystem.BatteryProtection2.SetHealthProtectionHigh()",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07A6"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "GCUService.MySystem.BatteryProtection2.SetHealthProtectionLow": {
+      "token": "0x06000a78",
+      "signature": "GCUService.MySystem.BatteryProtection2.SetHealthProtectionLow()",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07A6"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "GCUService.MySystem.BatteryProtection2.SetHealthProtectionMiddle": {
+      "token": "0x06000a77",
+      "signature": "GCUService.MySystem.BatteryProtection2.SetHealthProtectionMiddle()",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07A6"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5.ClearSmartBalanceEnable": {
+      "token": "0x0600198c",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5.ClearSmartBalanceEnable()",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07AC"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5.Disable": {
+      "token": "0x0600196d",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5.Disable()",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07E8"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5.EnableOrDisableSmartBalance": {
+      "token": "0x0600198b",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5.EnableOrDisableSmartBalance(Int32)",
+      "callsites": 2,
+      "constant_addresses": [
+        "0x07AC"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetCpuTccOffset": {
+      "token": "0x060019b7",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetCpuTccOffset(Int32, Boolean)",
+      "callsites": 2,
+      "constant_addresses": [
+        "0x0786"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetCpuVrmCurrentLimit": {
+      "token": "0x060019b2",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetCpuVrmCurrentLimit(Int32, Int32)",
+      "callsites": 2,
+      "constant_addresses": [
+        "0x0753",
+        "0x0754"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetDefaultMode": {
+      "token": "0x0600196f",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetDefaultMode()",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07E8"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetFanBoost": {
+      "token": "0x060019b0",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetFanBoost(UInt32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0751"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetFanMode": {
+      "token": "0x060019ae",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetFanMode(UInt32)",
+      "callsites": 10,
+      "constant_addresses": [
+        "0x0726",
+        "0x0751",
+        "0x07E8"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetFanQuietModeEnable": {
+      "token": "0x060019bf",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetFanQuietModeEnable(Boolean)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07A5"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetFanSwitchSpeed": {
+      "token": "0x060019b8",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetFanSwitchSpeed(Int32, Boolean)",
+      "callsites": 2,
+      "constant_addresses": [
+        "0x0787"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetGPUdstate": {
+      "token": "0x060019b9",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetGPUdstate(UInt32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x078B"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetGPUdstateByGpuMode": {
+      "token": "0x060019ba",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetGPUdstateByGpuMode(UInt32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x078B"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetOverBoostByDynamicTemp": {
+      "token": "0x060019c3",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetOverBoostByDynamicTemp(Boolean)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07A6"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetOverBoostMode": {
+      "token": "0x060019c1",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetOverBoostMode(Boolean)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07A5"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetPL1Value": {
+      "token": "0x060019b3",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetPL1Value(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0783"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetPL2Value": {
+      "token": "0x060019b4",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetPL2Value(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0784"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetPL4Value": {
+      "token": "0x060019b5",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetPL4Value(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0785"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetPowerLedStatus": {
+      "token": "0x060019be",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetPowerLedStatus(UInt32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07A5"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetPowerStatus": {
+      "token": "0x060019c2",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SetPowerStatus(Boolean)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07A5"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SkipOfficeModeSafetyProtect": {
+      "token": "0x060019c9",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5.SkipOfficeModeSafetyProtect(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07C5"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5.UserSet_Cpu_Core_Offset_Extreme": {
+      "token": "0x06001987",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5.UserSet_Cpu_Core_Offset_Extreme(System.Object)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0728"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5.UserSet_Cpu_Core_Offset_Silent": {
+      "token": "0x06001988",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5.UserSet_Cpu_Core_Offset_Silent(System.Object)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0728"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.BALANCED_PROTECT_SetProtectMode": {
+      "token": "0x060018d6",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.BALANCED_PROTECT_SetProtectMode(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0726"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetCpuTccOffset": {
+      "token": "0x060018e5",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetCpuTccOffset(Int32, Boolean)",
+      "callsites": 2,
+      "constant_addresses": [
+        "0x0786"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetFanBoost": {
+      "token": "0x060018e0",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetFanBoost(UInt32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0751"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetFanMode": {
+      "token": "0x060018de",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetFanMode(UInt32)",
+      "callsites": 6,
+      "constant_addresses": [
+        "0x0751"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetFanQuietModeEnable": {
+      "token": "0x060018ed",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetFanQuietModeEnable(Boolean)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07A5"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetFanSwitchSpeed": {
+      "token": "0x060018e6",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetFanSwitchSpeed(Int32, Boolean)",
+      "callsites": 2,
+      "constant_addresses": [
+        "0x0787"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetGPUdstate": {
+      "token": "0x060018e7",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetGPUdstate(UInt32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x078B"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetGPUdstateByGpuMode": {
+      "token": "0x060018e8",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetGPUdstateByGpuMode(UInt32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x078B"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetGpuConfigurableTGP": {
+      "token": "0x060018f8",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetGpuConfigurableTGP(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0744"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetGpuDynamicBoostEnable": {
+      "token": "0x060018f7",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetGpuDynamicBoostEnable(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0743"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetGpuDynamicBoostMaxinumTGP": {
+      "token": "0x060018fa",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetGpuDynamicBoostMaxinumTGP(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0746"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetGpuDynamicBoostTotalProcessingPowerTarget": {
+      "token": "0x060018f9",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetGpuDynamicBoostTotalProcessingPowerTarget(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0745"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetGpuWhisperModeSwitch": {
+      "token": "0x060018f6",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetGpuWhisperModeSwitch(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07C5"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetOverBoostByDynamicTemp": {
+      "token": "0x060018f0",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetOverBoostByDynamicTemp(Boolean)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07A6"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetOverBoostMode": {
+      "token": "0x060018ee",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetOverBoostMode(Boolean)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07A5"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetPL1Value": {
+      "token": "0x060018e2",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetPL1Value(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0783"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetPL2Value": {
+      "token": "0x060018e3",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetPL2Value(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0784"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetPL4Value": {
+      "token": "0x060018e4",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetPL4Value(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0785"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetPowerLedStatus": {
+      "token": "0x060018ec",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetPowerLedStatus(UInt32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07A5"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetPowerStatus": {
+      "token": "0x060018ef",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SetPowerStatus(Boolean)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07A5"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SkipFanSafetyAbnormalProtection": {
+      "token": "0x060018f5",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML.SkipFanSafetyAbnormalProtection(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07C5"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyRgbKeyboard.SingleZone.SetBrightness_EC": {
+      "token": "0x06001735",
+      "signature": "MyControlCenter.MyRgbKeyboard.SingleZone.SetBrightness_EC(UInt32, Boolean)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x078C"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyRgbKeyboard.SingleZone.SetPowerDisable_EC": {
+      "token": "0x06001734",
+      "signature": "MyControlCenter.MyRgbKeyboard.SingleZone.SetPowerDisable_EC(Boolean)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x078C"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyRgbKeyboard.SingleZone.WriteECRAM": {
+      "token": "0x06001762",
+      "signature": "MyControlCenter.MyRgbKeyboard.SingleZone.WriteECRAM(UInt16, UInt64, System.String)",
+      "callsites": 1,
+      "constant_addresses": [],
+      "dynamic_address_sources": [
+        "ebx"
+      ],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MySettingManager.InitPowerLightEC": {
+      "token": "0x060011fc",
+      "signature": "MyControlCenter.MySettingManager.InitPowerLightEC(Boolean, Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07F8"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MySettingManager.LightBar_Trigger": {
+      "token": "0x060011c0",
+      "signature": "MyControlCenter.MySettingManager.LightBar_Trigger()",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0767"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MySettingManager.SetBatteryLogo": {
+      "token": "0x060011fb",
+      "signature": "MyControlCenter.MySettingManager.SetBatteryLogo(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07C5"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MySettingManager.SetCopilotKey": {
+      "token": "0x06001194",
+      "signature": "MyControlCenter.MySettingManager.SetCopilotKey(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0728"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MySettingManager.SetFnKey": {
+      "token": "0x060011c6",
+      "signature": "MyControlCenter.MySettingManager.SetFnKey(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x074E"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MySettingManager.TouchpadToggle_OFF": {
+      "token": "0x060011c5",
+      "signature": "MyControlCenter.MySettingManager.TouchpadToggle_OFF()",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07A6"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MySettingManager.TouchpadToggle_ON": {
+      "token": "0x060011c4",
+      "signature": "MyControlCenter.MySettingManager.TouchpadToggle_ON()",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07A6"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MySettingManager.USB_Charger_OFF": {
+      "token": "0x060011c3",
+      "signature": "MyControlCenter.MySettingManager.USB_Charger_OFF()",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0767"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MySettingManager.USB_Charger_ON": {
+      "token": "0x060011c2",
+      "signature": "MyControlCenter.MySettingManager.USB_Charger_ON()",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0767"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MySettingManager.Uninstall": {
+      "token": "0x060011f6",
+      "signature": "MyControlCenter.MySettingManager.Uninstall()",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0726"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MySettingManager.UserSetAcRecoverySwitch": {
+      "token": "0x06001198",
+      "signature": "MyControlCenter.MySettingManager.UserSetAcRecoverySwitch(Int32)",
+      "callsites": 2,
+      "constant_addresses": [
+        "0x0726"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MySettingManager.UserSetTouchPadLedStatus": {
+      "token": "0x06001185",
+      "signature": "MyControlCenter.MySettingManager.UserSetTouchPadLedStatus(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07A6"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MySettingManager.WinKeyLock_Trigger": {
+      "token": "0x060011bf",
+      "signature": "MyControlCenter.MySettingManager.WinKeyLock_Trigger()",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0767"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MySettingManager.Write_Support_BYTE": {
+      "token": "0x060011c8",
+      "signature": "MyControlCenter.MySettingManager.Write_Support_BYTE()",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0766"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    }
+  },
+  "comparison_features": {
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetCpuTccOffset": {
+      "token": "0x06001828",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetCpuTccOffset(Int32, Boolean)",
+      "callsites": 2,
+      "constant_addresses": [
+        "0x0786"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetFanBoost": {
+      "token": "0x06001823",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetFanBoost(UInt32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0751"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetFanMode": {
+      "token": "0x06001821",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetFanMode(UInt32)",
+      "callsites": 6,
+      "constant_addresses": [
+        "0x0751"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetFanQuietModeEnable": {
+      "token": "0x06001830",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetFanQuietModeEnable(Boolean)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07A5"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetFanSwitchSpeed": {
+      "token": "0x06001829",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetFanSwitchSpeed(Int32, Boolean)",
+      "callsites": 2,
+      "constant_addresses": [
+        "0x0787"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetGPUdstate": {
+      "token": "0x0600182a",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetGPUdstate(UInt32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x078B"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetGPUdstateByGpuMode": {
+      "token": "0x0600182b",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetGPUdstateByGpuMode(UInt32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x078B"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetGpuConfigurableTGP": {
+      "token": "0x0600183b",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetGpuConfigurableTGP(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0744"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetGpuDynamicBoostEnable": {
+      "token": "0x0600183a",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetGpuDynamicBoostEnable(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0743"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetGpuDynamicBoostMaxinumTGP": {
+      "token": "0x0600183d",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetGpuDynamicBoostMaxinumTGP(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0746"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetGpuDynamicBoostTotalProcessingPowerTarget": {
+      "token": "0x0600183c",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetGpuDynamicBoostTotalProcessingPowerTarget(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0745"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetGpuWhisperModeSwitch": {
+      "token": "0x06001839",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetGpuWhisperModeSwitch(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07C5"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetOverBoostByDynamicTemp": {
+      "token": "0x06001833",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetOverBoostByDynamicTemp(Boolean)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07A6"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetOverBoostMode": {
+      "token": "0x06001831",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetOverBoostMode(Boolean)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07A5"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetPL1Value": {
+      "token": "0x06001825",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetPL1Value(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0783"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetPL2Value": {
+      "token": "0x06001826",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetPL2Value(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0784"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetPL4Value": {
+      "token": "0x06001827",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetPL4Value(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0785"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetPowerLedStatus": {
+      "token": "0x0600182f",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetPowerLedStatus(UInt32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07A5"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetPowerStatus": {
+      "token": "0x06001832",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SetPowerStatus(Boolean)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07A5"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SkipFanSafetyAbnormalProtection": {
+      "token": "0x06001838",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML_NV.SkipFanSafetyAbnormalProtection(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07C5"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetCpuTccOffset": {
+      "token": "0x06001884",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetCpuTccOffset(Int32, Boolean)",
+      "callsites": 2,
+      "constant_addresses": [
+        "0x0786"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetFanBoost": {
+      "token": "0x0600187f",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetFanBoost(UInt32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0751"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetFanMode": {
+      "token": "0x0600187d",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetFanMode(UInt32)",
+      "callsites": 6,
+      "constant_addresses": [
+        "0x0751"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetFanQuietModeEnable": {
+      "token": "0x0600188c",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetFanQuietModeEnable(Boolean)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07A5"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetFanSwitchSpeed": {
+      "token": "0x06001885",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetFanSwitchSpeed(Int32, Boolean)",
+      "callsites": 2,
+      "constant_addresses": [
+        "0x0787"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetGPUdstate": {
+      "token": "0x06001886",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetGPUdstate(UInt32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x078B"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetGPUdstateByGpuMode": {
+      "token": "0x06001887",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetGPUdstateByGpuMode(UInt32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x078B"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetGpuConfigurableTGP": {
+      "token": "0x06001897",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetGpuConfigurableTGP(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0744"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetGpuDynamicBoostEnable": {
+      "token": "0x06001896",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetGpuDynamicBoostEnable(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0743"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetGpuDynamicBoostMaxinumTGP": {
+      "token": "0x06001899",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetGpuDynamicBoostMaxinumTGP(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0746"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetGpuDynamicBoostTotalProcessingPowerTarget": {
+      "token": "0x06001898",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetGpuDynamicBoostTotalProcessingPowerTarget(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0745"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetGpuWhisperModeSwitch": {
+      "token": "0x06001895",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetGpuWhisperModeSwitch(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07C5"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetOverBoostByDynamicTemp": {
+      "token": "0x0600188f",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetOverBoostByDynamicTemp(Boolean)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07A6"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetOverBoostMode": {
+      "token": "0x0600188d",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetOverBoostMode(Boolean)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07A5"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetPL1Value": {
+      "token": "0x06001881",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetPL1Value(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0783"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetPL2Value": {
+      "token": "0x06001882",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetPL2Value(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0784"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetPL4Value": {
+      "token": "0x06001883",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetPL4Value(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0785"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetPowerLedStatus": {
+      "token": "0x0600188b",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetPowerLedStatus(UInt32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07A5"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetPowerStatus": {
+      "token": "0x0600188e",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SetPowerStatus(Boolean)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07A5"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SkipFanSafetyAbnormalProtection": {
+      "token": "0x06001894",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_NV.SkipFanSafetyAbnormalProtection(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07C5"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetCpuTccOffset": {
+      "token": "0x0600193a",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetCpuTccOffset(Int32, Boolean)",
+      "callsites": 2,
+      "constant_addresses": [
+        "0x0786"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetFanBoost": {
+      "token": "0x06001935",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetFanBoost(UInt32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0751"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetFanMode": {
+      "token": "0x06001933",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetFanMode(UInt32)",
+      "callsites": 6,
+      "constant_addresses": [
+        "0x0751"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetFanQuietModeEnable": {
+      "token": "0x06001942",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetFanQuietModeEnable(Boolean)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07A5"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetFanSwitchSpeed": {
+      "token": "0x0600193b",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetFanSwitchSpeed(Int32, Boolean)",
+      "callsites": 2,
+      "constant_addresses": [
+        "0x0787"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetGPUdstate": {
+      "token": "0x0600193c",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetGPUdstate(UInt32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x078B"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetGPUdstateByGpuMode": {
+      "token": "0x0600193d",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetGPUdstateByGpuMode(UInt32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x078B"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetGpuConfigurableTGP": {
+      "token": "0x0600194d",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetGpuConfigurableTGP(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0744"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetGpuDynamicBoostEnable": {
+      "token": "0x0600194c",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetGpuDynamicBoostEnable(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0743"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetGpuDynamicBoostMaxinumTGP": {
+      "token": "0x0600194f",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetGpuDynamicBoostMaxinumTGP(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0746"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetGpuDynamicBoostTotalProcessingPowerTarget": {
+      "token": "0x0600194e",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetGpuDynamicBoostTotalProcessingPowerTarget(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0745"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetGpuWhisperModeSwitch": {
+      "token": "0x0600194b",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetGpuWhisperModeSwitch(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07C5"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetOverBoostByDynamicTemp": {
+      "token": "0x06001945",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetOverBoostByDynamicTemp(Boolean)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07A6"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetOverBoostMode": {
+      "token": "0x06001943",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetOverBoostMode(Boolean)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07A5"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetPL1Value": {
+      "token": "0x06001937",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetPL1Value(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0783"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetPL2Value": {
+      "token": "0x06001938",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetPL2Value(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0784"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetPL4Value": {
+      "token": "0x06001939",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetPL4Value(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x0785"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetPowerLedStatus": {
+      "token": "0x06001941",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetPowerLedStatus(UInt32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07A5"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetPowerStatus": {
+      "token": "0x06001944",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SetPowerStatus(Boolean)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07A5"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    },
+    "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SkipFanSafetyAbnormalProtection": {
+      "token": "0x0600194a",
+      "signature": "MyControlCenter.MyFan.MyFanManager_RamFan1p5_Normal.SkipFanSafetyAbnormalProtection(Int32)",
+      "callsites": 1,
+      "constant_addresses": [
+        "0x07C5"
+      ],
+      "dynamic_address_sources": [],
+      "transports": [
+        "MyECIO.MyEcCtrl.Write(System.String, UInt16, Byte)"
+      ]
+    }
+  },
+  "excluded_paths": {
+    "Intel": "CPU is AMD; Intel manager paths excluded.",
+    "QC": "Not selected by the recovered RamFan1p5 branch; retain only for comparison.",
+    "Normal": "CustomizeTarget 56 does not select Normal in the recovered branch.",
+    "CML_NV": "NVIDIA-specific sibling retained only as comparison; current branch selects CML.",
+    "free_battery_limit": "UI exposes three health presets; 0x07B9/0x07D0 remain internal candidates."
+  },
+  "next_runtime_capture": [
+    "Start the real GCUService and GCUBridge, then run Start-ControlCapture.ps1.",
+    "Mark one action at a time: mode-office, mode-performance, mode-turbo-weak, mode-turbo-medium, mode-turbo-strong, custom-profile.",
+    "Keep the full JSONL and the GCUService PID; do not restart the service before snapshot resolution.",
+    "Run GcuRuntimeMap with --pid that same GCUService PID and --capture the JSONL, then rebuild the catalog."
+  ]
+}

@@ -1,0 +1,17 @@
+D:\Mechrevo-RGB-Handoff\GcuMethodDump\obj\Release\net8.0\GcuMethodDump.csproj.AssemblyReference.cache
+D:\Mechrevo-RGB-Handoff\GcuMethodDump\obj\Release\net8.0\GcuMethodDump.GeneratedMSBuildEditorConfig.editorconfig
+D:\Mechrevo-RGB-Handoff\GcuMethodDump\obj\Release\net8.0\GcuMethodDump.AssemblyInfoInputs.cache
+D:\Mechrevo-RGB-Handoff\GcuMethodDump\obj\Release\net8.0\GcuMethodDump.AssemblyInfo.cs
+D:\Mechrevo-RGB-Handoff\GcuMethodDump\obj\Release\net8.0\GcuMethodDump.csproj.CoreCompileInputs.cache
+D:\Mechrevo-RGB-Handoff\GcuMethodDump\bin\Release\net8.0\GcuMethodDump.exe
+D:\Mechrevo-RGB-Handoff\GcuMethodDump\bin\Release\net8.0\GcuMethodDump.deps.json
+D:\Mechrevo-RGB-Handoff\GcuMethodDump\bin\Release\net8.0\GcuMethodDump.runtimeconfig.json
+D:\Mechrevo-RGB-Handoff\GcuMethodDump\bin\Release\net8.0\GcuMethodDump.dll
+D:\Mechrevo-RGB-Handoff\GcuMethodDump\bin\Release\net8.0\GcuMethodDump.pdb
+D:\Mechrevo-RGB-Handoff\GcuMethodDump\bin\Release\net8.0\Iced.dll
+D:\Mechrevo-RGB-Handoff\GcuMethodDump\obj\Release\net8.0\GcuMetho.36D5E2B2.Up2Date
+D:\Mechrevo-RGB-Handoff\GcuMethodDump\obj\Release\net8.0\GcuMethodDump.dll
+D:\Mechrevo-RGB-Handoff\GcuMethodDump\obj\Release\net8.0\refint\GcuMethodDump.dll
+D:\Mechrevo-RGB-Handoff\GcuMethodDump\obj\Release\net8.0\GcuMethodDump.pdb
+D:\Mechrevo-RGB-Handoff\GcuMethodDump\obj\Release\net8.0\GcuMethodDump.genruntimeconfig.cache
+D:\Mechrevo-RGB-Handoff\GcuMethodDump\obj\Release\net8.0\ref\GcuMethodDump.dll

@@ -1,0 +1,198 @@
+2026-08-16 18:23:21 013509 - MyFanManager_RamFan1p5 | MyFanManager_RamFan1p5 | this is ACTrue 
+2026-08-16 18:23:21 147315 - App | Application_Startup | ---------------2026-08-16_06-23-21_147--------------- 
+2026-08-16 18:23:21 148315 - App | Application_Startup | [Application_Startup] Start 
+2026-08-16 18:23:30 037916 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:23:30 071975 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:23:30 588259 - App | Application_Startup | cpugpuDTRunTimer_Elapsed Support 
+2026-08-16 18:23:30 909316 - MyEcCtrl | Set_APExistToEC | [Application_Startup] Set_APExistToEC APExist :True 
+2026-08-16 18:23:31 035494 - <>c__DisplayClass43_0 | Set_APExistToEC | Read APExist ECSpec.ADDR_AP_OEM_BYTE:1 
+2026-08-16 18:23:31 357184 - InternalMonitorHelper | GetInternalMonitorId | ####No internal monitor found in all paths 
+2026-08-16 18:23:31 358184 - InternalMonitorHelper | GetInternalPanelType | ####GetInternalMonitorId returned null, abort 
+2026-08-16 18:23:31 913644 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:23:31 978177 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:23:32 181705 - MySystemManager | cpugpuDTRunTimer_Elapsed | cpugpuDTRunTimer_Elapsed OFF 
+2026-08-16 18:23:33 235792 - CustomizeCtrl | FirstTimeSystrayApplication | [FirstTimeSystrayApplication] Process.StartC:\Program Files\WindowsApps\CCU.WinUI_5.56.60.20_x64__wrbgcf7aesyd8\Win32\SystrayComponent.exe 
+2026-08-16 18:23:37 553781 - App | StartUpTask | [StartUpTask] Enable RGBLightKeyboard  
+2026-08-16 18:23:37 553781 - App | StartUpTask | [StartUpTask] Enable MyFan 
+2026-08-16 18:23:37 554283 - App | StartUpTask | [FINISH] MyLIGHTBAR  
+2026-08-16 18:23:37 555286 - App | StartUpTask | [StartUpTask] Enable MySystem 
+2026-08-16 18:23:37 556289 - App | StartUpTask | [StartUpTask] Enable BatteryProtection2 
+2026-08-16 18:23:37 619919 - App | StartUpTask | [StartUpTask] Enable MySetting 
+2026-08-16 18:23:37 724574 - App | StartUpTask | [FINISH] MySystem  
+2026-08-16 18:23:38 737664 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-16 18:23:38 957499 - App | StartUpTask | [FINISH Enable RGBLightKeyboard  
+2026-08-16 18:23:39 113006 - MySettingManager | Init | BIOS Variable OemDisplayMode = 0x01 
+2026-08-16 18:23:39 190987 - MyEcCtrl | GetDBType | GetDBType: BD2, 23 
+2026-08-16 18:23:40 075652 - MyFanManager_RamFan1p5 | SetUserProfile | HWOCSetCoreMem TurboGPUOCOffset wrtireIII: 105 
+2026-08-16 18:23:40 312908 - MyFanManager_RamFan1p5 | HWOCSetCoreMem | HWOCSetCoreMem TurboGPUOCOffset wrtireI: 105 
+2026-08-16 18:23:40 375156 - MySettingManager | Init | [MySettingManager] [Init] GetFwVarsDoor: 1 
+2026-08-16 18:23:40 377160 - MySettingManager | IsSTPORKK | processorId : AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD 
+2026-08-16 18:23:40 378161 - MySettingManager | Init | Not STPORKK, execution has canceled. 
+2026-08-16 18:23:40 935693 - App | StartUpTask | [finish] myfan  
+2026-08-16 18:23:41 381610 - CustomizeCtrl | FirstTimeSystrayApplication | [FirstTimeSystrayApplication] Process.StartC:\Program Files\WindowsApps\CCU.WinUI_5.56.60.20_x64__wrbgcf7aesyd8\Win32\SystrayComponent.exe 
+2026-08-16 18:23:41 738784 - App | StartUpTask | [FINISH] MySETTING  
+2026-08-16 18:23:50 550968 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:23:50 726597 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:23:50 809471 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:23:51 498048 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:23:51 651374 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:23:51 760638 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:24:10 350273 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-16 18:24:10 896636 - MyFanManager_RamFan1p5 | SetUserProfile | HWOCSetCoreMem TurboGPUOCOffset wrtireIII: 105 
+2026-08-16 18:24:11 118720 - MyFanManager_RamFan1p5 | HWOCSetCoreMem | HWOCSetCoreMem TurboGPUOCOffset wrtireI: 105 
+2026-08-16 18:38:52 508589 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:38:52 702711 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:38:52 778651 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:38:52 997579 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:38:53 144718 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:38:53 205452 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:38:54 194815 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:38:54 340648 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:38:54 409601 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:39:08 229501 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:39:08 442765 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:39:08 526746 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:39:08 814373 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:39:08 979683 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:39:09 054548 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:39:38 451512 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:39:38 631184 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:39:38 729608 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:39:39 582406 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:39:39 690361 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:39:39 944810 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:39:39 951667 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:39:40 003863 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:39:40 059376 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:39:41 892149 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:39:42 097275 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:39:42 186887 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:39:43 361982 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:39:43 529418 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:39:43 599217 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:39:43 777802 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:39:43 902200 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:39:43 967985 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:39:59 399557 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:39:59 576590 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:39:59 663083 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:05 523752 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:41:05 704872 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:05 781943 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:06 008741 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:41:06 141333 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:06 214045 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:12 500752 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:41:12 659369 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:12 742286 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:17 171669 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:41:17 370498 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:17 459658 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:21 077432 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:41:21 289388 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:21 375488 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:27 016806 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:41:27 225637 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:27 306335 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:27 520618 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:41:27 669181 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:27 730581 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:29 264903 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:41:29 414920 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:29 500691 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:38 764237 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:41:38 964155 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:39 043239 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:39 236000 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:41:39 379298 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:39 438024 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:41 606135 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:41:41 791101 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:41 888978 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:43 247226 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:41:43 423838 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:43 527304 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:43 789003 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:41:43 947011 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:44 020304 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:44 240390 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:41:44 398606 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:44 470360 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:58 241074 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:41:58 399901 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:58 496638 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:58 728360 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:41:58 895276 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:58 961797 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:41:59 844890 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:41:59 983371 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:42:00 074206 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:42:04 773881 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:42:04 956112 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:42:05 038696 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:42:05 254543 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:42:05 387618 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:42:05 457767 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:42:24 399945 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:42:24 579915 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:42:24 690001 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:44:39 730403 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:44:39 908718 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:44:39 973490 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:44:43 379354 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:44:43 655481 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:44:43 761429 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:44:47 013417 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:44:47 270295 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:44:47 377380 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:44:47 659567 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:44:47 835736 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:44:47 925353 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:44:57 364853 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:44:57 939680 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:44:57 987967 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:45:01 576356 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:45:01 776677 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:45:01 841587 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:45:02 081474 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:45:02 227176 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:45:02 286817 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:45:03 379732 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:45:03 507493 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:45:03 576767 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:45:04 406476 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:45:04 553516 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:45:04 829949 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:45:04 859762 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:45:04 923674 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:45:04 965833 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:45:06 768876 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:45:07 031006 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:45:07 132938 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:45:23 785602 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:45:24 000606 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:45:24 091402 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:45:24 401183 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:45:24 594367 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:45:24 696217 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:45:30 741942 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:45:30 970733 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:45:31 046916 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:45:38 770905 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:45:38 965063 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:45:39 046526 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:45:39 297681 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:45:39 440165 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:45:39 516675 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:45:54 566938 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-16 18:45:54 762013 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 18:45:54 876972 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-16 19:06:44 022635 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-16 19:08:28 473706 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-16 19:47:45 148344 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-16 19:55:31 064236 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-16 20:05:53 043705 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-16 20:59:15 566332 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-16 21:15:24 925898 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-16 21:29:14 736334 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-16 21:30:39 848221 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 

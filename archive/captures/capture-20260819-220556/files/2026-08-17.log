@@ -1,0 +1,94 @@
+2026-08-17 01:44:11 490887 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 01:53:02 452697 - App | Application_Exit | [Application_Exit] 
+2026-08-17 01:53:02 454702 - App | Application_Exit | [ServiceLoadingReady 0] 
+2026-08-17 01:53:03 015969 - SQLiteDBHelper | CreateTableIfNotExists | [DB] Tables game_mode, game_config, game_profile created/verified. 
+2026-08-17 01:53:03 023188 - SQLiteDBHelper | Dispose | [DB] Connection disposed. 
+2026-08-17 17:52:08 828739 - MyFanManager_RamFan1p5 | MyFanManager_RamFan1p5 | this is ACTrue 
+2026-08-17 17:52:08 947316 - App | Application_Startup | ---------------2026-08-17_05-52-08_947--------------- 
+2026-08-17 17:52:09 490565 - App | Application_Startup | [Application_Startup] Start 
+2026-08-17 17:52:26 049228 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-17 17:52:26 114856 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-17 17:52:26 167512 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-17 17:52:26 577033 - App | Application_Startup | cpugpuDTRunTimer_Elapsed Support 
+2026-08-17 17:52:26 891793 - MyEcCtrl | Set_APExistToEC | [Application_Startup] Set_APExistToEC APExist :True 
+2026-08-17 17:52:27 017399 - <>c__DisplayClass43_0 | Set_APExistToEC | Read APExist ECSpec.ADDR_AP_OEM_BYTE:1 
+2026-08-17 17:52:27 278420 - InternalMonitorHelper | GetInternalPanelType | ####Internal monitor ID=BOE0D85 instance=5&1a13c66c&0&UID4352 
+2026-08-17 17:52:27 280420 - InternalMonitorHelper | GetInternalPanelType | ####GetInternalPanelType result=0 
+2026-08-17 17:52:27 838720 - GPUDeviceItem | SystemEvents_DisplaySettingsChanged | IsSystemEvent: True 
+2026-08-17 17:52:27 909738 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-17 17:52:27 944184 - GPUDeviceItem | LaunchVampireHunterD | LaunchVampireHunterD | parameter:  get 
+2026-08-17 17:52:28 113293 - MySystemManager | cpugpuDTRunTimer_Elapsed | cpugpuDTRunTimer_Elapsed OFF 
+2026-08-17 17:52:28 556807 - CustomizeCtrl | FirstTimeSystrayApplication | [FirstTimeSystrayApplication] Process.StartC:\Program Files\WindowsApps\CCU.WinUI_5.56.60.20_x64__wrbgcf7aesyd8\Win32\SystrayComponent.exe 
+2026-08-17 17:52:30 744732 - App | StartUpTask | [StartUpTask] Enable RGBLightKeyboard  
+2026-08-17 17:52:30 800167 - App | StartUpTask | [StartUpTask] Enable MySetting 
+2026-08-17 17:52:30 800167 - App | StartUpTask | [StartUpTask] Enable MySetting 
+2026-08-17 17:52:30 800167 - App | StartUpTask | [StartUpTask] Enable MySetting 
+2026-08-17 17:52:30 800167 - App | StartUpTask | [StartUpTask] Enable MySetting 
+2026-08-17 17:52:30 800167 - App | StartUpTask | [StartUpTask] Enable MySetting 
+2026-08-17 17:52:30 841266 - App | StartUpTask | [FINISH] MySystem  
+2026-08-17 17:52:31 900245 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 17:52:32 136132 - App | StartUpTask | [FINISH Enable RGBLightKeyboard  
+2026-08-17 17:52:32 339971 - MyEcCtrl | GetDBType | GetDBType: BD2, 23 
+2026-08-17 17:52:32 355033 - MySettingManager | Init | BIOS Variable OemDisplayMode = 0x01 
+2026-08-17 17:52:33 162174 - MyFanManager_RamFan1p5 | SetUserProfile | HWOCSetCoreMem TurboGPUOCOffset wrtireIII: 105 
+2026-08-17 17:52:33 358852 - MyFanManager_RamFan1p5 | HWOCSetCoreMem | HWOCSetCoreMem TurboGPUOCOffset wrtireI: 105 
+2026-08-17 17:52:33 408387 - MySettingManager | Init | [MySettingManager] [Init] GetFwVarsDoor: 1 
+2026-08-17 17:52:33 409386 - MySettingManager | IsSTPORKK | processorId : AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD 
+2026-08-17 17:52:33 410385 - MySettingManager | Init | Not STPORKK, execution has canceled. 
+2026-08-17 17:52:34 021110 - App | StartUpTask | [finish] myfan  
+2026-08-17 17:52:34 044673 - CustomizeCtrl | FirstTimeSystrayApplication | [FirstTimeSystrayApplication] Process.StartC:\Program Files\WindowsApps\CCU.WinUI_5.56.60.20_x64__wrbgcf7aesyd8\Win32\SystrayComponent.exe 
+2026-08-17 17:52:34 518368 - App | StartUpTask | [FINISH] MySETTING  
+2026-08-17 17:52:46 063654 - App | ModernStandbyChangedEventHandler | ModernStandby Off 
+2026-08-17 17:52:47 691154 - App | ModernStandbyChangedEventHandler | ModernStandby On 
+2026-08-17 17:52:48 130017 - MyEcCtrl | Set_APExistToEC | [Application_Startup] Set_APExistToEC APExist :True 
+2026-08-17 17:52:48 282751 -   <>c__DisplayClass43_0 | Set_APExistToEC | Read APExist ECSpec.ADDR_AP_OEM_BYTE:1 
+2026-08-17 17:52:49 094757 - MyEcCtrl | GetDBType | GetDBType: BD2, 23 
+2026-08-17 17:52:49 094757 - MyEcCtrl | GetDBType | GetDBType: BD2, 23 
+2026-08-17 17:52:49 861200 - MyFanManager_RamFan1p5 | SetUserProfile | HWOCSetCoreMem TurboGPUOCOffset wrtireIII: 105 
+2026-08-17 17:52:50 093237 - MyFanManager_RamFan1p5 | HWOCSetCoreMem | HWOCSetCoreMem TurboGPUOCOffset wrtireI: 105 
+2026-08-17 17:52:52 028507 - MySettingManager | Init | [MySettingManager] [Init] GetFwVarsDoor: 1 
+2026-08-17 17:52:52 028507 - MySettingManager | IsSTPORKK | processorId : AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD 
+2026-08-17 17:52:52 029507 - MySettingManager | Init | Not STPORKK, execution has canceled. 
+2026-08-17 17:52:52 865895 - CustomizeCtrl | FirstTimeSystrayApplication | [FirstTimeSystrayApplication] Process.StartC:\Program Files\WindowsApps\CCU.WinUI_5.56.60.20_x64__wrbgcf7aesyd8\Win32\SystrayComponent.exe 
+2026-08-17 17:52:53 025595 - MySettingCtrl | Resume | Resume sColorCalibrationSwitch1 
+2026-08-17 18:04:02 717649 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 18:13:57 298154 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 18:19:36 181223 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 19:16:27 431872 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 19:21:05 074819 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 19:35:18 109741 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 19:42:00 187199 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 19:46:58 566316 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 19:52:19 763742 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 19:57:26 358406 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 19:58:35 558557 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 20:03:03 931906 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 20:13:52 283826 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 20:19:56 395936 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 20:27:50 488178 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 20:29:27 256484 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 20:34:03 146441 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 20:43:37 124385 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 21:03:01 845109 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 21:06:06 127288 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 21:07:36 609000 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 21:17:54 324200 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 21:48:24 971643 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 21:53:41 137776 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 22:03:00 270272 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 22:16:18 343194 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 22:25:07 679130 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 22:26:31 501171 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 22:28:24 121560 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 22:34:01 687111 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 22:41:38 518185 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 22:48:52 772507 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 22:50:45 766680 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 22:54:10 058538 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 23:00:52 725869 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 23:08:38 608798 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 23:14:37 839765 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 23:20:30 520308 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 23:44:00 094212 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 23:51:46 509287 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 
+2026-08-17 23:54:12 903970 - SingleZone | SetBrightness_EC | ECSpec.ADDR_SINGLEKBL_ENABLE 0x78C : 16 

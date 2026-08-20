@@ -1,0 +1,1825 @@
+﻿2026-05-11 16:56:36.338   Log opened. (Time zone: UTC+08:00)
+2026-05-11 16:56:36.338   Setup version: Inno Setup version 6.3.3
+2026-05-11 16:56:36.338   Original Setup EXE: D:\Driver\Package\9.机械革命控制中心\ControlCenter_5.56.60.20_Mechrevo_GX.exe
+2026-05-11 16:56:36.338   Setup command line: /SL5="$7033E,50695771,845824,D:\Driver\Package\9.机械革命控制中心\ControlCenter_5.56.60.20_Mechrevo_GX.exe" /verysilent /norestart
+2026-05-11 16:56:36.338   Compatibility mode: Yes (Installer)
+2026-05-11 16:56:36.338   Windows version: 10.0.26200
+2026-05-11 16:56:36.338   Windows architecture: x64 (64-bit)
+2026-05-11 16:56:36.338   Machine types supported by system: x86 x64
+2026-05-11 16:56:36.338   User privileges: Administrative
+2026-05-11 16:56:36.338   Administrative install mode: Yes
+2026-05-11 16:56:36.338   Install mode root key: HKEY_LOCAL_MACHINE
+2026-05-11 16:56:36.338   64-bit install mode: Yes
+2026-05-11 16:56:36.338   Created protected temporary directory: C:\Users\ADMINI~1\AppData\Local\Temp\is-JCU7M.tmp
+2026-05-11 16:56:36.353   Extracting temporary file: C:\Users\ADMINI~1\AppData\Local\Temp\is-JCU7M.tmp\ConditionalInstaller.exe
+2026-05-11 16:56:38.211   Extracting temporary file: C:\Users\ADMINI~1\AppData\Local\Temp\is-JCU7M.tmp\Newtonsoft.Json.dll
+2026-05-11 16:56:38.764   Extracting temporary file: C:\Users\ADMINI~1\AppData\Local\Temp\is-JCU7M.tmp\UEFI_Firmware.dll
+2026-05-11 16:56:39.017   SilentUninstallApp | AppGuid : 3a929cb3-9424-42a0-9feb-0d843771fc55
+2026-05-11 16:56:39.017   SilentUninstallApp | Can not find uninstall command
+2026-05-11 16:56:39.017   InitializeSetup | OsdOnly = 0
+2026-05-11 16:56:39.239   Found 45 files to register with RestartManager.
+2026-05-11 16:56:39.239   Calling RestartManager's RmGetList.
+2026-05-11 16:56:39.239   RmGetList finished successfully.
+2026-05-11 16:56:39.239   RestartManager found no applications using one of our files.
+2026-05-11 16:56:40.285   Starting the installation process.
+2026-05-11 16:56:40.285   Creating directory: C:\Program Files\OEM
+2026-05-11 16:56:40.285   Creating directory: C:\Program Files\OEM\机械革命控制中心
+2026-05-11 16:56:40.285   Directory for uninstall files: C:\Program Files\OEM\机械革命控制中心
+2026-05-11 16:56:40.285   Creating new uninstall log: C:\Program Files\OEM\机械革命控制中心\unins000.dat
+2026-05-11 16:56:40.301   -- File entry --
+2026-05-11 16:56:40.301   Dest filename: C:\Program Files\OEM\机械革命控制中心\unins000.exe
+2026-05-11 16:56:40.301   Non-default bitness: 32-bit
+2026-05-11 16:56:40.317   Time stamp of our file: 2026-05-11 16:56:36.242
+2026-05-11 16:56:40.317   Installing the file.
+2026-05-11 16:56:40.317   Successfully installed the file.
+2026-05-11 16:56:40.317   -- File entry --
+2026-05-11 16:56:40.317   Dest filename: C:\Program Files\OEM\机械革命控制中心\logo\gamingcenter_STD.ico
+2026-05-11 16:56:40.317   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.317   Installing the file.
+2026-05-11 16:56:40.317   Creating directory: C:\Program Files\OEM\机械革命控制中心\logo
+2026-05-11 16:56:40.317   Successfully installed the file.
+2026-05-11 16:56:40.317   -- File entry --
+2026-05-11 16:56:40.317   Dest filename: C:\Program Files\OEM\机械革命控制中心\logo\Language\en-us.json
+2026-05-11 16:56:40.317   Time stamp of our file: 2026-04-30 19:31:14.000
+2026-05-11 16:56:40.317   Installing the file.
+2026-05-11 16:56:40.317   Creating directory: C:\Program Files\OEM\机械革命控制中心\logo\Language
+2026-05-11 16:56:40.317   Successfully installed the file.
+2026-05-11 16:56:40.317   -- File entry --
+2026-05-11 16:56:40.317   Dest filename: C:\Program Files\OEM\机械革命控制中心\logo\Language\zh-cn-ga.json
+2026-05-11 16:56:40.317   Time stamp of our file: 2026-04-22 11:13:44.000
+2026-05-11 16:56:40.317   Installing the file.
+2026-05-11 16:56:40.317   Successfully installed the file.
+2026-05-11 16:56:40.317   -- File entry --
+2026-05-11 16:56:40.317   Dest filename: C:\Program Files\OEM\机械革命控制中心\logo\Language\zh-cn.json
+2026-05-11 16:56:40.317   Time stamp of our file: 2026-04-30 19:31:14.000
+2026-05-11 16:56:40.317   Installing the file.
+2026-05-11 16:56:40.317   Successfully installed the file.
+2026-05-11 16:56:40.317   -- File entry --
+2026-05-11 16:56:40.317   Dest filename: C:\Program Files\OEM\机械革命控制中心\logo\TrayIcon\controlcenter_MR.ico
+2026-05-11 16:56:40.317   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.317   Installing the file.
+2026-05-11 16:56:40.317   Creating directory: C:\Program Files\OEM\机械革命控制中心\logo\TrayIcon
+2026-05-11 16:56:40.317   Successfully installed the file.
+2026-05-11 16:56:40.317   -- File entry --
+2026-05-11 16:56:40.317   Dest filename: C:\Program Files\OEM\机械革命控制中心\logo\TrayIcon\tray_icon_gaming_mode_MR.ico
+2026-05-11 16:56:40.317   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.317   Installing the file.
+2026-05-11 16:56:40.317   Successfully installed the file.
+2026-05-11 16:56:40.317   -- File entry --
+2026-05-11 16:56:40.317   Dest filename: C:\Program Files\OEM\机械革命控制中心\logo\TrayIcon\tray_icon_office_mode_MR.ico
+2026-05-11 16:56:40.317   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.317   Installing the file.
+2026-05-11 16:56:40.333   Successfully installed the file.
+2026-05-11 16:56:40.333   -- File entry --
+2026-05-11 16:56:40.333   Dest filename: C:\Program Files\OEM\机械革命控制中心\logo\TrayIcon\tray_icon_turbo_mode_MR.ico
+2026-05-11 16:56:40.333   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.333   Installing the file.
+2026-05-11 16:56:40.333   Successfully installed the file.
+2026-05-11 16:56:40.333   -- File entry --
+2026-05-11 16:56:40.333   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AQE3\M1T1.json
+2026-05-11 16:56:40.333   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.333   Installing the file.
+2026-05-11 16:56:40.333   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService
+2026-05-11 16:56:40.333   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter
+2026-05-11 16:56:40.333   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables
+2026-05-11 16:56:40.333   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AQE3
+2026-05-11 16:56:40.333   Successfully installed the file.
+2026-05-11 16:56:40.333   -- File entry --
+2026-05-11 16:56:40.333   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AQE3\M1T2.json
+2026-05-11 16:56:40.333   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.333   Installing the file.
+2026-05-11 16:56:40.333   Successfully installed the file.
+2026-05-11 16:56:40.333   -- File entry --
+2026-05-11 16:56:40.333   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AQE3\M1T3.json
+2026-05-11 16:56:40.333   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.333   Installing the file.
+2026-05-11 16:56:40.333   Successfully installed the file.
+2026-05-11 16:56:40.333   -- File entry --
+2026-05-11 16:56:40.333   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AQE3\M2T1.json
+2026-05-11 16:56:40.333   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.333   Installing the file.
+2026-05-11 16:56:40.333   Successfully installed the file.
+2026-05-11 16:56:40.333   -- File entry --
+2026-05-11 16:56:40.333   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AQE3\M2T2.json
+2026-05-11 16:56:40.333   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.333   Installing the file.
+2026-05-11 16:56:40.333   Successfully installed the file.
+2026-05-11 16:56:40.333   -- File entry --
+2026-05-11 16:56:40.333   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AQE3\M2T3.json
+2026-05-11 16:56:40.333   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.333   Installing the file.
+2026-05-11 16:56:40.333   Successfully installed the file.
+2026-05-11 16:56:40.333   -- File entry --
+2026-05-11 16:56:40.333   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AQxx\M1T1.json
+2026-05-11 16:56:40.333   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.333   Installing the file.
+2026-05-11 16:56:40.333   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AQxx
+2026-05-11 16:56:40.333   Successfully installed the file.
+2026-05-11 16:56:40.333   -- File entry --
+2026-05-11 16:56:40.333   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AQxx\M1T2.json
+2026-05-11 16:56:40.333   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.333   Installing the file.
+2026-05-11 16:56:40.333   Successfully installed the file.
+2026-05-11 16:56:40.333   -- File entry --
+2026-05-11 16:56:40.333   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AQxx\M1T3.json
+2026-05-11 16:56:40.333   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.333   Installing the file.
+2026-05-11 16:56:40.333   Successfully installed the file.
+2026-05-11 16:56:40.333   -- File entry --
+2026-05-11 16:56:40.333   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AQxx\M2T1.json
+2026-05-11 16:56:40.333   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.333   Installing the file.
+2026-05-11 16:56:40.333   Successfully installed the file.
+2026-05-11 16:56:40.333   -- File entry --
+2026-05-11 16:56:40.333   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AQxx\M2T2.json
+2026-05-11 16:56:40.333   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.333   Installing the file.
+2026-05-11 16:56:40.333   Successfully installed the file.
+2026-05-11 16:56:40.333   -- File entry --
+2026-05-11 16:56:40.333   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AQxx\M2T3.json
+2026-05-11 16:56:40.333   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.333   Installing the file.
+2026-05-11 16:56:40.333   Successfully installed the file.
+2026-05-11 16:56:40.333   -- File entry --
+2026-05-11 16:56:40.333   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4ARxx\M1T1.json
+2026-05-11 16:56:40.333   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.333   Installing the file.
+2026-05-11 16:56:40.333   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4ARxx
+2026-05-11 16:56:40.333   Successfully installed the file.
+2026-05-11 16:56:40.333   -- File entry --
+2026-05-11 16:56:40.333   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4ARxx\M1T2.json
+2026-05-11 16:56:40.333   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.333   Installing the file.
+2026-05-11 16:56:40.349   Successfully installed the file.
+2026-05-11 16:56:40.349   -- File entry --
+2026-05-11 16:56:40.349   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4ARxx\M1T3.json
+2026-05-11 16:56:40.350   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.350   Installing the file.
+2026-05-11 16:56:40.351   Successfully installed the file.
+2026-05-11 16:56:40.351   -- File entry --
+2026-05-11 16:56:40.351   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4ARxx\M2T1.json
+2026-05-11 16:56:40.351   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.351   Installing the file.
+2026-05-11 16:56:40.352   Successfully installed the file.
+2026-05-11 16:56:40.352   -- File entry --
+2026-05-11 16:56:40.352   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4ARxx\M2T2.json
+2026-05-11 16:56:40.352   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.352   Installing the file.
+2026-05-11 16:56:40.352   Successfully installed the file.
+2026-05-11 16:56:40.352   -- File entry --
+2026-05-11 16:56:40.352   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4ARxx\M2T3.json
+2026-05-11 16:56:40.352   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.352   Installing the file.
+2026-05-11 16:56:40.354   Successfully installed the file.
+2026-05-11 16:56:40.354   -- File entry --
+2026-05-11 16:56:40.354   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AUxf\M1T1.json
+2026-05-11 16:56:40.354   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.354   Installing the file.
+2026-05-11 16:56:40.354   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AUxf
+2026-05-11 16:56:40.354   Successfully installed the file.
+2026-05-11 16:56:40.354   -- File entry --
+2026-05-11 16:56:40.354   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AUxf\M1T2.json
+2026-05-11 16:56:40.354   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.354   Installing the file.
+2026-05-11 16:56:40.355   Successfully installed the file.
+2026-05-11 16:56:40.355   -- File entry --
+2026-05-11 16:56:40.355   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AUxf\M1T3.json
+2026-05-11 16:56:40.355   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.355   Installing the file.
+2026-05-11 16:56:40.355   Successfully installed the file.
+2026-05-11 16:56:40.355   -- File entry --
+2026-05-11 16:56:40.355   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AUxf\M2T1.json
+2026-05-11 16:56:40.355   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.355   Installing the file.
+2026-05-11 16:56:40.355   Successfully installed the file.
+2026-05-11 16:56:40.355   -- File entry --
+2026-05-11 16:56:40.355   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AUxf\M2T2.json
+2026-05-11 16:56:40.355   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.355   Installing the file.
+2026-05-11 16:56:40.355   Successfully installed the file.
+2026-05-11 16:56:40.355   -- File entry --
+2026-05-11 16:56:40.355   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AUxf\M2T3.json
+2026-05-11 16:56:40.355   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.355   Installing the file.
+2026-05-11 16:56:40.355   Successfully installed the file.
+2026-05-11 16:56:40.355   -- File entry --
+2026-05-11 16:56:40.355   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AUxx\M1T1.json
+2026-05-11 16:56:40.355   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.355   Installing the file.
+2026-05-11 16:56:40.355   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AUxx
+2026-05-11 16:56:40.355   Successfully installed the file.
+2026-05-11 16:56:40.355   -- File entry --
+2026-05-11 16:56:40.355   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AUxx\M1T2.json
+2026-05-11 16:56:40.355   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.355   Installing the file.
+2026-05-11 16:56:40.355   Successfully installed the file.
+2026-05-11 16:56:40.355   -- File entry --
+2026-05-11 16:56:40.355   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AUxx\M1T3.json
+2026-05-11 16:56:40.355   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.355   Installing the file.
+2026-05-11 16:56:40.355   Successfully installed the file.
+2026-05-11 16:56:40.355   -- File entry --
+2026-05-11 16:56:40.355   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AUxx\M2T1.json
+2026-05-11 16:56:40.355   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.355   Installing the file.
+2026-05-11 16:56:40.365   Successfully installed the file.
+2026-05-11 16:56:40.365   -- File entry --
+2026-05-11 16:56:40.365   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AUxx\M2T2.json
+2026-05-11 16:56:40.365   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.365   Installing the file.
+2026-05-11 16:56:40.365   Successfully installed the file.
+2026-05-11 16:56:40.365   -- File entry --
+2026-05-11 16:56:40.365   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AUxx\M2T3.json
+2026-05-11 16:56:40.365   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.365   Installing the file.
+2026-05-11 16:56:40.367   Successfully installed the file.
+2026-05-11 16:56:40.367   -- File entry --
+2026-05-11 16:56:40.367   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AXxx\M1T1.json
+2026-05-11 16:56:40.368   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.368   Installing the file.
+2026-05-11 16:56:40.368   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AXxx
+2026-05-11 16:56:40.368   Successfully installed the file.
+2026-05-11 16:56:40.368   -- File entry --
+2026-05-11 16:56:40.368   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AXxx\M1T2.json
+2026-05-11 16:56:40.368   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.368   Installing the file.
+2026-05-11 16:56:40.370   Successfully installed the file.
+2026-05-11 16:56:40.370   -- File entry --
+2026-05-11 16:56:40.370   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AXxx\M1T3.json
+2026-05-11 16:56:40.370   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.370   Installing the file.
+2026-05-11 16:56:40.370   Successfully installed the file.
+2026-05-11 16:56:40.370   -- File entry --
+2026-05-11 16:56:40.370   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AXxx\M2T1.json
+2026-05-11 16:56:40.370   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.370   Installing the file.
+2026-05-11 16:56:40.370   Successfully installed the file.
+2026-05-11 16:56:40.370   -- File entry --
+2026-05-11 16:56:40.370   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AXxx\M2T2.json
+2026-05-11 16:56:40.370   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.370   Installing the file.
+2026-05-11 16:56:40.370   Successfully installed the file.
+2026-05-11 16:56:40.370   -- File entry --
+2026-05-11 16:56:40.370   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4AXxx\M2T3.json
+2026-05-11 16:56:40.370   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.370   Installing the file.
+2026-05-11 16:56:40.370   Successfully installed the file.
+2026-05-11 16:56:40.370   -- File entry --
+2026-05-11 16:56:40.370   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4PGx1\M1T1.json
+2026-05-11 16:56:40.370   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.370   Installing the file.
+2026-05-11 16:56:40.370   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4PGx1
+2026-05-11 16:56:40.370   Successfully installed the file.
+2026-05-11 16:56:40.370   -- File entry --
+2026-05-11 16:56:40.370   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4PGx1\M1T2.json
+2026-05-11 16:56:40.370   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.370   Installing the file.
+2026-05-11 16:56:40.370   Successfully installed the file.
+2026-05-11 16:56:40.370   -- File entry --
+2026-05-11 16:56:40.370   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4PGx1\M1T3.json
+2026-05-11 16:56:40.370   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.370   Installing the file.
+2026-05-11 16:56:40.370   Successfully installed the file.
+2026-05-11 16:56:40.370   -- File entry --
+2026-05-11 16:56:40.370   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4PGx1\M2T1.json
+2026-05-11 16:56:40.370   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.370   Installing the file.
+2026-05-11 16:56:40.370   Successfully installed the file.
+2026-05-11 16:56:40.370   -- File entry --
+2026-05-11 16:56:40.370   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4PGx1\M2T2.json
+2026-05-11 16:56:40.370   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.370   Installing the file.
+2026-05-11 16:56:40.370   Successfully installed the file.
+2026-05-11 16:56:40.370   -- File entry --
+2026-05-11 16:56:40.370   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4PGx1\M2T3.json
+2026-05-11 16:56:40.370   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.370   Installing the file.
+2026-05-11 16:56:40.370   Successfully installed the file.
+2026-05-11 16:56:40.370   -- File entry --
+2026-05-11 16:56:40.370   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4PGx2\M1T1.json
+2026-05-11 16:56:40.370   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.370   Installing the file.
+2026-05-11 16:56:40.370   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4PGx2
+2026-05-11 16:56:40.370   Successfully installed the file.
+2026-05-11 16:56:40.370   -- File entry --
+2026-05-11 16:56:40.370   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4PGx2\M1T2.json
+2026-05-11 16:56:40.370   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.370   Installing the file.
+2026-05-11 16:56:40.380   Successfully installed the file.
+2026-05-11 16:56:40.380   -- File entry --
+2026-05-11 16:56:40.380   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4PGx2\M1T3.json
+2026-05-11 16:56:40.380   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.380   Installing the file.
+2026-05-11 16:56:40.380   Successfully installed the file.
+2026-05-11 16:56:40.380   -- File entry --
+2026-05-11 16:56:40.380   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4PGx2\M2T1.json
+2026-05-11 16:56:40.380   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.380   Installing the file.
+2026-05-11 16:56:40.380   Successfully installed the file.
+2026-05-11 16:56:40.380   -- File entry --
+2026-05-11 16:56:40.380   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4PGx2\M2T2.json
+2026-05-11 16:56:40.380   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.380   Installing the file.
+2026-05-11 16:56:40.380   Successfully installed the file.
+2026-05-11 16:56:40.380   -- File entry --
+2026-05-11 16:56:40.380   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4PGx2\M2T3.json
+2026-05-11 16:56:40.380   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.380   Installing the file.
+2026-05-11 16:56:40.380   Successfully installed the file.
+2026-05-11 16:56:40.380   -- File entry --
+2026-05-11 16:56:40.380   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4PRxx\M1T1.json
+2026-05-11 16:56:40.380   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.380   Installing the file.
+2026-05-11 16:56:40.380   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4PRxx
+2026-05-11 16:56:40.380   Successfully installed the file.
+2026-05-11 16:56:40.380   -- File entry --
+2026-05-11 16:56:40.380   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4PRxx\M1T2.json
+2026-05-11 16:56:40.380   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.380   Installing the file.
+2026-05-11 16:56:40.380   Successfully installed the file.
+2026-05-11 16:56:40.380   -- File entry --
+2026-05-11 16:56:40.380   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4PRxx\M1T3.json
+2026-05-11 16:56:40.380   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.380   Installing the file.
+2026-05-11 16:56:40.380   Successfully installed the file.
+2026-05-11 16:56:40.380   -- File entry --
+2026-05-11 16:56:40.380   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4PRxx\M2T1.json
+2026-05-11 16:56:40.380   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.380   Installing the file.
+2026-05-11 16:56:40.389   Successfully installed the file.
+2026-05-11 16:56:40.389   -- File entry --
+2026-05-11 16:56:40.389   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4PRxx\M2T2.json
+2026-05-11 16:56:40.389   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.389   Installing the file.
+2026-05-11 16:56:40.389   Successfully installed the file.
+2026-05-11 16:56:40.389   -- File entry --
+2026-05-11 16:56:40.389   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4PRxx\M2T3.json
+2026-05-11 16:56:40.389   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.389   Installing the file.
+2026-05-11 16:56:40.389   Successfully installed the file.
+2026-05-11 16:56:40.389   -- File entry --
+2026-05-11 16:56:40.389   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4PUxx\M1T1.json
+2026-05-11 16:56:40.389   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.389   Installing the file.
+2026-05-11 16:56:40.389   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4PUxx
+2026-05-11 16:56:40.389   Successfully installed the file.
+2026-05-11 16:56:40.389   -- File entry --
+2026-05-11 16:56:40.389   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4PUxx\M1T2.json
+2026-05-11 16:56:40.389   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.389   Installing the file.
+2026-05-11 16:56:40.389   Successfully installed the file.
+2026-05-11 16:56:40.389   -- File entry --
+2026-05-11 16:56:40.389   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4PUxx\M1T3.json
+2026-05-11 16:56:40.389   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.389   Installing the file.
+2026-05-11 16:56:40.389   Successfully installed the file.
+2026-05-11 16:56:40.389   -- File entry --
+2026-05-11 16:56:40.389   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4PUxx\M2T1.json
+2026-05-11 16:56:40.389   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.389   Installing the file.
+2026-05-11 16:56:40.389   Successfully installed the file.
+2026-05-11 16:56:40.389   -- File entry --
+2026-05-11 16:56:40.389   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4PUxx\M2T2.json
+2026-05-11 16:56:40.396   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.396   Installing the file.
+2026-05-11 16:56:40.397   Successfully installed the file.
+2026-05-11 16:56:40.397   -- File entry --
+2026-05-11 16:56:40.397   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4PUxx\M2T3.json
+2026-05-11 16:56:40.397   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.397   Installing the file.
+2026-05-11 16:56:40.397   Successfully installed the file.
+2026-05-11 16:56:40.397   -- File entry --
+2026-05-11 16:56:40.397   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4TQx1\M1T1.json
+2026-05-11 16:56:40.397   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.397   Installing the file.
+2026-05-11 16:56:40.397   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4TQx1
+2026-05-11 16:56:40.397   Successfully installed the file.
+2026-05-11 16:56:40.397   -- File entry --
+2026-05-11 16:56:40.397   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4TQx1\M1T2.json
+2026-05-11 16:56:40.397   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.397   Installing the file.
+2026-05-11 16:56:40.397   Successfully installed the file.
+2026-05-11 16:56:40.397   -- File entry --
+2026-05-11 16:56:40.397   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4TQx1\M1T3.json
+2026-05-11 16:56:40.397   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.397   Installing the file.
+2026-05-11 16:56:40.397   Successfully installed the file.
+2026-05-11 16:56:40.397   -- File entry --
+2026-05-11 16:56:40.397   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4TQx1\M2T1.json
+2026-05-11 16:56:40.397   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.397   Installing the file.
+2026-05-11 16:56:40.397   Successfully installed the file.
+2026-05-11 16:56:40.397   -- File entry --
+2026-05-11 16:56:40.397   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4TQx1\M2T2.json
+2026-05-11 16:56:40.397   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.397   Installing the file.
+2026-05-11 16:56:40.397   Successfully installed the file.
+2026-05-11 16:56:40.397   -- File entry --
+2026-05-11 16:56:40.397   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4TQx1\M2T3.json
+2026-05-11 16:56:40.397   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.397   Installing the file.
+2026-05-11 16:56:40.397   Successfully installed the file.
+2026-05-11 16:56:40.397   -- File entry --
+2026-05-11 16:56:40.397   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4TRX1\M1T1.json
+2026-05-11 16:56:40.397   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.397   Installing the file.
+2026-05-11 16:56:40.397   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4TRX1
+2026-05-11 16:56:40.397   Successfully installed the file.
+2026-05-11 16:56:40.397   -- File entry --
+2026-05-11 16:56:40.397   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4TRX1\M1T2.json
+2026-05-11 16:56:40.397   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.397   Installing the file.
+2026-05-11 16:56:40.397   Successfully installed the file.
+2026-05-11 16:56:40.397   -- File entry --
+2026-05-11 16:56:40.397   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4TRX1\M1T3.json
+2026-05-11 16:56:40.397   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.397   Installing the file.
+2026-05-11 16:56:40.397   Successfully installed the file.
+2026-05-11 16:56:40.397   -- File entry --
+2026-05-11 16:56:40.397   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4TRX1\M2T1.json
+2026-05-11 16:56:40.397   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.397   Installing the file.
+2026-05-11 16:56:40.397   Successfully installed the file.
+2026-05-11 16:56:40.397   -- File entry --
+2026-05-11 16:56:40.397   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4TRX1\M2T2.json
+2026-05-11 16:56:40.397   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.397   Installing the file.
+2026-05-11 16:56:40.397   Successfully installed the file.
+2026-05-11 16:56:40.397   -- File entry --
+2026-05-11 16:56:40.397   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4TRX1\M2T3.json
+2026-05-11 16:56:40.397   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.397   Installing the file.
+2026-05-11 16:56:40.397   Successfully installed the file.
+2026-05-11 16:56:40.397   -- File entry --
+2026-05-11 16:56:40.397   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4TUX1\M1T1.json
+2026-05-11 16:56:40.397   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.397   Installing the file.
+2026-05-11 16:56:40.397   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4TUX1
+2026-05-11 16:56:40.397   Successfully installed the file.
+2026-05-11 16:56:40.397   -- File entry --
+2026-05-11 16:56:40.397   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4TUX1\M1T2.json
+2026-05-11 16:56:40.397   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.397   Installing the file.
+2026-05-11 16:56:40.412   Successfully installed the file.
+2026-05-11 16:56:40.412   -- File entry --
+2026-05-11 16:56:40.412   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4TUX1\M1T3.json
+2026-05-11 16:56:40.412   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.412   Installing the file.
+2026-05-11 16:56:40.412   Successfully installed the file.
+2026-05-11 16:56:40.412   -- File entry --
+2026-05-11 16:56:40.412   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4TUX1\M2T1.json
+2026-05-11 16:56:40.412   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.412   Installing the file.
+2026-05-11 16:56:40.412   Successfully installed the file.
+2026-05-11 16:56:40.412   -- File entry --
+2026-05-11 16:56:40.412   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4TUX1\M2T2.json
+2026-05-11 16:56:40.412   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.412   Installing the file.
+2026-05-11 16:56:40.412   Successfully installed the file.
+2026-05-11 16:56:40.412   -- File entry --
+2026-05-11 16:56:40.412   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH4TUX1\M2T3.json
+2026-05-11 16:56:40.412   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.412   Installing the file.
+2026-05-11 16:56:40.412   Successfully installed the file.
+2026-05-11 16:56:40.412   -- File entry --
+2026-05-11 16:56:40.412   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6AQxx\M1T1.json
+2026-05-11 16:56:40.412   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.412   Installing the file.
+2026-05-11 16:56:40.412   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6AQxx
+2026-05-11 16:56:40.412   Successfully installed the file.
+2026-05-11 16:56:40.412   -- File entry --
+2026-05-11 16:56:40.412   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6AQxx\M1T2.json
+2026-05-11 16:56:40.412   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.412   Installing the file.
+2026-05-11 16:56:40.412   Successfully installed the file.
+2026-05-11 16:56:40.412   -- File entry --
+2026-05-11 16:56:40.412   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6AQxx\M1T3.json
+2026-05-11 16:56:40.412   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.412   Installing the file.
+2026-05-11 16:56:40.412   Successfully installed the file.
+2026-05-11 16:56:40.412   -- File entry --
+2026-05-11 16:56:40.412   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6AQxx\M2T1.json
+2026-05-11 16:56:40.412   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.412   Installing the file.
+2026-05-11 16:56:40.412   Successfully installed the file.
+2026-05-11 16:56:40.412   -- File entry --
+2026-05-11 16:56:40.412   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6AQxx\M2T2.json
+2026-05-11 16:56:40.412   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.412   Installing the file.
+2026-05-11 16:56:40.412   Successfully installed the file.
+2026-05-11 16:56:40.412   -- File entry --
+2026-05-11 16:56:40.412   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6AQxx\M2T3.json
+2026-05-11 16:56:40.412   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.412   Installing the file.
+2026-05-11 16:56:40.412   Successfully installed the file.
+2026-05-11 16:56:40.412   -- File entry --
+2026-05-11 16:56:40.412   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6ARxx\M1T1.json
+2026-05-11 16:56:40.412   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.412   Installing the file.
+2026-05-11 16:56:40.412   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6ARxx
+2026-05-11 16:56:40.412   Successfully installed the file.
+2026-05-11 16:56:40.412   -- File entry --
+2026-05-11 16:56:40.412   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6ARxx\M1T2.json
+2026-05-11 16:56:40.412   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.412   Installing the file.
+2026-05-11 16:56:40.412   Successfully installed the file.
+2026-05-11 16:56:40.412   -- File entry --
+2026-05-11 16:56:40.412   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6ARxx\M1T3.json
+2026-05-11 16:56:40.412   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.412   Installing the file.
+2026-05-11 16:56:40.412   Successfully installed the file.
+2026-05-11 16:56:40.412   -- File entry --
+2026-05-11 16:56:40.412   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6ARxx\M2T1.json
+2026-05-11 16:56:40.412   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.412   Installing the file.
+2026-05-11 16:56:40.412   Successfully installed the file.
+2026-05-11 16:56:40.412   -- File entry --
+2026-05-11 16:56:40.412   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6ARxx\M2T2.json
+2026-05-11 16:56:40.412   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.412   Installing the file.
+2026-05-11 16:56:40.412   Successfully installed the file.
+2026-05-11 16:56:40.412   -- File entry --
+2026-05-11 16:56:40.412   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6ARxx\M2T3.json
+2026-05-11 16:56:40.412   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.412   Installing the file.
+2026-05-11 16:56:40.412   Successfully installed the file.
+2026-05-11 16:56:40.428   -- File entry --
+2026-05-11 16:56:40.428   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG0x\M1T1.json
+2026-05-11 16:56:40.428   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.428   Installing the file.
+2026-05-11 16:56:40.428   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG0x
+2026-05-11 16:56:40.428   Successfully installed the file.
+2026-05-11 16:56:40.428   -- File entry --
+2026-05-11 16:56:40.428   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG0x\M1T2.json
+2026-05-11 16:56:40.428   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.428   Installing the file.
+2026-05-11 16:56:40.428   Successfully installed the file.
+2026-05-11 16:56:40.428   -- File entry --
+2026-05-11 16:56:40.428   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG0x\M1T3.json
+2026-05-11 16:56:40.428   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.428   Installing the file.
+2026-05-11 16:56:40.428   Successfully installed the file.
+2026-05-11 16:56:40.428   -- File entry --
+2026-05-11 16:56:40.428   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG0x\M2T1.json
+2026-05-11 16:56:40.428   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.428   Installing the file.
+2026-05-11 16:56:40.428   Successfully installed the file.
+2026-05-11 16:56:40.428   -- File entry --
+2026-05-11 16:56:40.428   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG0x\M2T2.json
+2026-05-11 16:56:40.428   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.428   Installing the file.
+2026-05-11 16:56:40.428   Successfully installed the file.
+2026-05-11 16:56:40.428   -- File entry --
+2026-05-11 16:56:40.428   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG0x\M2T3.json
+2026-05-11 16:56:40.428   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.428   Installing the file.
+2026-05-11 16:56:40.428   Successfully installed the file.
+2026-05-11 16:56:40.428   -- File entry --
+2026-05-11 16:56:40.428   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG0x150W\M1T1.json
+2026-05-11 16:56:40.428   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.428   Installing the file.
+2026-05-11 16:56:40.428   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG0x150W
+2026-05-11 16:56:40.428   Successfully installed the file.
+2026-05-11 16:56:40.428   -- File entry --
+2026-05-11 16:56:40.428   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG0x150W\M1T2.json
+2026-05-11 16:56:40.428   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.428   Installing the file.
+2026-05-11 16:56:40.428   Successfully installed the file.
+2026-05-11 16:56:40.428   -- File entry --
+2026-05-11 16:56:40.428   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG0x150W\M1T3.json
+2026-05-11 16:56:40.428   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.428   Installing the file.
+2026-05-11 16:56:40.428   Successfully installed the file.
+2026-05-11 16:56:40.428   -- File entry --
+2026-05-11 16:56:40.428   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG0x150W\M2T1.json
+2026-05-11 16:56:40.428   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.428   Installing the file.
+2026-05-11 16:56:40.428   Successfully installed the file.
+2026-05-11 16:56:40.428   -- File entry --
+2026-05-11 16:56:40.428   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG0x150W\M2T2.json
+2026-05-11 16:56:40.428   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.428   Installing the file.
+2026-05-11 16:56:40.428   Successfully installed the file.
+2026-05-11 16:56:40.428   -- File entry --
+2026-05-11 16:56:40.428   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG0x150W\M2T3.json
+2026-05-11 16:56:40.428   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.428   Installing the file.
+2026-05-11 16:56:40.428   Successfully installed the file.
+2026-05-11 16:56:40.428   -- File entry --
+2026-05-11 16:56:40.428   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG3x\M1T1.json
+2026-05-11 16:56:40.428   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.428   Installing the file.
+2026-05-11 16:56:40.428   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG3x
+2026-05-11 16:56:40.428   Successfully installed the file.
+2026-05-11 16:56:40.428   -- File entry --
+2026-05-11 16:56:40.428   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG3x\M1T2.json
+2026-05-11 16:56:40.428   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.428   Installing the file.
+2026-05-11 16:56:40.428   Successfully installed the file.
+2026-05-11 16:56:40.428   -- File entry --
+2026-05-11 16:56:40.428   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG3x\M1T3.json
+2026-05-11 16:56:40.428   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.428   Installing the file.
+2026-05-11 16:56:40.428   Successfully installed the file.
+2026-05-11 16:56:40.428   -- File entry --
+2026-05-11 16:56:40.428   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG3x\M2T1.json
+2026-05-11 16:56:40.428   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.428   Installing the file.
+2026-05-11 16:56:40.443   Successfully installed the file.
+2026-05-11 16:56:40.443   -- File entry --
+2026-05-11 16:56:40.443   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG3x\M2T2.json
+2026-05-11 16:56:40.443   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.443   Installing the file.
+2026-05-11 16:56:40.443   Successfully installed the file.
+2026-05-11 16:56:40.443   -- File entry --
+2026-05-11 16:56:40.443   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG3x\M2T3.json
+2026-05-11 16:56:40.443   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.443   Installing the file.
+2026-05-11 16:56:40.443   Successfully installed the file.
+2026-05-11 16:56:40.443   -- File entry --
+2026-05-11 16:56:40.443   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG3x150W\M1T1.json
+2026-05-11 16:56:40.443   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.443   Installing the file.
+2026-05-11 16:56:40.443   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG3x150W
+2026-05-11 16:56:40.443   Successfully installed the file.
+2026-05-11 16:56:40.443   -- File entry --
+2026-05-11 16:56:40.443   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG3x150W\M1T2.json
+2026-05-11 16:56:40.443   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.443   Installing the file.
+2026-05-11 16:56:40.443   Successfully installed the file.
+2026-05-11 16:56:40.443   -- File entry --
+2026-05-11 16:56:40.443   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG3x150W\M1T3.json
+2026-05-11 16:56:40.443   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.443   Installing the file.
+2026-05-11 16:56:40.443   Successfully installed the file.
+2026-05-11 16:56:40.443   -- File entry --
+2026-05-11 16:56:40.443   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG3x150W\M2T1.json
+2026-05-11 16:56:40.443   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.443   Installing the file.
+2026-05-11 16:56:40.443   Successfully installed the file.
+2026-05-11 16:56:40.443   -- File entry --
+2026-05-11 16:56:40.443   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG3x150W\M2T2.json
+2026-05-11 16:56:40.443   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.443   Installing the file.
+2026-05-11 16:56:40.451   Successfully installed the file.
+2026-05-11 16:56:40.451   -- File entry --
+2026-05-11 16:56:40.451   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG3x150W\M2T3.json
+2026-05-11 16:56:40.451   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.451   Installing the file.
+2026-05-11 16:56:40.451   Successfully installed the file.
+2026-05-11 16:56:40.451   -- File entry --
+2026-05-11 16:56:40.451   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG7x\M1T1.json
+2026-05-11 16:56:40.451   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.451   Installing the file.
+2026-05-11 16:56:40.451   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG7x
+2026-05-11 16:56:40.451   Successfully installed the file.
+2026-05-11 16:56:40.451   -- File entry --
+2026-05-11 16:56:40.451   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG7x\M1T2.json
+2026-05-11 16:56:40.451   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.451   Installing the file.
+2026-05-11 16:56:40.451   Successfully installed the file.
+2026-05-11 16:56:40.451   -- File entry --
+2026-05-11 16:56:40.451   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG7x\M1T3.json
+2026-05-11 16:56:40.451   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.451   Installing the file.
+2026-05-11 16:56:40.451   Successfully installed the file.
+2026-05-11 16:56:40.451   -- File entry --
+2026-05-11 16:56:40.451   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG7x\M2T1.json
+2026-05-11 16:56:40.451   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.451   Installing the file.
+2026-05-11 16:56:40.451   Successfully installed the file.
+2026-05-11 16:56:40.451   -- File entry --
+2026-05-11 16:56:40.451   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG7x\M2T2.json
+2026-05-11 16:56:40.451   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.451   Installing the file.
+2026-05-11 16:56:40.451   Successfully installed the file.
+2026-05-11 16:56:40.451   -- File entry --
+2026-05-11 16:56:40.451   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG7x\M2T3.json
+2026-05-11 16:56:40.451   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.451   Installing the file.
+2026-05-11 16:56:40.451   Successfully installed the file.
+2026-05-11 16:56:40.451   -- File entry --
+2026-05-11 16:56:40.451   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG7x150W\M1T1.json
+2026-05-11 16:56:40.451   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.451   Installing the file.
+2026-05-11 16:56:40.451   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG7x150W
+2026-05-11 16:56:40.459   Successfully installed the file.
+2026-05-11 16:56:40.459   -- File entry --
+2026-05-11 16:56:40.459   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG7x150W\M1T2.json
+2026-05-11 16:56:40.459   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.459   Installing the file.
+2026-05-11 16:56:40.461   Successfully installed the file.
+2026-05-11 16:56:40.461   -- File entry --
+2026-05-11 16:56:40.461   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG7x150W\M1T3.json
+2026-05-11 16:56:40.461   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.461   Installing the file.
+2026-05-11 16:56:40.461   Successfully installed the file.
+2026-05-11 16:56:40.461   -- File entry --
+2026-05-11 16:56:40.461   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG7x150W\M2T1.json
+2026-05-11 16:56:40.461   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.461   Installing the file.
+2026-05-11 16:56:40.461   Successfully installed the file.
+2026-05-11 16:56:40.461   -- File entry --
+2026-05-11 16:56:40.461   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG7x150W\M2T2.json
+2026-05-11 16:56:40.461   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.461   Installing the file.
+2026-05-11 16:56:40.461   Successfully installed the file.
+2026-05-11 16:56:40.461   -- File entry --
+2026-05-11 16:56:40.461   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PG7x150W\M2T3.json
+2026-05-11 16:56:40.461   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.461   Installing the file.
+2026-05-11 16:56:40.461   Successfully installed the file.
+2026-05-11 16:56:40.461   -- File entry --
+2026-05-11 16:56:40.461   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PGEx\M1T1.json
+2026-05-11 16:56:40.461   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.461   Installing the file.
+2026-05-11 16:56:40.461   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PGEx
+2026-05-11 16:56:40.461   Successfully installed the file.
+2026-05-11 16:56:40.461   -- File entry --
+2026-05-11 16:56:40.461   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PGEx\M1T2.json
+2026-05-11 16:56:40.461   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.461   Installing the file.
+2026-05-11 16:56:40.461   Successfully installed the file.
+2026-05-11 16:56:40.461   -- File entry --
+2026-05-11 16:56:40.461   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PGEx\M1T3.json
+2026-05-11 16:56:40.461   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.461   Installing the file.
+2026-05-11 16:56:40.461   Successfully installed the file.
+2026-05-11 16:56:40.461   -- File entry --
+2026-05-11 16:56:40.461   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PGEx\M2T1.json
+2026-05-11 16:56:40.461   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.461   Installing the file.
+2026-05-11 16:56:40.461   Successfully installed the file.
+2026-05-11 16:56:40.461   -- File entry --
+2026-05-11 16:56:40.461   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PGEx\M2T2.json
+2026-05-11 16:56:40.461   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.461   Installing the file.
+2026-05-11 16:56:40.461   Successfully installed the file.
+2026-05-11 16:56:40.461   -- File entry --
+2026-05-11 16:56:40.461   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PGEx\M2T3.json
+2026-05-11 16:56:40.461   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.461   Installing the file.
+2026-05-11 16:56:40.461   Successfully installed the file.
+2026-05-11 16:56:40.461   -- File entry --
+2026-05-11 16:56:40.461   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PRxx\M1T1.json
+2026-05-11 16:56:40.461   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.461   Installing the file.
+2026-05-11 16:56:40.461   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PRxx
+2026-05-11 16:56:40.461   Successfully installed the file.
+2026-05-11 16:56:40.461   -- File entry --
+2026-05-11 16:56:40.461   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PRxx\M1T2.json
+2026-05-11 16:56:40.461   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.461   Installing the file.
+2026-05-11 16:56:40.461   Successfully installed the file.
+2026-05-11 16:56:40.461   -- File entry --
+2026-05-11 16:56:40.461   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PRxx\M1T3.json
+2026-05-11 16:56:40.461   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.461   Installing the file.
+2026-05-11 16:56:40.461   Successfully installed the file.
+2026-05-11 16:56:40.461   -- File entry --
+2026-05-11 16:56:40.461   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PRxx\M2T1.json
+2026-05-11 16:56:40.461   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.461   Installing the file.
+2026-05-11 16:56:40.475   Successfully installed the file.
+2026-05-11 16:56:40.475   -- File entry --
+2026-05-11 16:56:40.475   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PRxx\M2T2.json
+2026-05-11 16:56:40.475   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.475   Installing the file.
+2026-05-11 16:56:40.475   Successfully installed the file.
+2026-05-11 16:56:40.475   -- File entry --
+2026-05-11 16:56:40.475   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6PRxx\M2T3.json
+2026-05-11 16:56:40.475   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.475   Installing the file.
+2026-05-11 16:56:40.475   Successfully installed the file.
+2026-05-11 16:56:40.475   -- File entry --
+2026-05-11 16:56:40.475   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6TRX1\M1T1.json
+2026-05-11 16:56:40.475   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.475   Installing the file.
+2026-05-11 16:56:40.475   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6TRX1
+2026-05-11 16:56:40.475   Successfully installed the file.
+2026-05-11 16:56:40.475   -- File entry --
+2026-05-11 16:56:40.475   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6TRX1\M1T2.json
+2026-05-11 16:56:40.475   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.475   Installing the file.
+2026-05-11 16:56:40.475   Successfully installed the file.
+2026-05-11 16:56:40.475   -- File entry --
+2026-05-11 16:56:40.475   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6TRX1\M1T3.json
+2026-05-11 16:56:40.475   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.475   Installing the file.
+2026-05-11 16:56:40.480   Successfully installed the file.
+2026-05-11 16:56:40.480   -- File entry --
+2026-05-11 16:56:40.480   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6TRX1\M2T1.json
+2026-05-11 16:56:40.480   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.480   Installing the file.
+2026-05-11 16:56:40.481   Successfully installed the file.
+2026-05-11 16:56:40.481   -- File entry --
+2026-05-11 16:56:40.481   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6TRX1\M2T2.json
+2026-05-11 16:56:40.481   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.481   Installing the file.
+2026-05-11 16:56:40.481   Successfully installed the file.
+2026-05-11 16:56:40.481   -- File entry --
+2026-05-11 16:56:40.481   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\PH6TRX1\M2T3.json
+2026-05-11 16:56:40.481   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:40.481   Installing the file.
+2026-05-11 16:56:40.481   Successfully installed the file.
+2026-05-11 16:56:40.481   -- File entry --
+2026-05-11 16:56:40.481   Dest filename: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Add-AppDevPackage.ps1
+2026-05-11 16:56:40.481   Time stamp of our file: 2025-06-06 13:07:40.000
+2026-05-11 16:56:40.481   Installing the file.
+2026-05-11 16:56:40.481   Creating directory: C:\Program Files\OEM\机械革命控制中心\PreinstallKit
+2026-05-11 16:56:40.484   Successfully installed the file.
+2026-05-11 16:56:40.484   -- File entry --
+2026-05-11 16:56:40.484   Dest filename: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\CCU.WinUI.cer
+2026-05-11 16:56:40.484   Time stamp of our file: 2026-05-06 16:06:02.000
+2026-05-11 16:56:40.484   Installing the file.
+2026-05-11 16:56:40.484   Successfully installed the file.
+2026-05-11 16:56:40.484   -- File entry --
+2026-05-11 16:56:40.484   Dest filename: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\CCU.WinUI.msix
+2026-05-11 16:56:40.484   Time stamp of our file: 2026-05-06 16:06:02.000
+2026-05-11 16:56:40.484   Installing the file.
+2026-05-11 16:56:40.539   Successfully installed the file.
+2026-05-11 16:56:40.539   -- File entry --
+2026-05-11 16:56:40.539   Dest filename: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\CCU.WinUI.msixsym
+2026-05-11 16:56:40.539   Time stamp of our file: 2026-05-06 16:06:02.000
+2026-05-11 16:56:40.539   Installing the file.
+2026-05-11 16:56:40.554   Successfully installed the file.
+2026-05-11 16:56:40.554   -- File entry --
+2026-05-11 16:56:40.554   Dest filename: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Install.ps1
+2026-05-11 16:56:40.554   Time stamp of our file: 2025-06-06 13:07:40.000
+2026-05-11 16:56:40.554   Installing the file.
+2026-05-11 16:56:40.554   Successfully installed the file.
+2026-05-11 16:56:40.554   -- File entry --
+2026-05-11 16:56:40.554   Dest filename: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Add-AppDevPackage.resources\Add-AppDevPackage.psd1
+2026-05-11 16:56:40.554   Time stamp of our file: 2025-06-06 13:07:40.000
+2026-05-11 16:56:40.554   Installing the file.
+2026-05-11 16:56:40.554   Creating directory: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Add-AppDevPackage.resources
+2026-05-11 16:56:40.554   Successfully installed the file.
+2026-05-11 16:56:40.554   -- File entry --
+2026-05-11 16:56:40.554   Dest filename: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Add-AppDevPackage.resources\cs-CZ\Add-AppDevPackage.psd1
+2026-05-11 16:56:40.554   Time stamp of our file: 2025-06-06 13:07:40.000
+2026-05-11 16:56:40.554   Installing the file.
+2026-05-11 16:56:40.554   Creating directory: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Add-AppDevPackage.resources\cs-CZ
+2026-05-11 16:56:40.554   Successfully installed the file.
+2026-05-11 16:56:40.554   -- File entry --
+2026-05-11 16:56:40.554   Dest filename: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Add-AppDevPackage.resources\de-DE\Add-AppDevPackage.psd1
+2026-05-11 16:56:40.554   Time stamp of our file: 2025-06-06 13:07:40.000
+2026-05-11 16:56:40.554   Installing the file.
+2026-05-11 16:56:40.554   Creating directory: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Add-AppDevPackage.resources\de-DE
+2026-05-11 16:56:40.561   Successfully installed the file.
+2026-05-11 16:56:40.561   -- File entry --
+2026-05-11 16:56:40.561   Dest filename: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Add-AppDevPackage.resources\en-US\Add-AppDevPackage.psd1
+2026-05-11 16:56:40.561   Time stamp of our file: 2025-06-06 13:07:40.000
+2026-05-11 16:56:40.561   Installing the file.
+2026-05-11 16:56:40.561   Creating directory: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Add-AppDevPackage.resources\en-US
+2026-05-11 16:56:40.561   Successfully installed the file.
+2026-05-11 16:56:40.561   -- File entry --
+2026-05-11 16:56:40.561   Dest filename: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Add-AppDevPackage.resources\es-ES\Add-AppDevPackage.psd1
+2026-05-11 16:56:40.561   Time stamp of our file: 2025-06-06 13:07:40.000
+2026-05-11 16:56:40.561   Installing the file.
+2026-05-11 16:56:40.561   Creating directory: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Add-AppDevPackage.resources\es-ES
+2026-05-11 16:56:40.561   Successfully installed the file.
+2026-05-11 16:56:40.561   -- File entry --
+2026-05-11 16:56:40.561   Dest filename: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Add-AppDevPackage.resources\fr-FR\Add-AppDevPackage.psd1
+2026-05-11 16:56:40.561   Time stamp of our file: 2025-06-06 13:07:40.000
+2026-05-11 16:56:40.561   Installing the file.
+2026-05-11 16:56:40.561   Creating directory: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Add-AppDevPackage.resources\fr-FR
+2026-05-11 16:56:40.561   Successfully installed the file.
+2026-05-11 16:56:40.561   -- File entry --
+2026-05-11 16:56:40.561   Dest filename: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Add-AppDevPackage.resources\it-IT\Add-AppDevPackage.psd1
+2026-05-11 16:56:40.561   Time stamp of our file: 2025-06-06 13:07:40.000
+2026-05-11 16:56:40.561   Installing the file.
+2026-05-11 16:56:40.561   Creating directory: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Add-AppDevPackage.resources\it-IT
+2026-05-11 16:56:40.561   Successfully installed the file.
+2026-05-11 16:56:40.561   -- File entry --
+2026-05-11 16:56:40.561   Dest filename: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Add-AppDevPackage.resources\ja-JP\Add-AppDevPackage.psd1
+2026-05-11 16:56:40.561   Time stamp of our file: 2025-06-06 13:07:40.000
+2026-05-11 16:56:40.561   Installing the file.
+2026-05-11 16:56:40.561   Creating directory: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Add-AppDevPackage.resources\ja-JP
+2026-05-11 16:56:40.561   Successfully installed the file.
+2026-05-11 16:56:40.561   -- File entry --
+2026-05-11 16:56:40.561   Dest filename: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Add-AppDevPackage.resources\ko-KR\Add-AppDevPackage.psd1
+2026-05-11 16:56:40.561   Time stamp of our file: 2025-06-06 13:07:40.000
+2026-05-11 16:56:40.561   Installing the file.
+2026-05-11 16:56:40.561   Creating directory: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Add-AppDevPackage.resources\ko-KR
+2026-05-11 16:56:40.570   Successfully installed the file.
+2026-05-11 16:56:40.570   -- File entry --
+2026-05-11 16:56:40.570   Dest filename: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Add-AppDevPackage.resources\pl-PL\Add-AppDevPackage.psd1
+2026-05-11 16:56:40.570   Time stamp of our file: 2025-06-06 13:07:40.000
+2026-05-11 16:56:40.570   Installing the file.
+2026-05-11 16:56:40.570   Creating directory: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Add-AppDevPackage.resources\pl-PL
+2026-05-11 16:56:40.571   Successfully installed the file.
+2026-05-11 16:56:40.571   -- File entry --
+2026-05-11 16:56:40.571   Dest filename: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Add-AppDevPackage.resources\pt-BR\Add-AppDevPackage.psd1
+2026-05-11 16:56:40.571   Time stamp of our file: 2025-06-06 13:07:40.000
+2026-05-11 16:56:40.571   Installing the file.
+2026-05-11 16:56:40.571   Creating directory: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Add-AppDevPackage.resources\pt-BR
+2026-05-11 16:56:40.571   Successfully installed the file.
+2026-05-11 16:56:40.571   -- File entry --
+2026-05-11 16:56:40.571   Dest filename: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Add-AppDevPackage.resources\ru-RU\Add-AppDevPackage.psd1
+2026-05-11 16:56:40.571   Time stamp of our file: 2025-06-06 13:07:40.000
+2026-05-11 16:56:40.571   Installing the file.
+2026-05-11 16:56:40.571   Creating directory: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Add-AppDevPackage.resources\ru-RU
+2026-05-11 16:56:40.571   Successfully installed the file.
+2026-05-11 16:56:40.571   -- File entry --
+2026-05-11 16:56:40.571   Dest filename: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Add-AppDevPackage.resources\tr-TR\Add-AppDevPackage.psd1
+2026-05-11 16:56:40.571   Time stamp of our file: 2025-06-06 13:07:40.000
+2026-05-11 16:56:40.571   Installing the file.
+2026-05-11 16:56:40.571   Creating directory: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Add-AppDevPackage.resources\tr-TR
+2026-05-11 16:56:40.571   Successfully installed the file.
+2026-05-11 16:56:40.571   -- File entry --
+2026-05-11 16:56:40.571   Dest filename: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Add-AppDevPackage.resources\zh-CN\Add-AppDevPackage.psd1
+2026-05-11 16:56:40.571   Time stamp of our file: 2025-06-06 13:07:40.000
+2026-05-11 16:56:40.571   Installing the file.
+2026-05-11 16:56:40.571   Creating directory: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Add-AppDevPackage.resources\zh-CN
+2026-05-11 16:56:40.571   Successfully installed the file.
+2026-05-11 16:56:40.571   -- File entry --
+2026-05-11 16:56:40.571   Dest filename: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Add-AppDevPackage.resources\zh-TW\Add-AppDevPackage.psd1
+2026-05-11 16:56:40.571   Time stamp of our file: 2025-06-06 13:07:40.000
+2026-05-11 16:56:40.571   Installing the file.
+2026-05-11 16:56:40.571   Creating directory: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Add-AppDevPackage.resources\zh-TW
+2026-05-11 16:56:40.571   Successfully installed the file.
+2026-05-11 16:56:40.571   Creating directory: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Dependencies
+2026-05-11 16:56:40.571   Creating directory: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Dependencies\arm64
+2026-05-11 16:56:40.571   Creating directory: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Dependencies\win32
+2026-05-11 16:56:40.571   -- File entry --
+2026-05-11 16:56:40.571   Dest filename: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Dependencies\x64\Microsoft.WindowsAppRuntime.1.7.msix
+2026-05-11 16:56:40.571   Time stamp of our file: 2025-06-06 23:01:34.000
+2026-05-11 16:56:40.571   Installing the file.
+2026-05-11 16:56:40.571   Creating directory: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Dependencies\x64
+2026-05-11 16:56:40.602   Successfully installed the file.
+2026-05-11 16:56:40.602   Creating directory: C:\Program Files\OEM\机械革命控制中心\PreinstallKit\Dependencies\x86
+2026-05-11 16:56:40.602   -- File entry --
+2026-05-11 16:56:40.602   Dest filename: C:\Program Files\OEM\机械革命控制中心\AirplaneDriver\devcon.exe
+2026-05-11 16:56:40.602   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:40.602   Installing the file.
+2026-05-11 16:56:40.602   Creating directory: C:\Program Files\OEM\机械革命控制中心\AirplaneDriver
+2026-05-11 16:56:40.602   Successfully installed the file.
+2026-05-11 16:56:40.602   -- File entry --
+2026-05-11 16:56:40.602   Dest filename: C:\Program Files\OEM\机械革命控制中心\AirplaneDriver\vhidmini.inf
+2026-05-11 16:56:40.602   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:40.602   Installing the file.
+2026-05-11 16:56:40.602   Successfully installed the file.
+2026-05-11 16:56:40.602   -- File entry --
+2026-05-11 16:56:40.602   Dest filename: C:\Program Files\OEM\机械革命控制中心\AirplaneDriver\vhidmini.sys
+2026-05-11 16:56:40.602   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:40.602   Installing the file.
+2026-05-11 16:56:40.602   Successfully installed the file.
+2026-05-11 16:56:40.602   -- File entry --
+2026-05-11 16:56:40.602   Dest filename: C:\Program Files\OEM\机械革命控制中心\AirplaneDriver\wudf.cat
+2026-05-11 16:56:40.602   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:40.602   Installing the file.
+2026-05-11 16:56:40.618   Successfully installed the file.
+2026-05-11 16:56:40.618   -- File entry --
+2026-05-11 16:56:40.618   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\GCUBridge.exe
+2026-05-11 16:56:40.618   Time stamp of our file: 2026-04-22 11:13:42.000
+2026-05-11 16:56:40.618   Installing the file.
+2026-05-11 16:56:40.634   Successfully installed the file.
+2026-05-11 16:56:40.634   -- File entry --
+2026-05-11 16:56:40.634   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\install.bat
+2026-05-11 16:56:40.634   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:40.634   Installing the file.
+2026-05-11 16:56:40.634   Successfully installed the file.
+2026-05-11 16:56:40.634   -- File entry --
+2026-05-11 16:56:40.634   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\service.ini
+2026-05-11 16:56:40.634   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:40.634   Installing the file.
+2026-05-11 16:56:40.634   Successfully installed the file.
+2026-05-11 16:56:40.634   -- File entry --
+2026-05-11 16:56:40.634   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\UEFI_Firmware.dll
+2026-05-11 16:56:40.634   Time stamp of our file: 2026-01-02 10:20:28.000
+2026-05-11 16:56:40.634   Installing the file.
+2026-05-11 16:56:40.649   Successfully installed the file.
+2026-05-11 16:56:40.649   -- File entry --
+2026-05-11 16:56:40.649   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\uninstall.bat
+2026-05-11 16:56:40.649   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:40.649   Installing the file.
+2026-05-11 16:56:40.649   Successfully installed the file.
+2026-05-11 16:56:40.649   -- File entry --
+2026-05-11 16:56:40.649   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\uninstallReg.bat
+2026-05-11 16:56:40.649   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:40.649   Installing the file.
+2026-05-11 16:56:40.649   Successfully installed the file.
+2026-05-11 16:56:40.649   -- File entry --
+2026-05-11 16:56:40.649   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\ACPIDriverDll.dll
+2026-05-11 16:56:40.649   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:40.649   Installing the file.
+2026-05-11 16:56:40.713   Successfully installed the file.
+2026-05-11 16:56:40.713   -- File entry --
+2026-05-11 16:56:40.713   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\DisplayInfo.dll
+2026-05-11 16:56:40.713   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:40.713   Installing the file.
+2026-05-11 16:56:40.744   Successfully installed the file.
+2026-05-11 16:56:40.744   -- File entry --
+2026-05-11 16:56:40.744   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\displayUtil.exe
+2026-05-11 16:56:40.744   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:40.744   Installing the file.
+2026-05-11 16:56:40.760   Successfully installed the file.
+2026-05-11 16:56:40.760   -- File entry --
+2026-05-11 16:56:40.760   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\EntityFramework.dll
+2026-05-11 16:56:40.760   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:40.760   Installing the file.
+2026-05-11 16:56:40.823   Successfully installed the file.
+2026-05-11 16:56:40.823   -- File entry --
+2026-05-11 16:56:40.823   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\EntityFramework.SqlServer.dll
+2026-05-11 16:56:40.823   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:40.823   Installing the file.
+2026-05-11 16:56:40.838   Successfully installed the file.
+2026-05-11 16:56:40.838   -- File entry --
+2026-05-11 16:56:40.838   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\EntityFramework.SqlServer.xml
+2026-05-11 16:56:40.838   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:40.838   Installing the file.
+2026-05-11 16:56:40.838   Successfully installed the file.
+2026-05-11 16:56:40.838   -- File entry --
+2026-05-11 16:56:40.838   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\EntityFramework.xml
+2026-05-11 16:56:40.838   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:40.838   Installing the file.
+2026-05-11 16:56:40.854   Successfully installed the file.
+2026-05-11 16:56:40.854   -- File entry --
+2026-05-11 16:56:40.854   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\GCUService.exe
+2026-05-11 16:56:40.854   Time stamp of our file: 2026-05-06 16:03:00.000
+2026-05-11 16:56:40.854   Installing the file.
+2026-05-11 16:56:41.247   Successfully installed the file.
+2026-05-11 16:56:41.247   -- File entry --
+2026-05-11 16:56:41.247   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\GCUServicePlugin.dll
+2026-05-11 16:56:41.247   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:41.247   Installing the file.
+2026-05-11 16:56:41.247   Successfully installed the file.
+2026-05-11 16:56:41.247   -- File entry --
+2026-05-11 16:56:41.247   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\GCUUtil.exe
+2026-05-11 16:56:41.247   Time stamp of our file: 2025-11-27 15:43:46.000
+2026-05-11 16:56:41.247   Installing the file.
+2026-05-11 16:56:41.247   Successfully installed the file.
+2026-05-11 16:56:41.247   -- File entry --
+2026-05-11 16:56:41.263   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\GPUInfoDLL.dll
+2026-05-11 16:56:41.263   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:41.263   Installing the file.
+2026-05-11 16:56:41.295   Successfully installed the file.
+2026-05-11 16:56:41.295   -- File entry --
+2026-05-11 16:56:41.295   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\IntelOverclockingSDK.dll
+2026-05-11 16:56:41.295   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:41.295   Installing the file.
+2026-05-11 16:56:41.310   Successfully installed the file.
+2026-05-11 16:56:41.310   -- File entry --
+2026-05-11 16:56:41.310   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\Microsoft.Bcl.AsyncInterfaces.dll
+2026-05-11 16:56:41.310   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:41.310   Installing the file.
+2026-05-11 16:56:41.310   Successfully installed the file.
+2026-05-11 16:56:41.310   -- File entry --
+2026-05-11 16:56:41.310   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\Microsoft.Toolkit.Uwp.Notifications.dll
+2026-05-11 16:56:41.310   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:41.310   Installing the file.
+2026-05-11 16:56:41.310   Successfully installed the file.
+2026-05-11 16:56:41.310   -- File entry --
+2026-05-11 16:56:41.310   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\Newtonsoft.Json.dll
+2026-05-11 16:56:41.310   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:41.310   Installing the file.
+2026-05-11 16:56:41.326   Successfully installed the file.
+2026-05-11 16:56:41.326   -- File entry --
+2026-05-11 16:56:41.326   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\NLog.dll
+2026-05-11 16:56:41.326   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:41.326   Installing the file.
+2026-05-11 16:56:41.342   Successfully installed the file.
+2026-05-11 16:56:41.342   -- File entry --
+2026-05-11 16:56:41.342   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\NVControlSetting.dll
+2026-05-11 16:56:41.342   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:41.342   Installing the file.
+2026-05-11 16:56:41.389   Successfully installed the file.
+2026-05-11 16:56:41.389   -- File entry --
+2026-05-11 16:56:41.389   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\oled_care.scr
+2026-05-11 16:56:41.389   Time stamp of our file: 2026-04-30 09:42:54.000
+2026-05-11 16:56:41.389   Installing the file.
+2026-05-11 16:56:41.911   Successfully installed the file.
+2026-05-11 16:56:41.911   -- File entry --
+2026-05-11 16:56:41.911   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\OSDTpDetect.exe
+2026-05-11 16:56:41.911   Time stamp of our file: 2026-04-22 11:13:42.000
+2026-05-11 16:56:41.911   Installing the file.
+2026-05-11 16:56:41.943   Successfully installed the file.
+2026-05-11 16:56:41.943   -- File entry --
+2026-05-11 16:56:41.943   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\OTA.exe
+2026-05-11 16:56:41.943   Time stamp of our file: 2025-12-18 15:22:58.000
+2026-05-11 16:56:41.943   Installing the file.
+2026-05-11 16:56:42.309   Successfully installed the file.
+2026-05-11 16:56:42.309   -- File entry --
+2026-05-11 16:56:42.309   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\RegistryUtils.dll
+2026-05-11 16:56:42.309   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.309   Installing the file.
+2026-05-11 16:56:42.310   Successfully installed the file.
+2026-05-11 16:56:42.310   -- File entry --
+2026-05-11 16:56:42.310   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\RestSharp.dll
+2026-05-11 16:56:42.310   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.310   Installing the file.
+2026-05-11 16:56:42.313   Successfully installed the file.
+2026-05-11 16:56:42.313   -- File entry --
+2026-05-11 16:56:42.313   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\rtknrai.exe
+2026-05-11 16:56:42.313   Time stamp of our file: 2025-12-23 16:44:38.000
+2026-05-11 16:56:42.313   Installing the file.
+2026-05-11 16:56:42.354   Successfully installed the file.
+2026-05-11 16:56:42.354   -- File entry --
+2026-05-11 16:56:42.354   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\SensorsData.Analytics.dll
+2026-05-11 16:56:42.354   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.354   Installing the file.
+2026-05-11 16:56:42.354   Successfully installed the file.
+2026-05-11 16:56:42.354   -- File entry --
+2026-05-11 16:56:42.354   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\snynrai.dll
+2026-05-11 16:56:42.354   Time stamp of our file: 2025-12-23 16:44:38.000
+2026-05-11 16:56:42.354   Installing the file.
+2026-05-11 16:56:42.354   Successfully installed the file.
+2026-05-11 16:56:42.354   -- File entry --
+2026-05-11 16:56:42.354   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\SQLite.Interop.dll
+2026-05-11 16:56:42.354   Time stamp of our file: 2025-10-29 09:38:46.000
+2026-05-11 16:56:42.354   Installing the file.
+2026-05-11 16:56:42.401   Successfully installed the file.
+2026-05-11 16:56:42.401   -- File entry --
+2026-05-11 16:56:42.401   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\sysConUtil.exe
+2026-05-11 16:56:42.401   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.401   Installing the file.
+2026-05-11 16:56:42.401   Successfully installed the file.
+2026-05-11 16:56:42.401   -- File entry --
+2026-05-11 16:56:42.401   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\System.Data.SQLite.dll
+2026-05-11 16:56:42.401   Time stamp of our file: 2025-10-29 09:38:46.000
+2026-05-11 16:56:42.401   Installing the file.
+2026-05-11 16:56:42.417   Successfully installed the file.
+2026-05-11 16:56:42.417   -- File entry --
+2026-05-11 16:56:42.417   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\System.Management.Automation.dll
+2026-05-11 16:56:42.417   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.417   Installing the file.
+2026-05-11 16:56:42.433   Successfully installed the file.
+2026-05-11 16:56:42.433   -- File entry --
+2026-05-11 16:56:42.433   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\SystemHelper.exe
+2026-05-11 16:56:42.433   Time stamp of our file: 2025-09-12 16:18:18.000
+2026-05-11 16:56:42.433   Installing the file.
+2026-05-11 16:56:42.433   Successfully installed the file.
+2026-05-11 16:56:42.433   -- File entry --
+2026-05-11 16:56:42.433   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UEFI_Firmware.dll
+2026-05-11 16:56:42.433   Time stamp of our file: 2026-01-02 10:20:28.000
+2026-05-11 16:56:42.433   Installing the file.
+2026-05-11 16:56:42.433   Successfully installed the file.
+2026-05-11 16:56:42.433   -- File entry --
+2026-05-11 16:56:42.433   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UWAirplane.dll
+2026-05-11 16:56:42.433   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.433   Installing the file.
+2026-05-11 16:56:42.449   Successfully installed the file.
+2026-05-11 16:56:42.449   -- File entry --
+2026-05-11 16:56:42.449   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UWDiskInfo.dll
+2026-05-11 16:56:42.449   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.449   Installing the file.
+2026-05-11 16:56:42.480   Successfully installed the file.
+2026-05-11 16:56:42.480   -- File entry --
+2026-05-11 16:56:42.480   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\AppSettings\AppProfileBinding.json
+2026-05-11 16:56:42.480   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.480   Installing the file.
+2026-05-11 16:56:42.480   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\AppSettings
+2026-05-11 16:56:42.480   Successfully installed the file.
+2026-05-11 16:56:42.480   -- File entry --
+2026-05-11 16:56:42.480   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\AppSettings\AppProfileBindingPowerSaving.json
+2026-05-11 16:56:42.480   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.480   Installing the file.
+2026-05-11 16:56:42.480   Successfully installed the file.
+2026-05-11 16:56:42.480   -- File entry --
+2026-05-11 16:56:42.480   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\AppSettings\GamingMonitor.json
+2026-05-11 16:56:42.480   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.480   Installing the file.
+2026-05-11 16:56:42.480   Successfully installed the file.
+2026-05-11 16:56:42.480   -- File entry --
+2026-05-11 16:56:42.480   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\AppSettings\KeyboardManager.json
+2026-05-11 16:56:42.480   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.480   Installing the file.
+2026-05-11 16:56:42.480   Successfully installed the file.
+2026-05-11 16:56:42.480   -- File entry --
+2026-05-11 16:56:42.480   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\BTSavingSettings\BTSavingSettings.json
+2026-05-11 16:56:42.496   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.496   Installing the file.
+2026-05-11 16:56:42.496   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\BTSavingSettings
+2026-05-11 16:56:42.496   Successfully installed the file.
+2026-05-11 16:56:42.496   -- File entry --
+2026-05-11 16:56:42.496   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\Command\CC.xml
+2026-05-11 16:56:42.496   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.496   Installing the file.
+2026-05-11 16:56:42.496   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\Command
+2026-05-11 16:56:42.496   Successfully installed the file.
+2026-05-11 16:56:42.496   -- File entry --
+2026-05-11 16:56:42.496   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\Command\ControlCenter.bat
+2026-05-11 16:56:42.496   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.496   Installing the file.
+2026-05-11 16:56:42.496   Successfully installed the file.
+2026-05-11 16:56:42.496   -- File entry --
+2026-05-11 16:56:42.496   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\Command\disableAMDAudioCoProcessor.ps1
+2026-05-11 16:56:42.496   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.496   Installing the file.
+2026-05-11 16:56:42.496   Successfully installed the file.
+2026-05-11 16:56:42.496   -- File entry --
+2026-05-11 16:56:42.496   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\Command\disableDGpu.ps1
+2026-05-11 16:56:42.496   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.496   Installing the file.
+2026-05-11 16:56:42.496   Successfully installed the file.
+2026-05-11 16:56:42.496   -- File entry --
+2026-05-11 16:56:42.496   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\Command\disableWebcam.ps1
+2026-05-11 16:56:42.496   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.496   Installing the file.
+2026-05-11 16:56:42.496   Successfully installed the file.
+2026-05-11 16:56:42.496   -- File entry --
+2026-05-11 16:56:42.496   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\Command\enableAMDAudioCoProcessor.ps1
+2026-05-11 16:56:42.496   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.496   Installing the file.
+2026-05-11 16:56:42.496   Successfully installed the file.
+2026-05-11 16:56:42.496   -- File entry --
+2026-05-11 16:56:42.496   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\Command\enableDGpu.ps1
+2026-05-11 16:56:42.496   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.496   Installing the file.
+2026-05-11 16:56:42.496   Successfully installed the file.
+2026-05-11 16:56:42.496   -- File entry --
+2026-05-11 16:56:42.496   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\Command\enableWebcam.ps1
+2026-05-11 16:56:42.496   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.496   Installing the file.
+2026-05-11 16:56:42.496   Successfully installed the file.
+2026-05-11 16:56:42.496   -- File entry --
+2026-05-11 16:56:42.496   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\Command\GetGpuUsage.ps1
+2026-05-11 16:56:42.496   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.496   Installing the file.
+2026-05-11 16:56:42.496   Successfully installed the file.
+2026-05-11 16:56:42.496   -- File entry --
+2026-05-11 16:56:42.496   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\Command\LogonUserName.ps1
+2026-05-11 16:56:42.496   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.496   Installing the file.
+2026-05-11 16:56:42.496   Successfully installed the file.
+2026-05-11 16:56:42.496   -- File entry --
+2026-05-11 16:56:42.496   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\Command\ScanforHardwareChange.ps1
+2026-05-11 16:56:42.496   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.496   Installing the file.
+2026-05-11 16:56:42.496   Successfully installed the file.
+2026-05-11 16:56:42.496   -- File entry --
+2026-05-11 16:56:42.496   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\Command\SearchCamStatus.ps1
+2026-05-11 16:56:42.496   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.496   Installing the file.
+2026-05-11 16:56:42.496   Successfully installed the file.
+2026-05-11 16:56:42.496   -- File entry --
+2026-05-11 16:56:42.496   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\Config\DeviceBase64.dll
+2026-05-11 16:56:42.496   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.496   Installing the file.
+2026-05-11 16:56:42.496   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\Config
+2026-05-11 16:56:42.496   Successfully installed the file.
+2026-05-11 16:56:42.496   -- File entry --
+2026-05-11 16:56:42.496   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\DisplayProfile\DisplayTable.json
+2026-05-11 16:56:42.496   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.496   Installing the file.
+2026-05-11 16:56:42.496   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\DisplayProfile
+2026-05-11 16:56:42.496   Successfully installed the file.
+2026-05-11 16:56:42.496   -- File entry --
+2026-05-11 16:56:42.496   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\GPUPowerSavingSettings\GPUPowerSavingSettings.json
+2026-05-11 16:56:42.496   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.496   Installing the file.
+2026-05-11 16:56:42.496   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\GPUPowerSavingSettings
+2026-05-11 16:56:42.496   Successfully installed the file.
+2026-05-11 16:56:42.496   -- File entry --
+2026-05-11 16:56:42.496   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\KeyboardManager\settings.json
+2026-05-11 16:56:42.496   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.496   Installing the file.
+2026-05-11 16:56:42.496   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\KeyboardManager
+2026-05-11 16:56:42.496   Successfully installed the file.
+2026-05-11 16:56:42.496   -- File entry --
+2026-05-11 16:56:42.496   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\LCSavingSettings\LCSavingSettings.json
+2026-05-11 16:56:42.496   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.496   Installing the file.
+2026-05-11 16:56:42.496   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\LCSavingSettings
+2026-05-11 16:56:42.496   Successfully installed the file.
+2026-05-11 16:56:42.496   -- File entry --
+2026-05-11 16:56:42.496   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\License\protocol_en.html
+2026-05-11 16:56:42.496   Time stamp of our file: 2026-01-05 16:39:46.000
+2026-05-11 16:56:42.496   Installing the file.
+2026-05-11 16:56:42.496   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\License
+2026-05-11 16:56:42.512   Successfully installed the file.
+2026-05-11 16:56:42.512   -- File entry --
+2026-05-11 16:56:42.512   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\License\protocol_en.rtf
+2026-05-11 16:56:42.512   Time stamp of our file: 2026-01-05 16:39:46.000
+2026-05-11 16:56:42.512   Installing the file.
+2026-05-11 16:56:42.512   Successfully installed the file.
+2026-05-11 16:56:42.512   -- File entry --
+2026-05-11 16:56:42.512   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\License\protocol_zh.html
+2026-05-11 16:56:42.512   Time stamp of our file: 2026-01-05 13:50:14.000
+2026-05-11 16:56:42.512   Installing the file.
+2026-05-11 16:56:42.512   Successfully installed the file.
+2026-05-11 16:56:42.512   -- File entry --
+2026-05-11 16:56:42.512   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\License\protocol_zh.rtf
+2026-05-11 16:56:42.512   Time stamp of our file: 2026-01-05 13:50:14.000
+2026-05-11 16:56:42.512   Installing the file.
+2026-05-11 16:56:42.512   Successfully installed the file.
+2026-05-11 16:56:42.512   -- File entry --
+2026-05-11 16:56:42.512   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\LiquidHWOC\LiquidHWOC.json
+2026-05-11 16:56:42.512   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.512   Installing the file.
+2026-05-11 16:56:42.512   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\LiquidHWOC
+2026-05-11 16:56:42.512   Successfully installed the file.
+2026-05-11 16:56:42.512   -- File entry --
+2026-05-11 16:56:42.512   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\SQLiteDB\GamdeMode.db
+2026-05-11 16:56:42.512   Time stamp of our file: 2026-01-15 19:30:08.000
+2026-05-11 16:56:42.512   Installing the file.
+2026-05-11 16:56:42.512   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\SQLiteDB
+2026-05-11 16:56:42.512   Successfully installed the file.
+2026-05-11 16:56:42.512   -- File entry --
+2026-05-11 16:56:42.512   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\DefaultFanTable_Gaming.json
+2026-05-11 16:56:42.512   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.512   Installing the file.
+2026-05-11 16:56:42.512   Successfully installed the file.
+2026-05-11 16:56:42.512   -- File entry --
+2026-05-11 16:56:42.512   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\DefaultFanTable_Office.json
+2026-05-11 16:56:42.512   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.512   Installing the file.
+2026-05-11 16:56:42.512   Successfully installed the file.
+2026-05-11 16:56:42.512   -- File entry --
+2026-05-11 16:56:42.512   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\DefaultFanTable_Turbo.json
+2026-05-11 16:56:42.512   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.512   Installing the file.
+2026-05-11 16:56:42.512   Successfully installed the file.
+2026-05-11 16:56:42.512   -- File entry --
+2026-05-11 16:56:42.512   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\M1T1.json
+2026-05-11 16:56:42.512   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.512   Installing the file.
+2026-05-11 16:56:42.512   Successfully installed the file.
+2026-05-11 16:56:42.512   -- File entry --
+2026-05-11 16:56:42.512   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\M1T2.json
+2026-05-11 16:56:42.512   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.512   Installing the file.
+2026-05-11 16:56:42.512   Successfully installed the file.
+2026-05-11 16:56:42.512   -- File entry --
+2026-05-11 16:56:42.512   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\M1T3.json
+2026-05-11 16:56:42.512   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.512   Installing the file.
+2026-05-11 16:56:42.512   Successfully installed the file.
+2026-05-11 16:56:42.512   -- File entry --
+2026-05-11 16:56:42.512   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\M1T4.json
+2026-05-11 16:56:42.512   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.512   Installing the file.
+2026-05-11 16:56:42.512   Successfully installed the file.
+2026-05-11 16:56:42.512   -- File entry --
+2026-05-11 16:56:42.512   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\M1T5.json
+2026-05-11 16:56:42.512   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.512   Installing the file.
+2026-05-11 16:56:42.512   Successfully installed the file.
+2026-05-11 16:56:42.512   -- File entry --
+2026-05-11 16:56:42.512   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\M2T1.json
+2026-05-11 16:56:42.512   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.512   Installing the file.
+2026-05-11 16:56:42.512   Successfully installed the file.
+2026-05-11 16:56:42.512   -- File entry --
+2026-05-11 16:56:42.512   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\M2T2.json
+2026-05-11 16:56:42.512   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.512   Installing the file.
+2026-05-11 16:56:42.527   Successfully installed the file.
+2026-05-11 16:56:42.527   -- File entry --
+2026-05-11 16:56:42.527   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\M2T3.json
+2026-05-11 16:56:42.527   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.527   Installing the file.
+2026-05-11 16:56:42.527   Successfully installed the file.
+2026-05-11 16:56:42.527   -- File entry --
+2026-05-11 16:56:42.527   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\M2T4.json
+2026-05-11 16:56:42.527   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.527   Installing the file.
+2026-05-11 16:56:42.527   Successfully installed the file.
+2026-05-11 16:56:42.527   -- File entry --
+2026-05-11 16:56:42.527   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\M2T5.json
+2026-05-11 16:56:42.527   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.527   Installing the file.
+2026-05-11 16:56:42.527   Successfully installed the file.
+2026-05-11 16:56:42.527   -- File entry --
+2026-05-11 16:56:42.527   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\M3T1.json
+2026-05-11 16:56:42.527   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.527   Installing the file.
+2026-05-11 16:56:42.527   Successfully installed the file.
+2026-05-11 16:56:42.527   -- File entry --
+2026-05-11 16:56:42.527   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\M3T2.json
+2026-05-11 16:56:42.527   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.527   Installing the file.
+2026-05-11 16:56:42.527   Successfully installed the file.
+2026-05-11 16:56:42.527   -- File entry --
+2026-05-11 16:56:42.527   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\M3T3.json
+2026-05-11 16:56:42.527   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.527   Installing the file.
+2026-05-11 16:56:42.527   Successfully installed the file.
+2026-05-11 16:56:42.527   -- File entry --
+2026-05-11 16:56:42.527   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\M3T4.json
+2026-05-11 16:56:42.527   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.527   Installing the file.
+2026-05-11 16:56:42.527   Successfully installed the file.
+2026-05-11 16:56:42.527   -- File entry --
+2026-05-11 16:56:42.527   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\M3T5.json
+2026-05-11 16:56:42.527   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.527   Installing the file.
+2026-05-11 16:56:42.527   Successfully installed the file.
+2026-05-11 16:56:42.527   -- File entry --
+2026-05-11 16:56:42.527   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\M4T1.json
+2026-05-11 16:56:42.527   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.527   Installing the file.
+2026-05-11 16:56:42.527   Successfully installed the file.
+2026-05-11 16:56:42.527   -- File entry --
+2026-05-11 16:56:42.527   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\M4T2.json
+2026-05-11 16:56:42.527   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.527   Installing the file.
+2026-05-11 16:56:42.527   Successfully installed the file.
+2026-05-11 16:56:42.527   -- File entry --
+2026-05-11 16:56:42.527   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\M4T3.json
+2026-05-11 16:56:42.527   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.527   Installing the file.
+2026-05-11 16:56:42.527   Successfully installed the file.
+2026-05-11 16:56:42.527   -- File entry --
+2026-05-11 16:56:42.527   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\M4T4.json
+2026-05-11 16:56:42.527   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.527   Installing the file.
+2026-05-11 16:56:42.527   Successfully installed the file.
+2026-05-11 16:56:42.527   -- File entry --
+2026-05-11 16:56:42.527   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserFanTables\M4T5.json
+2026-05-11 16:56:42.527   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.527   Installing the file.
+2026-05-11 16:56:42.534   Successfully installed the file.
+2026-05-11 16:56:42.534   -- File entry --
+2026-05-11 16:56:42.534   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserPofiles\MainOption.json
+2026-05-11 16:56:42.534   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.534   Installing the file.
+2026-05-11 16:56:42.534   Creating directory: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserPofiles
+2026-05-11 16:56:42.534   Successfully installed the file.
+2026-05-11 16:56:42.534   -- File entry --
+2026-05-11 16:56:42.534   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserPofiles\Mode1_Profile1.json
+2026-05-11 16:56:42.534   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.534   Installing the file.
+2026-05-11 16:56:42.534   Successfully installed the file.
+2026-05-11 16:56:42.534   -- File entry --
+2026-05-11 16:56:42.534   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserPofiles\Mode1_Profile2.json
+2026-05-11 16:56:42.534   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.534   Installing the file.
+2026-05-11 16:56:42.534   Successfully installed the file.
+2026-05-11 16:56:42.534   -- File entry --
+2026-05-11 16:56:42.534   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserPofiles\Mode2_Profile1.json
+2026-05-11 16:56:42.534   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.534   Installing the file.
+2026-05-11 16:56:42.534   Successfully installed the file.
+2026-05-11 16:56:42.534   -- File entry --
+2026-05-11 16:56:42.534   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserPofiles\Mode2_Profile2.json
+2026-05-11 16:56:42.534   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.534   Installing the file.
+2026-05-11 16:56:42.534   Successfully installed the file.
+2026-05-11 16:56:42.534   -- File entry --
+2026-05-11 16:56:42.534   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserPofiles\Mode3_Profile1.json
+2026-05-11 16:56:42.534   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.534   Installing the file.
+2026-05-11 16:56:42.534   Successfully installed the file.
+2026-05-11 16:56:42.534   -- File entry --
+2026-05-11 16:56:42.534   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserPofiles\Mode3_Profile2.json
+2026-05-11 16:56:42.534   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.534   Installing the file.
+2026-05-11 16:56:42.534   Successfully installed the file.
+2026-05-11 16:56:42.534   -- File entry --
+2026-05-11 16:56:42.534   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserPofiles\Mode4_Profile1.json
+2026-05-11 16:56:42.534   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.534   Installing the file.
+2026-05-11 16:56:42.534   Successfully installed the file.
+2026-05-11 16:56:42.534   -- File entry --
+2026-05-11 16:56:42.534   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserPofiles\Mode4_Profile2.json
+2026-05-11 16:56:42.534   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.534   Installing the file.
+2026-05-11 16:56:42.534   Successfully installed the file.
+2026-05-11 16:56:42.534   -- File entry --
+2026-05-11 16:56:42.534   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserPofiles\Mode4_Profile3.json
+2026-05-11 16:56:42.534   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.534   Installing the file.
+2026-05-11 16:56:42.534   Successfully installed the file.
+2026-05-11 16:56:42.534   -- File entry --
+2026-05-11 16:56:42.534   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserPofiles\Mode4_Profile4.json
+2026-05-11 16:56:42.534   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.534   Installing the file.
+2026-05-11 16:56:42.543   Successfully installed the file.
+2026-05-11 16:56:42.543   -- File entry --
+2026-05-11 16:56:42.543   Dest filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\MyControlCenter\UserPofiles\Mode4_Profile5.json
+2026-05-11 16:56:42.543   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.543   Installing the file.
+2026-05-11 16:56:42.543   Successfully installed the file.
+2026-05-11 16:56:42.543   -- File entry --
+2026-05-11 16:56:42.543   Dest filename: C:\Program Files\OEM\机械革命控制中心\RGBKeyboard.reg
+2026-05-11 16:56:42.543   Time stamp of our file: 2025-10-23 16:26:14.000
+2026-05-11 16:56:42.543   Installing the file.
+2026-05-11 16:56:42.543   Successfully installed the file.
+2026-05-11 16:56:42.543   -- File entry --
+2026-05-11 16:56:42.543   Dest filename: C:\Program Files\OEM\机械革命控制中心\GamingCenter\ControlCenterU.exe
+2026-05-11 16:56:42.543   Time stamp of our file: 2025-09-12 16:35:54.000
+2026-05-11 16:56:42.543   Installing the file.
+2026-05-11 16:56:42.543   Creating directory: C:\Program Files\OEM\机械革命控制中心\GamingCenter
+2026-05-11 16:56:42.543   Successfully installed the file.
+2026-05-11 16:56:42.543   -- File entry --
+2026-05-11 16:56:42.543   Dest filename: C:\Program Files\OEM\机械革命控制中心\GamingCenter\GamingCenterU.exe
+2026-05-11 16:56:42.543   Time stamp of our file: 2025-09-12 16:35:54.000
+2026-05-11 16:56:42.543   Installing the file.
+2026-05-11 16:56:42.543   Successfully installed the file.
+2026-05-11 16:56:42.543   -- File entry --
+2026-05-11 16:56:42.543   Dest filename: C:\Program Files\OEM\机械革命控制中心\DefaultTool\DefaultTool.exe
+2026-05-11 16:56:42.543   Time stamp of our file: 2026-05-06 16:03:06.000
+2026-05-11 16:56:42.543   Installing the file.
+2026-05-11 16:56:42.543   Creating directory: C:\Program Files\OEM\机械革命控制中心\DefaultTool
+2026-05-11 16:56:42.575   Successfully installed the file.
+2026-05-11 16:56:42.575   -- File entry --
+2026-05-11 16:56:42.575   Dest filename: C:\Program Files\OEM\机械革命控制中心\DefaultTool\processcontrol.reg
+2026-05-11 16:56:42.575   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.575   Installing the file.
+2026-05-11 16:56:42.575   Successfully installed the file.
+2026-05-11 16:56:42.575   -- File entry --
+2026-05-11 16:56:42.575   Dest filename: C:\Program Files\OEM\机械革命控制中心\DefaultTool\UEFI_Firmware.dll
+2026-05-11 16:56:42.575   Time stamp of our file: 2026-01-02 10:20:28.000
+2026-05-11 16:56:42.575   Installing the file.
+2026-05-11 16:56:42.575   Successfully installed the file.
+2026-05-11 16:56:42.575   -- File entry --
+2026-05-11 16:56:42.575   Dest filename: C:\Program Files\OEM\机械革命控制中心\CreateShortcut\CreateShortcut_WINUI.exe
+2026-05-11 16:56:42.575   Time stamp of our file: 2026-01-23 19:31:10.000
+2026-05-11 16:56:42.575   Installing the file.
+2026-05-11 16:56:42.575   Creating directory: C:\Program Files\OEM\机械革命控制中心\CreateShortcut
+2026-05-11 16:56:42.575   Successfully installed the file.
+2026-05-11 16:56:42.575   -- File entry --
+2026-05-11 16:56:42.575   Dest filename: C:\Program Files\OEM\机械革命控制中心\CreateShortcut\Interop.Shell32.dll
+2026-05-11 16:56:42.575   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.575   Installing the file.
+2026-05-11 16:56:42.575   Successfully installed the file.
+2026-05-11 16:56:42.575   -- File entry --
+2026-05-11 16:56:42.575   Dest filename: C:\Program Files\OEM\机械革命控制中心\CreateShortcut\shell32.dll
+2026-05-11 16:56:42.575   Time stamp of our file: 2025-09-12 16:12:50.000
+2026-05-11 16:56:42.575   Installing the file.
+2026-05-11 16:56:42.685   Successfully installed the file.
+2026-05-11 16:56:42.685   -- File entry --
+2026-05-11 16:56:42.685   Dest filename: C:\Program Files\OEM\机械革命控制中心\CreateShortcut\System.Runtime.WindowsRuntime.dll
+2026-05-11 16:56:42.685   Time stamp of our file: 2026-01-23 19:31:10.000
+2026-05-11 16:56:42.685   Installing the file.
+2026-05-11 16:56:42.685   Successfully installed the file.
+2026-05-11 16:56:42.685   -- File entry --
+2026-05-11 16:56:42.685   Dest filename: C:\Program Files\OEM\机械革命控制中心\CreateShortcut\Windows.Foundation.FoundationContract.winmd
+2026-05-11 16:56:42.685   Time stamp of our file: 2026-01-23 19:31:10.000
+2026-05-11 16:56:42.685   Installing the file.
+2026-05-11 16:56:42.685   Successfully installed the file.
+2026-05-11 16:56:42.685   -- File entry --
+2026-05-11 16:56:42.685   Dest filename: C:\Program Files\OEM\机械革命控制中心\CreateShortcut\Windows.Foundation.UniversalApiContract.winmd
+2026-05-11 16:56:42.685   Time stamp of our file: 2026-01-23 19:31:10.000
+2026-05-11 16:56:42.685   Installing the file.
+2026-05-11 16:56:42.751   Successfully installed the file.
+2026-05-11 16:56:42.751   -- File entry --
+2026-05-11 16:56:42.751   Dest filename: C:\Program Files\OEM\机械革命控制中心\CreateShortcut\windows.winmd
+2026-05-11 16:56:42.751   Time stamp of our file: 2026-01-23 19:31:10.000
+2026-05-11 16:56:42.751   Installing the file.
+2026-05-11 16:56:42.751   Successfully installed the file.
+2026-05-11 16:56:42.751   -- File entry --
+2026-05-11 16:56:42.751   Dest filename: C:\Program Files\OEM\机械革命控制中心\ZipFiles\7z.dll
+2026-05-11 16:56:42.751   Time stamp of our file: 2025-09-12 16:41:18.000
+2026-05-11 16:56:42.751   Installing the file.
+2026-05-11 16:56:42.751   Creating directory: C:\Program Files\OEM\机械革命控制中心\ZipFiles
+2026-05-11 16:56:42.783   Successfully installed the file.
+2026-05-11 16:56:42.783   -- File entry --
+2026-05-11 16:56:42.783   Dest filename: C:\Program Files\OEM\机械革命控制中心\ZipFiles\7za.exe
+2026-05-11 16:56:42.783   Time stamp of our file: 2025-09-12 16:41:18.000
+2026-05-11 16:56:42.783   Installing the file.
+2026-05-11 16:56:42.796   Successfully installed the file.
+2026-05-11 16:56:42.796   -- File entry --
+2026-05-11 16:56:42.796   Dest filename: C:\Program Files\OEM\机械革命控制中心\ZipFiles\BT_DFU_FW.zip
+2026-05-11 16:56:42.796   Time stamp of our file: 2025-09-12 16:41:18.000
+2026-05-11 16:56:42.796   Installing the file.
+2026-05-11 16:56:42.811   Successfully installed the file.
+2026-05-11 16:56:42.811   -- File entry --
+2026-05-11 16:56:42.811   Dest filename: C:\Program Files\OEM\机械革命控制中心\ZipFiles\BT_DFU_Tool.zip
+2026-05-11 16:56:42.811   Time stamp of our file: 2025-09-12 16:41:18.000
+2026-05-11 16:56:42.811   Installing the file.
+2026-05-11 16:56:42.890   Successfully installed the file.
+2026-05-11 16:56:42.890   -- File entry --
+2026-05-11 16:56:42.890   Dest filename: C:\Program Files\OEM\机械革命控制中心\ZipFiles\HAIR_DFU_FW.zip
+2026-05-11 16:56:42.890   Time stamp of our file: 2025-09-12 16:41:18.000
+2026-05-11 16:56:42.890   Installing the file.
+2026-05-11 16:56:42.954   Successfully installed the file.
+2026-05-11 16:56:42.954   -- File entry --
+2026-05-11 16:56:42.954   Dest filename: C:\Program Files\OEM\机械革命控制中心\ZipFiles\UWACPIDriver.zip
+2026-05-11 16:56:42.954   Time stamp of our file: 2025-11-12 19:31:08.000
+2026-05-11 16:56:42.954   Installing the file.
+2026-05-11 16:56:42.954   Successfully installed the file.
+2026-05-11 16:56:42.954   -- File entry --
+2026-05-11 16:56:42.954   Dest filename: C:\Program Files\OEM\机械革命控制中心\RefreshShortcut\RefreshShortcut.exe
+2026-05-11 16:56:42.954   Time stamp of our file: 2026-01-23 19:31:10.000
+2026-05-11 16:56:42.954   Installing the file.
+2026-05-11 16:56:42.954   Creating directory: C:\Program Files\OEM\机械革命控制中心\RefreshShortcut
+2026-05-11 16:56:42.954   Successfully installed the file.
+2026-05-11 16:56:42.954   -- File entry --
+2026-05-11 16:56:42.954   Dest filename: C:\Program Files\OEM\机械革命控制中心\AistonePowerManagement\AistonePowerManagement.ppkg
+2026-05-11 16:56:42.954   Time stamp of our file: 2026-04-30 09:42:54.000
+2026-05-11 16:56:42.954   Installing the file.
+2026-05-11 16:56:42.954   Creating directory: C:\Program Files\OEM\机械革命控制中心\AistonePowerManagement
+2026-05-11 16:56:42.954   Successfully installed the file.
+2026-05-11 16:56:42.954   -- File entry --
+2026-05-11 16:56:42.954   Dest filename: C:\Program Files\OEM\机械革命控制中心\AistonePowerManagement\ReleaseNote.txt
+2026-05-11 16:56:42.954   Time stamp of our file: 2026-04-30 09:42:54.000
+2026-05-11 16:56:42.954   Installing the file.
+2026-05-11 16:56:42.954   Successfully installed the file.
+2026-05-11 16:56:42.954   -- Registry entry --
+2026-05-11 16:56:42.954   Key: HKEY_LOCAL_MACHINE\SOFTWARE\OEM\GamingCenter2
+2026-05-11 16:56:42.954   Value name: AppType
+2026-05-11 16:56:42.954   Creating or opening the key.
+2026-05-11 16:56:42.954   Creating or setting the value.
+2026-05-11 16:56:42.954   Successfully created or set the value.
+2026-05-11 16:56:42.954   -- Registry entry --
+2026-05-11 16:56:42.954   Key: HKEY_LOCAL_MACHINE\SOFTWARE\OEM\GamingCenter2
+2026-05-11 16:56:42.954   Value name: AppIcon
+2026-05-11 16:56:42.954   Creating or opening the key.
+2026-05-11 16:56:42.954   Creating or setting the value.
+2026-05-11 16:56:42.954   Successfully created or set the value.
+2026-05-11 16:56:42.954   -- Registry entry --
+2026-05-11 16:56:42.954   Key: HKEY_LOCAL_MACHINE\SOFTWARE\OEM\GamingCenter2
+2026-05-11 16:56:42.954   Value name: APPTarget
+2026-05-11 16:56:42.954   Creating or opening the key.
+2026-05-11 16:56:42.954   Creating or setting the value.
+2026-05-11 16:56:42.954   Successfully created or set the value.
+2026-05-11 16:56:42.954   -- Registry entry --
+2026-05-11 16:56:42.954   Key: HKEY_LOCAL_MACHINE\SOFTWARE\OEM\GamingCenter2
+2026-05-11 16:56:42.954   Value name: Language
+2026-05-11 16:56:42.954   Creating or opening the key.
+2026-05-11 16:56:42.954   Creating or setting the value.
+2026-05-11 16:56:42.954   Successfully created or set the value.
+2026-05-11 16:56:42.954   -- Registry entry --
+2026-05-11 16:56:42.954   Key: HKEY_LOCAL_MACHINE\SOFTWARE\OEM\GamingCenter2
+2026-05-11 16:56:42.954   Value name: CustomizeTarget
+2026-05-11 16:56:42.954   Creating or opening the key.
+2026-05-11 16:56:42.954   Creating or setting the value.
+2026-05-11 16:56:42.954   Successfully created or set the value.
+2026-05-11 16:56:42.954   -- Registry entry --
+2026-05-11 16:56:42.954   Key: HKEY_LOCAL_MACHINE\SOFTWARE\OEM\GamingCenter2
+2026-05-11 16:56:42.954   Value name: BridgeType
+2026-05-11 16:56:42.954   Creating or opening the key.
+2026-05-11 16:56:42.954   Creating or setting the value.
+2026-05-11 16:56:42.954   Successfully created or set the value.
+2026-05-11 16:56:42.954   -- Registry entry --
+2026-05-11 16:56:42.954   Key: HKEY_LOCAL_MACHINE\SOFTWARE\OEM\GamingCenter2
+2026-05-11 16:56:42.954   Value name: LanguageList
+2026-05-11 16:56:42.954   Creating or opening the key.
+2026-05-11 16:56:42.954   Creating or setting the value.
+2026-05-11 16:56:42.954   Successfully created or set the value.
+2026-05-11 16:56:42.954   -- Registry entry --
+2026-05-11 16:56:42.954   Key: HKEY_LOCAL_MACHINE\SOFTWARE\OEM\GamingCenter2
+2026-05-11 16:56:42.954   Value name: AutoDetectSystemLang
+2026-05-11 16:56:42.954   Creating or opening the key.
+2026-05-11 16:56:42.954   Creating or setting the value.
+2026-05-11 16:56:42.954   Successfully created or set the value.
+2026-05-11 16:56:42.954   -- Registry entry --
+2026-05-11 16:56:42.954   Key: HKEY_LOCAL_MACHINE\SOFTWARE\OEM\GamingCenter2
+2026-05-11 16:56:42.954   Value name: AppVersion
+2026-05-11 16:56:42.954   Creating or opening the key.
+2026-05-11 16:56:42.954   Creating or setting the value.
+2026-05-11 16:56:42.954   Successfully created or set the value.
+2026-05-11 16:56:42.954   -- Registry entry --
+2026-05-11 16:56:42.954   Key: HKEY_LOCAL_MACHINE\SOFTWARE\OEM\GamingCenter2
+2026-05-11 16:56:42.954   Value name: AppSubVersion
+2026-05-11 16:56:42.954   Creating or opening the key.
+2026-05-11 16:56:42.954   Creating or setting the value.
+2026-05-11 16:56:42.954   Successfully created or set the value.
+2026-05-11 16:56:42.954   -- Registry entry --
+2026-05-11 16:56:42.954   Key: HKEY_LOCAL_MACHINE\SOFTWARE\OEM\GamingCenter2
+2026-05-11 16:56:42.954   Value name: AppName
+2026-05-11 16:56:42.954   Creating or opening the key.
+2026-05-11 16:56:42.954   Creating or setting the value.
+2026-05-11 16:56:42.954   Successfully created or set the value.
+2026-05-11 16:56:42.954   -- Registry entry --
+2026-05-11 16:56:42.954   Key: HKEY_LOCAL_MACHINE\SOFTWARE\OEM\GamingCenter2
+2026-05-11 16:56:42.954   Value name: ColorCalibration
+2026-05-11 16:56:42.954   Creating or opening the key.
+2026-05-11 16:56:42.954   Creating or setting the value.
+2026-05-11 16:56:42.954   Successfully created or set the value.
+2026-05-11 16:56:42.954   -- Registry entry --
+2026-05-11 16:56:42.954   Key: HKEY_LOCAL_MACHINE\SOFTWARE\OEM\GamingCenter2
+2026-05-11 16:56:42.954   Value name: OsdOnly
+2026-05-11 16:56:42.954   Creating or opening the key.
+2026-05-11 16:56:42.954   Creating or setting the value.
+2026-05-11 16:56:42.954   Successfully created or set the value.
+2026-05-11 16:56:42.954   -- Registry entry --
+2026-05-11 16:56:42.954   Key: HKEY_LOCAL_MACHINE\SOFTWARE\OEM\GamingCenter2
+2026-05-11 16:56:42.954   Value name: MonitorSupport
+2026-05-11 16:56:42.954   Creating or opening the key.
+2026-05-11 16:56:42.954   Creating or setting the value.
+2026-05-11 16:56:42.954   Successfully created or set the value.
+2026-05-11 16:56:42.954   -- Registry entry --
+2026-05-11 16:56:42.954   Key: HKEY_LOCAL_MACHINE\SOFTWARE\OEM\GamingCenter2
+2026-05-11 16:56:42.954   Value name: SpeakerCalibrationRangeR
+2026-05-11 16:56:42.954   Creating or opening the key.
+2026-05-11 16:56:42.954   Creating or setting the value.
+2026-05-11 16:56:42.954   Successfully created or set the value.
+2026-05-11 16:56:42.954   -- Registry entry --
+2026-05-11 16:56:42.954   Key: HKEY_LOCAL_MACHINE\SOFTWARE\OEM\GamingCenter2
+2026-05-11 16:56:42.954   Value name: SpeakerCalibrationRangeL
+2026-05-11 16:56:42.954   Creating or opening the key.
+2026-05-11 16:56:42.954   Creating or setting the value.
+2026-05-11 16:56:42.954   Successfully created or set the value.
+2026-05-11 16:56:42.954   -- Registry entry --
+2026-05-11 16:56:42.954   Key: HKEY_LOCAL_MACHINE\SOFTWARE\OEM\GamingCenter2
+2026-05-11 16:56:42.954   Value name: SpeakerCalibrationClear
+2026-05-11 16:56:42.954   Creating or opening the key.
+2026-05-11 16:56:42.954   Creating or setting the value.
+2026-05-11 16:56:42.954   Successfully created or set the value.
+2026-05-11 16:56:42.954   -- Registry entry --
+2026-05-11 16:56:42.954   Key: HKEY_LOCAL_MACHINE\SOFTWARE\OEM\GamingCenter2
+2026-05-11 16:56:42.954   Value name: DebugMode
+2026-05-11 16:56:42.954   Creating or opening the key.
+2026-05-11 16:56:42.954   Creating or setting the value.
+2026-05-11 16:56:42.954   Successfully created or set the value.
+2026-05-11 16:56:42.954   -- Registry entry --
+2026-05-11 16:56:42.954   Key: HKEY_LOCAL_MACHINE\SOFTWARE\OEM\Aurora
+2026-05-11 16:56:42.954   Value name: AuroraSwitch
+2026-05-11 16:56:42.954   Creating or opening the key.
+2026-05-11 16:56:42.954   Creating or setting the value.
+2026-05-11 16:56:42.954   Successfully created or set the value.
+2026-05-11 16:56:42.954   Saving uninstall information.
+2026-05-11 16:56:42.954   Writing uninstaller messages: C:\Program Files\OEM\机械革命控制中心\unins000.msg
+2026-05-11 16:56:42.954   Creating new uninstall key: HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Uninstall\{6ea3ce12-b991-4b65-9f8d-b148eaaecd87}_is1
+2026-05-11 16:56:42.954   Writing uninstall key values.
+2026-05-11 16:56:42.954   Detected previous non administrative install? No
+2026-05-11 16:56:42.954   Detected previous administrative 32-bit install? No
+2026-05-11 16:56:42.969   Installation process succeeded.
+2026-05-11 16:56:42.969   -- Run entry --
+2026-05-11 16:56:42.969   Run as: Current user
+2026-05-11 16:56:42.969   Type: Exec
+2026-05-11 16:56:42.969   Filename: C:\Program Files\OEM\机械革命控制中心\ZipFiles\7za.exe
+2026-05-11 16:56:42.969   Parameters: x "C:\Program Files\OEM\机械革命控制中心\ZipFiles\UWACPIDriver.zip" -o"C:\Program Files\OEM\机械革命控制中心\" * -r -aoa
+2026-05-11 16:56:43.017   Process exit code: 0
+2026-05-11 16:56:43.017   -- Run entry --
+2026-05-11 16:56:43.017   Run as: Current user
+2026-05-11 16:56:43.017   Type: Exec
+2026-05-11 16:56:43.017   Filename: C:\Program Files\OEM\机械革命控制中心\AiStoneService\install.bat
+2026-05-11 16:56:43.643   Process exit code: 0
+2026-05-11 16:56:43.643   -- Run entry --
+2026-05-11 16:56:43.643   Run as: Current user
+2026-05-11 16:56:43.643   Type: Exec
+2026-05-11 16:56:43.643   Filename: reg.exe
+2026-05-11 16:56:43.643   Parameters: import "C:\Program Files\OEM\机械革命控制中心\RGBKeyboard.reg" /reg:64
+2026-05-11 16:56:43.913   Process exit code: 0
+2026-05-11 16:56:44.822   -- Run entry --
+2026-05-11 16:56:44.822   Run as: Current user
+2026-05-11 16:56:44.822   Type: Exec
+2026-05-11 16:56:44.822   Filename: powershell.exe
+2026-05-11 16:56:44.822   Parameters: -ExecutionPolicy Bypass -WindowStyle Hidden -Command "$eap='Stop'; if (-not (Get-AppxProvisionedPackage -Online | Where-Object { $_.DisplayName -like 'Microsoft.WindowsAppRuntime.1.7' })) { Add-AppxProvisionedPackage -Online -PackagePath '.\Dependencies\x64\Microsoft.WindowsAppRuntime.1.7.msix' -SkipLicense}"
+2026-05-11 16:56:47.756   Process exit code: 0
+2026-05-11 16:56:48.661   -- Run entry --
+2026-05-11 16:56:48.661   Run as: Current user
+2026-05-11 16:56:48.661   Type: Exec
+2026-05-11 16:56:48.661   Filename: powershell.exe
+2026-05-11 16:56:48.661   Parameters: -ExecutionPolicy Bypass -WindowStyle Hidden -Command "$eap='Stop'; Add-AppxProvisionedPackage -Online -PackagePath '.\CCU.WinUI.msix' -SkipLicense"
+2026-05-11 16:56:51.103   Process exit code: 0
+2026-05-11 16:56:52.017   -- Run entry --
+2026-05-11 16:56:52.017   Run as: Current user
+2026-05-11 16:56:52.017   Type: Exec
+2026-05-11 16:56:52.017   Filename: powershell.exe
+2026-05-11 16:56:52.017   Parameters: -ExecutionPolicy Bypass -WindowStyle Hidden -Command "$ErrorActionPreference='Stop'; Install-ProvisioningPackage -PackagePath '.\AistonePowerManagement.ppkg' -ForceInstall -QuietInstall"
+2026-05-11 16:57:01.180   Process exit code: 0
+2026-05-11 16:57:01.180   -- Run entry --
+2026-05-11 16:57:01.180   Run as: Current user
+2026-05-11 16:57:01.180   Type: Exec
+2026-05-11 16:57:01.180   Filename: C:\Program Files\OEM\机械革命控制中心\CreateShortcut\CreateShortcut_WINUI.exe
+2026-05-11 16:57:01.827   Process exit code: 0
+2026-05-11 16:57:01.827   -- Run entry --
+2026-05-11 16:57:01.827   Run as: Current user
+2026-05-11 16:57:01.827   Type: Exec
+2026-05-11 16:57:01.827   Filename: cmd.exe
+2026-05-11 16:57:01.827   Parameters: /c ie4uinit.exe -ClearIconCache
+2026-05-11 16:57:01.922   Process exit code: 0
+2026-05-11 16:57:01.922   -- Run entry --
+2026-05-11 16:57:01.922   Run as: Current user
+2026-05-11 16:57:01.922   Type: Exec
+2026-05-11 16:57:01.922   Filename: C:\Program Files\OEM\机械革命控制中心\RefreshShortcut\RefreshShortcut.exe
+2026-05-11 16:57:03.098   Process exit code: 0
+2026-05-11 16:57:03.098   -- Run entry --
+2026-05-11 16:57:03.098   Run as: Current user
+2026-05-11 16:57:03.098   Type: Exec
+2026-05-11 16:57:03.098   Filename: pnputil.exe
+2026-05-11 16:57:03.098   Parameters: -a "C:\Program Files\OEM\机械革命控制中心\UWACPIDriver\UWACPIDriver.inf"
+2026-05-11 16:57:03.273   Process exit code: 0
+2026-05-11 16:57:03.273   -- Run entry --
+2026-05-11 16:57:03.273   Run as: Current user
+2026-05-11 16:57:03.273   Type: Exec
+2026-05-11 16:57:03.273   Filename: C:\Program Files\OEM\机械革命控制中心\AirplaneDriver\devcon.exe
+2026-05-11 16:57:03.273   Parameters: remove acpi\INOU0000
+2026-05-11 16:57:03.342   Process exit code: 0
+2026-05-11 16:57:03.342   -- Run entry --
+2026-05-11 16:57:03.342   Run as: Current user
+2026-05-11 16:57:03.342   Type: Exec
+2026-05-11 16:57:03.342   Filename: C:\Program Files\OEM\机械革命控制中心\AirplaneDriver\devcon.exe
+2026-05-11 16:57:03.342   Parameters: /r update "C:\Program Files\OEM\机械革命控制中心\UWACPIDriver\UWACPIDriver.inf"" acpi\INOU0000
+2026-05-11 16:57:03.379   Process exit code: 2
+2026-05-11 16:57:03.379   -- Run entry --
+2026-05-11 16:57:03.379   Run as: Current user
+2026-05-11 16:57:03.379   Type: Exec
+2026-05-11 16:57:03.379   Filename: C:\Program Files\OEM\机械革命控制中心\AirplaneDriver\devcon.exe
+2026-05-11 16:57:03.379   Parameters: rescan
+2026-05-11 16:57:06.133   Process exit code: 0
+2026-05-11 16:57:06.133   -- Run entry --
+2026-05-11 16:57:06.133   Run as: Current user
+2026-05-11 16:57:06.133   Type: Exec
+2026-05-11 16:57:06.133   Filename: C:\Program Files\OEM\机械革命控制中心\ZipFiles\7za.exe
+2026-05-11 16:57:06.133   Parameters: x "C:\Program Files\OEM\机械革命控制中心\ZipFiles\BT_DFU_Tool.zip" -o"C:\ProgramData\" * -r -aoa
+2026-05-11 16:57:06.502   Process exit code: 0
+2026-05-11 16:57:06.502   -- Run entry --
+2026-05-11 16:57:06.502   Run as: Current user
+2026-05-11 16:57:06.502   Type: Exec
+2026-05-11 16:57:06.502   Filename: C:\Program Files\OEM\机械革命控制中心\ZipFiles\7za.exe
+2026-05-11 16:57:06.502   Parameters: x "C:\Program Files\OEM\机械革命控制中心\ZipFiles\BT_DFU_FW.zip" -o"C:\Temp\" * -r -aoa
+2026-05-11 16:57:06.548   Process exit code: 0
+2026-05-11 16:57:06.548   -- Run entry --
+2026-05-11 16:57:06.548   Run as: Current user
+2026-05-11 16:57:06.548   Type: Exec
+2026-05-11 16:57:06.548   Filename: C:\Program Files\OEM\机械革命控制中心\DefaultTool\DefaultTool.exe
+2026-05-11 16:57:06.548   Parameters: "56" -i
+2026-05-11 16:57:16.188   Process exit code: 0
+2026-05-11 16:57:17.211   Need to restart Windows? Yes
+2026-05-11 16:57:17.217   Will not restart Windows automatically.

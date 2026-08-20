@@ -1,0 +1,17 @@
+{
+  "GamingProfileIndex": 0,
+  "OfficeProfileIndex": 0,
+  "TurboProfileIndex": 0,
+  "CustomProfileIndex": 0,
+  "FanBoostEnable": 0,
+  "FanSafetyProtectNotify": 0,
+  "DefaultNotify": 0,
+  "BsodTimestampRestored": "2023-03-23T11:32:04.3376017+08:00",
+  "WhisperModeSwitch": 0,
+  "WhisperModeSetting": 0,
+  "WhisperModeMinFps_QUIETER": 0,
+  "WhisperModeMinFps_QUIET": 0,
+  "WhisperModeMinFps_BALANCED": 0,
+  "OperatingMode": 2,
+  "TurboGPUOCOffset": 105
+}

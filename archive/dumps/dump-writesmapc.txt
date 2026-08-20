@@ -1,0 +1,242 @@
+
+====================================================================================================
+Utility.SmartApcTableCtrl.WriteSMAPCTable
+  token=0x0600066f  signature=Utility.SmartApcTableCtrl.WriteSMAPCTable(System.String, Byte)
+  native=0x7fff40a14640  hotSize=922  codeBytes=924
+  direct calls to EC transports: 1
+0x7fff40a14640: push rbp
+0x7fff40a14641: push r14
+0x7fff40a14643: push rdi
+0x7fff40a14644: push rsi
+0x7fff40a14645: push rbx
+0x7fff40a14646: sub rsp,40h
+0x7fff40a1464a: lea rbp,[rsp+60h]
+0x7fff40a1464f: xor eax,eax
+0x7fff40a14651: mov [rbp-38h],rax
+0x7fff40a14655: mov [rbp-30h],rax
+0x7fff40a14659: mov [rbp-40h],rsp
+0x7fff40a1465d: mov rbx,rcx
+0x7fff40a14660: mov rsi,rdx
+0x7fff40a14663: mov edi,r8d
+0x7fff40a14666: xor eax,eax
+0x7fff40a14668: mov [rbp-24h],eax
+0x7fff40a1466b: cmp dword ptr [rbx+30h],0
+0x7fff40a1466f: jne short 00007FFF40A1467Eh
+0x7fff40a14671: xor eax,eax
+0x7fff40a14673: lea rsp,[rbp-20h]
+0x7fff40a14677: pop rbx
+0x7fff40a14678: pop rsi
+0x7fff40a14679: pop rdi
+0x7fff40a1467a: pop r14
+0x7fff40a1467c: pop rbp
+0x7fff40a1467d: ret
+0x7fff40a1467e: lea rdx,[rbp-38h]
+0x7fff40a14682: mov rcx,rbx
+0x7fff40a14685: call 00007FFF40A13AC0h    [call Utility.SmartApcTableCtrl.GetSMAPCTable()]
+0x7fff40a1468a: mov rcx,179CC398178h
+0x7fff40a14694: mov rcx,[rcx]
+0x7fff40a14697: cmp dword ptr [rcx+8],12h
+0x7fff40a1469b: jbe near ptr 00007FFF40A148FDh
+0x7fff40a146a1: mov r14,[rcx+0A0h]
+0x7fff40a146a8: mov rcx,179CC3F1B68h
+0x7fff40a146b2: mov rcx,[rcx]
+0x7fff40a146b5: call 00007FFF40427420h    [call ..(System.String)]
+0x7fff40a146ba: mov r8,rax
+0x7fff40a146bd: mov rdx,rsi
+0x7fff40a146c0: lea rcx,[r14+8]
+0x7fff40a146c4: mov rcx,[rcx]
+0x7fff40a146c7: call qword ptr [r14+18h]
+0x7fff40a146cb: test al,al
+0x7fff40a146cd: jne near ptr 00007FFF40A1483Ah
+0x7fff40a146d3: mov rcx,179CC398178h
+0x7fff40a146dd: mov rcx,[rcx]
+0x7fff40a146e0: cmp dword ptr [rcx+8],12h
+0x7fff40a146e4: jbe near ptr 00007FFF40A148FDh
+0x7fff40a146ea: mov r14,[rcx+0A0h]
+0x7fff40a146f1: mov rcx,179CC3F1B70h
+0x7fff40a146fb: mov rcx,[rcx]
+0x7fff40a146fe: call 00007FFF40427420h    [call ..(System.String)]
+0x7fff40a14703: mov r8,rax
+0x7fff40a14706: mov rdx,rsi
+0x7fff40a14709: lea rcx,[r14+8]
+0x7fff40a1470d: mov rcx,[rcx]
+0x7fff40a14710: call qword ptr [r14+18h]
+0x7fff40a14714: test al,al
+0x7fff40a14716: jne near ptr 00007FFF40A14843h
+0x7fff40a1471c: mov rcx,179CC398178h
+0x7fff40a14726: mov rcx,[rcx]
+0x7fff40a14729: cmp dword ptr [rcx+8],12h
+0x7fff40a1472d: jbe near ptr 00007FFF40A148FDh
+0x7fff40a14733: mov r14,[rcx+0A0h]
+0x7fff40a1473a: mov rcx,179CC3F1B78h
+0x7fff40a14744: mov rcx,[rcx]
+0x7fff40a14747: call 00007FFF40427420h    [call ..(System.String)]
+0x7fff40a1474c: mov r8,rax
+0x7fff40a1474f: mov rdx,rsi
+0x7fff40a14752: lea rcx,[r14+8]
+0x7fff40a14756: mov rcx,[rcx]
+0x7fff40a14759: call qword ptr [r14+18h]
+0x7fff40a1475d: test al,al
+0x7fff40a1475f: jne near ptr 00007FFF40A1484Ch
+0x7fff40a14765: mov rcx,179CC398178h
+0x7fff40a1476f: mov rcx,[rcx]
+0x7fff40a14772: cmp dword ptr [rcx+8],12h
+0x7fff40a14776: jbe near ptr 00007FFF40A148FDh
+0x7fff40a1477c: mov r14,[rcx+0A0h]
+0x7fff40a14783: mov rcx,179CC3F1B80h
+0x7fff40a1478d: mov rcx,[rcx]
+0x7fff40a14790: call 00007FFF40427420h    [call ..(System.String)]
+0x7fff40a14795: mov r8,rax
+0x7fff40a14798: mov rdx,rsi
+0x7fff40a1479b: lea rcx,[r14+8]
+0x7fff40a1479f: mov rcx,[rcx]
+0x7fff40a147a2: call qword ptr [r14+18h]
+0x7fff40a147a6: test al,al
+0x7fff40a147a8: jne near ptr 00007FFF40A14855h
+0x7fff40a147ae: mov rcx,179CC398178h
+0x7fff40a147b8: mov rcx,[rcx]
+0x7fff40a147bb: cmp dword ptr [rcx+8],12h
+0x7fff40a147bf: jbe near ptr 00007FFF40A148FDh
+0x7fff40a147c5: mov r14,[rcx+0A0h]
+0x7fff40a147cc: mov rcx,179CC3F1B88h
+0x7fff40a147d6: mov rcx,[rcx]
+0x7fff40a147d9: call 00007FFF40427420h    [call ..(System.String)]
+0x7fff40a147de: mov r8,rax
+0x7fff40a147e1: mov rdx,rsi
+0x7fff40a147e4: lea rcx,[r14+8]
+0x7fff40a147e8: mov rcx,[rcx]
+0x7fff40a147eb: call qword ptr [r14+18h]
+0x7fff40a147ef: test al,al
+0x7fff40a147f1: jne short 00007FFF40A1485Eh
+0x7fff40a147f3: mov rcx,179CC398178h
+0x7fff40a147fd: mov rcx,[rcx]
+0x7fff40a14800: cmp dword ptr [rcx+8],12h
+0x7fff40a14804: jbe near ptr 00007FFF40A148FDh
+0x7fff40a1480a: mov r14,[rcx+0A0h]
+0x7fff40a14811: mov rcx,179CC3F1B90h
+0x7fff40a1481b: mov rcx,[rcx]
+0x7fff40a1481e: call 00007FFF40427420h    [call ..(System.String)]
+0x7fff40a14823: mov r8,rax
+0x7fff40a14826: mov rdx,rsi
+0x7fff40a14829: lea rcx,[r14+8]
+0x7fff40a1482d: mov rcx,[rcx]
+0x7fff40a14830: call qword ptr [r14+18h]
+0x7fff40a14834: test al,al
+0x7fff40a14836: jne short 00007FFF40A14867h
+0x7fff40a14838: jmp short 00007FFF40A1486Eh
+0x7fff40a1483a: movzx ecx,dil
+0x7fff40a1483e: mov [rbp-38h],cl
+0x7fff40a14841: jmp short 00007FFF40A1486Eh
+0x7fff40a14843: movzx ecx,dil
+0x7fff40a14847: mov [rbp-37h],cl
+0x7fff40a1484a: jmp short 00007FFF40A1486Eh
+0x7fff40a1484c: movzx ecx,dil
+0x7fff40a14850: mov [rbp-36h],cl
+0x7fff40a14853: jmp short 00007FFF40A1486Eh
+0x7fff40a14855: movzx ecx,dil
+0x7fff40a14859: mov [rbp-34h],cl
+0x7fff40a1485c: jmp short 00007FFF40A1486Eh
+0x7fff40a1485e: movzx ecx,dil
+0x7fff40a14862: mov [rbp-33h],cl
+0x7fff40a14865: jmp short 00007FFF40A1486Eh
+0x7fff40a14867: movzx ecx,dil
+0x7fff40a1486b: mov [rbp-31h],cl
+0x7fff40a1486e: mov rcx,179CC398178h
+0x7fff40a14878: mov rcx,[rcx]
+0x7fff40a1487b: mov rax,rcx
+0x7fff40a1487e: cmp dword ptr [rax+8],72h
+0x7fff40a14882: jbe short 00007FFF40A148E9h
+0x7fff40a14884: mov rsi,[rax+3A0h]
+0x7fff40a1488b: cmp dword ptr [rcx+8],20h
+0x7fff40a1488f: jbe short 00007FFF40A148E9h
+0x7fff40a14891: mov rdi,[rcx+110h]
+0x7fff40a14898: mov rcx,7FFF408157E8h
+0x7fff40a148a2: call 00007FFF9FA79D00h    [call 0x00007fff9fa79d00]
+0x7fff40a148a7: mov rdx,rax
+0x7fff40a148aa: lea rcx,[rdi+8]
+0x7fff40a148ae: mov rcx,[rcx]
+0x7fff40a148b1: call qword ptr [rdi+18h]
+0x7fff40a148b4: mov rdx,rax
+0x7fff40a148b7: lea rcx,[rsi+8]
+0x7fff40a148bb: mov rcx,[rcx]
+0x7fff40a148be: call qword ptr [rsi+18h]
+0x7fff40a148c1: mov edx,eax
+0x7fff40a148c3: mov rcx,7FFF9DBA4FCAh
+0x7fff40a148cd: call 00007FFF9FBE0490h    [call 0x00007fff9fbe0490]
+0x7fff40a148d2: mov rdx,rax
+0x7fff40a148d5: mov rcx,[rbx+8]
+0x7fff40a148d9: cmp [rcx],ecx
+0x7fff40a148db: call 00007FFF40A0E360h    [call MyECIO.AcpiCtrl.WriteSmartApcTableByDll(Byte[])]
+0x7fff40a148e0: mov dword ptr [rbp-24h],1
+0x7fff40a148e7: jmp short 00007FFF40A148EFh
+0x7fff40a148e9: call 00007FFF9FED6620h    [call 0x00007fff9fed6620]
+0x7fff40a148ee: int 3
+0x7fff40a148ef: mov eax,[rbp-24h]
+0x7fff40a148f2: lea rsp,[rbp-20h]
+0x7fff40a148f6: pop rbx
+0x7fff40a148f7: pop rsi
+0x7fff40a148f8: pop rdi
+0x7fff40a148f9: pop r14
+0x7fff40a148fb: pop rbp
+0x7fff40a148fc: ret
+0x7fff40a148fd: call 00007FFF9FED6620h    [call 0x00007fff9fed6620]
+0x7fff40a14902: int 3
+0x7fff40a14903: push rbp
+0x7fff40a14904: push r14
+0x7fff40a14906: push rdi
+0x7fff40a14907: push rsi
+0x7fff40a14908: push rbx
+0x7fff40a14909: sub rsp,30h
+0x7fff40a1490d: mov rbp,[rcx+20h]
+0x7fff40a14911: mov [rsp+20h],rbp
+0x7fff40a14916: lea rbp,[rbp+60h]
+0x7fff40a1491a: mov rsi,rdx
+0x7fff40a1491d: mov rcx,179CC398178h
+0x7fff40a14927: mov rcx,[rcx]
+0x7fff40a1492a: cmp dword ptr [rcx+8],1Dh
+0x7fff40a1492e: jbe near ptr 00007FFF40A149D4h
+0x7fff40a14934: mov rdi,[rcx+0F8h]
+0x7fff40a1493b: mov rcx,179CC3F19E0h
+0x7fff40a14945: mov rcx,[rcx]
+0x7fff40a14948: call 00007FFF40427420h    [call ..(System.String)]
+0x7fff40a1494d: mov rbx,rax
+0x7fff40a14950: mov rcx,179CC398178h
+0x7fff40a1495a: mov rcx,[rcx]
+0x7fff40a1495d: cmp dword ptr [rcx+8],1
+0x7fff40a14961: jbe short 00007FFF40A149D4h
+0x7fff40a14963: mov rax,[rcx+18h]
+0x7fff40a14967: lea rcx,[rax+8]
+0x7fff40a1496b: mov rcx,[rcx]
+0x7fff40a1496e: mov rdx,rsi
+0x7fff40a14971: call qword ptr [rax+18h]
+0x7fff40a14974: mov r8,rax
+0x7fff40a14977: mov rdx,rbx
+0x7fff40a1497a: lea rcx,[rdi+8]
+0x7fff40a1497e: mov rcx,[rcx]
+0x7fff40a14981: call qword ptr [rdi+18h]
+0x7fff40a14984: mov rsi,rax
+0x7fff40a14987: mov rcx,179CC3F1B98h
+0x7fff40a14991: mov rcx,[rcx]
+0x7fff40a14994: call 00007FFF40427420h    [call ..(System.String)]
+0x7fff40a14999: mov rdi,rax
+0x7fff40a1499c: mov rcx,179CC3F1B10h
+0x7fff40a149a6: mov rcx,[rcx]
+0x7fff40a149a9: call 00007FFF40427420h    [call ..(System.String)]
+0x7fff40a149ae: mov r8,rax
+0x7fff40a149b1: mov rdx,rdi
+0x7fff40a149b4: mov rcx,rsi
+0x7fff40a149b7: mov r9d,13Eh
+0x7fff40a149bd: call 00007FFF40432B10h    [call Utility.LogCtrl.TraceMessage(System.String, System.String, System.String, Int32)]
+0x7fff40a149c2: lea rax,[7FFF40A148EFh]
+0x7fff40a149c9: add rsp,30h
+0x7fff40a149cd: pop rbx
+0x7fff40a149ce: pop rsi
+0x7fff40a149cf: pop rdi
+0x7fff40a149d0: pop r14
+0x7fff40a149d2: pop rbp
+0x7fff40a149d3: ret
+0x7fff40a149d4: call 00007FFF9FED6620h    [call 0x00007fff9fed6620]
+0x7fff40a149d9: int 3
+-- end Utility.SmartApcTableCtrl.WriteSMAPCTable (233 instructions) --
+
+-- selected 1 method(s) --

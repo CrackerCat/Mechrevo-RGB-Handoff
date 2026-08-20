@@ -1,0 +1,33 @@
+
+====================================================================================================
+MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.RefreshDefaultFanTable
+  token=0x06001a13  signature=MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.RefreshDefaultFanTable(MyControlCenter.MyFan.FanTable.CustomizeTable ByRef, Byte)
+  native=0x7fff40f97d80  hotSize=608  codeBytes=609
+  direct calls to EC transports: 3
+0x7fff40f97df4: mov r8d,0F5Fh    [EC 0xf5f]
+0x7fff40f97e5d: mov r8d,0F5Dh    [EC 0xf5d]
+0x7fff40f97ecc: mov r8d,0F5Eh    [EC 0xf5e]
+-- end MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.RefreshDefaultFanTable (144 instructions) --
+
+====================================================================================================
+MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.SetFanTableActivated
+  token=0x06001a15  signature=MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.SetFanTableActivated(System.String, Boolean)
+  native=0x7fff40f986c0  hotSize=500  codeBytes=501
+-- end MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.SetFanTableActivated (118 instructions) --
+
+====================================================================================================
+MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.RefreshFanControlRespective
+  token=0x06001a16  signature=MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.RefreshFanControlRespective(System.String, Boolean)
+  native=0x7fff40f988d0  hotSize=500  codeBytes=501
+-- end MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.RefreshFanControlRespective (118 instructions) --
+
+====================================================================================================
+MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.SetEcFanControlRespective
+  token=0x06001a19  signature=MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.SetEcFanControlRespective(Boolean)
+  native=0x7fff40f98bc0  hotSize=279  codeBytes=279
+  direct calls to EC transports: 2
+0x7fff40f98c46: mov r8d,7C5h    [EC 0x7c5]
+0x7fff40f98cba: mov r8d,7C5h    [EC 0x7c5]
+-- end MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.SetEcFanControlRespective (77 instructions) --
+
+-- selected 4 method(s) --

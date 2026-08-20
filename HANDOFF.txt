@@ -1,0 +1,261 @@
+蛟龙 X6DR55 Linux 驱动交接
+日期 2026-08-20    BIOS N.1.40MRO56
+目录 D:\Mechrevo-RGB-Handoff（整目录带回 Linux）
+
+本文件是切回 Linux 后的执行清单；协议细节见 FINDINGS.txt、workbench/gcu_ecspec.json、workbench/ec_map.json。
+
+
+一、这次 Windows 抓包已经确认的协议
+
+抓包文件：archive/dumps/control-capture-20260820-100548.jsonl
+目标进程：GCUService.exe PID 8128、GCUBridge.exe PID 6524
+统计：654 条记录、77 次 EC 读、21 次 EC 写。
+
+全部 21 次硬件写均由 GCUService.exe 发出：
+  GCUService -> ECRW -> IOCTL 0x9C40A48C
+  输入布局：u32 address, u32 value
+  全部 result=1。
+GCUBridge 没有硬件事务。UEFI_Firmware.dll 虽已加载，本次操作没有 UEFI、固件变量或 SMAPCTABLE 写入。
+
+1. 电池状态三档
+  地址：0x07A6，RMW 掩码 0x30，保留其余位。
+  长效：     (old & ~0x30) | 0x00；抓到 0x29 -> 0x09
+  均衡：     (old & ~0x30) | 0x10；抓到 0x09 -> 0x19
+  工作站：   (old & ~0x30) | 0x20；抓到 0x19 -> 0x29
+  0x07B9/0x07D0 没被三档切换访问；它们不是本机 UI 的自由充电上限接口。
+
+2. 关机下 USB 供电
+  地址：0x0767，RMW bit 0x10。
+  开：读旧值后置 0x10；抓到 0x00 -> 0x10。
+  关：读旧值后清 0x10；抓到 0x10 -> 0x00。
+
+3. 来电自动开机
+  地址：0x0726，RMW bit 0x08。
+  开：0x00 -> 0x08。
+  关：0x08 -> 0x00。
+  控制中心规定它和关机 USB 供电互斥。Linux 驱动启用任一项时若另一项已开，返回 -EBUSY；先手工关闭另一项。
+
+4. 键盘总电源
+  真正状态位：0x078C bit 0x02；1=关闭，0=开启。必须 RMW，不能再用“写 0x078C=0”冒充关灯。
+
+  Windows 关闭顺序：
+    读/原值重写 0x0767
+    读/原值重写 0x07C5（本次值 0x20）
+    RMW 0x078C |= 0x02（0x80 -> 0x82）
+
+  Windows 开启顺序：
+    RMW 0x078C &= ~0x02（0x82 -> 0x80）
+    读/原值重写 0x0767
+    读/原值重写 0x07C5
+    重写保存的 0x0769/0x076A/0x076B RGB
+    RMW 0x0767 |= 0x20 提交
+
+5. 键盘亮度校验
+  本次抓到 0x078C 写 0x50、0x90，确认 ECWRITE 解码正确。
+  驱动编码：保留低半字节，(old & 0x0F) | (level << 5) | 0x10，level 0..4。
+
+6. 未产生硬件写的 UI 项
+  “高性能电源模式”开/关没有 EC、SMAPC、UEFI 或固件变量写；按 Windows 电源计划功能处理，不进 EC 驱动。
+  “深度睡眠”只抓了 off，且无硬件写；可能本来就是 off 或只改注册表，协议仍未确认。
+
+
+二、Linux 驱动现状
+
+linux-driver/inou_ec.c 已更新为 0.6，只绑定：
+  ACPI HID INOU0000
+  ProjectID 0x1A
+  KeyboardID 0x01
+probe 只读身份，不写 EC；所有 ECRR/ECRW 串行，每次调用后等待 6-7 ms；不导出任意地址读写接口。
+
+sysfs：/sys/bus/acpi/devices/INOU0000:00/
+
+只读：
+  project_id
+  keyboard_id
+  fan_rpm
+  cpu_power_limits
+  gpu_power
+  operating_mode
+
+读写：
+  rgb
+  brightness
+  effect
+  keyboard_power
+  battery_health
+  shutdown_usb_power
+  ac_recovery
+  fan_mode
+  fan_duty
+
+已在 Linux 实机验证：
+  RGB、亮度、彩虹
+  fan_mode、fan_duty、FanBoost RMW、风扇 RPM
+
+由本次 Windows 动态抓包实现、尚待 Linux 实机逐项确认：
+  keyboard_power
+  battery_health
+  shutdown_usb_power
+  ac_recovery
+
+
+三、切回 Linux 后直接执行
+
+1. 构建
+
+  cd /path/to/Mechrevo-RGB-Handoff/linux-driver
+  make
+
+本次在 Windows 上只完成 Python/JSON/JavaScript 验证，没有编译 Linux 内核模块；按用户要求未使用 WSL。若构建失败，先确认当前内核对应 headers 和 LLVM/Clang 已安装。
+
+2. 装载
+
+  sudo rmmod tuxedo_io tuxedo_keyboard tuxedo_compatibility_check 2>/dev/null || true
+  sudo insmod ./linux-driver/inou_ec.ko
+  sudo python3 ./linux-driver/mechrevo_ec.py sysfs
+  sudo python3 ./linux-driver/mechrevo_ec.py status
+
+必须先看到 project=26、keyboard=1。否则立即卸载，不进行任何写入：
+
+  sudo rmmod inou_ec
+
+3. 按风险从低到高验证新接口
+
+电池状态先只读：
+  cat /sys/bus/acpi/devices/INOU0000:00/battery_health
+
+三档往返，每次切换后观察控制中心/充电行为；最后恢复原档：
+  sudo python3 ./linux-driver/mechrevo_ec.py battery-health long-life
+  sudo python3 ./linux-driver/mechrevo_ec.py battery-health balanced
+  sudo python3 ./linux-driver/mechrevo_ec.py battery-health workstation
+
+USB 供电与来电自启先记录原状态：
+  cat /sys/bus/acpi/devices/INOU0000:00/shutdown_usb_power
+  cat /sys/bus/acpi/devices/INOU0000:00/ac_recovery
+
+测试 USB：
+  sudo python3 ./linux-driver/mechrevo_ec.py ac-recovery off
+  sudo python3 ./linux-driver/mechrevo_ec.py shutdown-usb-power on
+  sudo python3 ./linux-driver/mechrevo_ec.py shutdown-usb-power off
+
+测试来电自启：
+  sudo python3 ./linux-driver/mechrevo_ec.py shutdown-usb-power off
+  sudo python3 ./linux-driver/mechrevo_ec.py ac-recovery on
+  sudo python3 ./linux-driver/mechrevo_ec.py ac-recovery off
+
+注意：来电自启的真实效果必须关机、拔掉充电器，再插电验证；保持充电状态关机不会自动开机。测试完恢复原状态。
+
+键盘总电源最后测：
+  sudo python3 ./linux-driver/mechrevo_ec.py keyboard-power off
+  sleep 2
+  sudo python3 ./linux-driver/mechrevo_ec.py keyboard-power on
+
+预期 off 真正熄灭，on 恢复原 RGB。若失败，记录以下文件后卸载，不用原始地址补写：
+  cat /sys/bus/acpi/devices/INOU0000:00/keyboard_power
+  cat /sys/bus/acpi/devices/INOU0000:00/rgb
+  cat /sys/bus/acpi/devices/INOU0000:00/brightness
+
+
+四、仍未完成
+
+1. 深度睡眠
+  下次 Windows 必须抓完整变化：
+    deep-sleep-on
+    至少两个不同分钟值，例如 deep-sleep-mins-X / deep-sleep-mins-Y
+    deep-sleep-off
+  仅重复 off 没有信息。
+
+2. 平台功耗档
+  仍需抓办公、性能、狂暴弱/中/强、自定义的完整事务。
+  暂禁写 0x0743-0x0746、0x07A7-0x07A9、0x07E8 和 SMAPCTABLE。
+
+3. RamFan1p5 自动曲线表
+  布局已知，但整表提交尚未在本机动态确认。现有 fan_mode/fan_duty 已可用，不要先碰 0x0F00-0x0F5F。
+
+
+五、关键文件
+
+  HANDOFF.txt                         本文件
+  FINDINGS.txt                        协议和历史陷阱
+  linux-driver/inou_ec.c                           Linux 内核驱动 0.6
+  linux-driver/mechrevo_ec.py                      解码 sysfs CLI
+  workbench/gcu_ecspec.json                     结构化规格
+  workbench/ec_map.json                         静态目录 + dynamic_validated
+  control-capture-20260820-100548.jsonl（archive/dumps/）本次权威动态证据
+  workbench/frida-power-hook.js                 被动 EC/IOCTL/UEFI hook
+  workbench/Capture-ControlCenter.py            多进程、带 marker 抓取主机
+  workbench/Start-ControlCapture.ps1            Windows 管理员入口
+
+
+六、控制台反编译与全量 EC 写入目录
+
+控制台方法体受运行时保护：磁盘中 10385 个方法有 10204 个是 ldnull/throw 桩，普通 dnSpy 静态反编译会漏掉几乎全部业务逻辑。
+
+现已用隔离宿主运行保护器模块初始化器，再 PrepareMethod 但不调用业务方法，最后通过 CLRMD 的只读 PSS 快照恢复全部 10385 个原生方法入口和调用图。
+
+关键产物：
+  GCU_REVERSE_ENGINEERING.txt           反编译方法、覆盖与限制
+  workbench/gcu-runtime-prepared-map.json         全部运行时方法、原生代码和 direct-call 图
+  workbench/gcu_ec_write_sites.json               以功能/地址为中心的 EC 写调用点目录
+  workbench/Host-GCUProtectedAssembly.ps1         隔离保护器宿主
+  re-tools/GcuRuntimeMap/                        CLRMD + Iced 原生方法分析器
+  re-tools/GcuStaticMap/                         磁盘 CIL 保护范围扫描器
+  workbench/Build-GCU-ECWriteMap.py               功能目录生成器
+
+目录统计：573 个硬件写调用点、310 个含硬件写的方法、465 个常量地址调用点、108 个动态地址调用点、60 个唯一常量地址。共享 OEM 程序包含其他机型路径，不能把目录中的每条写入直接放进 X6DR55 Linux 驱动；本机可用性仍由 ProjectID/KeyboardID 分支和动态抓包确认。
+
+workbench/frida-power-hook.js 新增 managed-ec-caller：动态地址写入发生时记录 GCUService 原生调用地址、模块偏移和实际 EC 地址/值，后续可反查运行时图补齐 108 个符号地址调用点。
+
+JIAOLONG X6DR55 专用筛选：
+  workbench/jiaolong-machine-facts.json        DMI/EC/注册表支持和已知观察值
+  workbench/Build-JiaolongECMap.py             从全量目录筛选本机候选
+  jiaolong_ec_candidates.json        74 个候选功能、29 个地址组、60 个对照路径功能
+
+当前恢复的 MyFanCtrl 分支结合本机事实：
+  ProjectID=0x1A、非 commercial、RamFan1p5Support=1、CustomizeTarget=56
+  -> MyFanManager_RamFan1p5_CML
+  CML_NV、Normal、NV、Intel、QC 仅保留作对照，不直接用于 Linux。
+
+要确认“实际点到哪条路径”，必须保持同一个 GCUService PID：
+  1. .\workbench/Start-ControlCapture.ps1
+  2. 每次只点一个办公/性能/狂暴子档/自定义操作并输入 marker
+  3. 不重启服务，保留 PID 和 JSONL
+  4. dotnet run --project .\re-tools\GcuRuntimeMap\GcuRuntimeMap.csproj --configuration Release -- --pid <PID> --capture <JSONL> --output <resolved.json>
+
+运行时解析器现在同时解析 EC 栈和 managed-ec-caller；输出 captureStackResolutions，能将 marker、调用地址和 CLR 方法签名归属到 CML/CML_NV/Normal。
+
+
+七、禁止
+
+
+  不提供或使用任意 EC 地址写接口。
+  不用 GetSetULong(Data=地址)：这等于给该地址写 0。
+  不用 tuxedo_keyboard/tuxedo_io 操作这台模具。
+  不把外接 320F:5055 键盘当内置灯控。
+  不直接覆盖共享字节 0x0726、0x0767、0x078C、0x07A6；必须按掩码 RMW。
+  不同时启用来电自动开机和关机 USB 供电。
+
+
+八、静态逆向交付（2026-08-20）与目录整理
+
+新增文档：JIAOLONG_EC_MEMORY_MAP.md —— 蛟龙 EC 内存结构全图（纯静态，方法级证据）。
+  - 0x0751 档位字节六分支直写：0x00 平衡 / 0x10 性能 / 0xA0 狂暴 / 0x80 自定义（选择器）
+  - 0x0782 默认模式只读；0x0730-0x0738、0x07A7-0x07AA、0x07D8-0x07DA 各类默认值只读
+  - 0x07A5 RMW 位图：bit0-1 电源LED / bit2 静音 / bit4 超频 / bit7 电源状态
+  - 0x07A6 电池保护(0x30)/触控板LED(0x08)/麦克风LED(0x04)；AP-Exist 在 0x0741（Set_APExistToEC 直写）
+  - 0x07AC bit1 SmartBalance（or 0x02 / and 0xFD）
+  - 0x0743-0x0746 GPU 成品字节；0x07C5 状态字节；0x07E8 仅基类清 0
+  - 风扇曲线 96 字节（CPU 0x0F00/0x10/0x20 + GPU 0x0F30/0x40/0x50，Duty=百分比×2）
+  - 表槽加载 0x0F5F=槽1/2/3，0x0F5D=0xFD、0x0F5E=0xC9 标记，写后直接读回（无轮询）
+  - SMAPCTABLE 9 字节（IOCTL 0x9C40A500）：PL1/PL2/PL4/TccOffset/ConfigurableTGP/DynamicBoost
+  - 深度睡眠无 EC 接口（注册表 + powercfg）
+
+驱动已知问题（本次按要求不改代码，仅记录，证据见地图文档）：
+  1. linux-driver/inou_ec.c fan_mode 写 fanboost=0x40，静态证明应为 0xA0（CML.SetFanMode 直写 0xA0）；'auto' 的位翻转逻辑无对应原语。
+  2. operating_mode(0x07E8) 在 CML 族恒不被写（基类仅清 0），该属性只是探针。
+  3. 可选扩展全部有方法级证据：quiet_mode(0x07A5 bit2)、smart_balance(0x07AC bit1)、
+     fan_curve(96B 直写)、fan_table_restore(0x0741+0x0F5F/0x0F5D/0x0F5E 协议)。
+
+目录整理：证据文本/抓包归档 archive/dumps/（dump-*.txt、ecdump-*、control-capture-*.jsonl），
+  旧抓包与 dnSpy/msix 中间件归档 archive/captures/，RGB 一次性调试脚本归档 archive/scripts-rgb/。
+  本文件、FINDINGS.txt、README.md 中已按新路径引用。

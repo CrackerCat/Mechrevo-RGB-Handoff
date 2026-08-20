@@ -1,0 +1,9 @@
+{
+  "HWOCsetting": {
+    "HWOCEnable": false,
+    "NormalRun": 2,
+    "CustomRun": false,
+    "CoreFreqOffset": 0,
+    "MemFreqOffset": 0
+  }
+}

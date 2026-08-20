@@ -1,0 +1,423 @@
+
+====================================================================================================
+MyControlCenter.CustomizeCtrl+<>c.<SetDeepSleepAsync>b__40_0
+  token=0x06000c9e  signature=MyControlCenter.CustomizeCtrl+<>c.<SetDeepSleepAsync>b__40_0()
+  native=0x7fff40c55200  hotSize=229  codeBytes=231
+0x7fff40c55200: push rdi
+0x7fff40c55201: push rsi
+0x7fff40c55202: sub rsp,28h
+0x7fff40c55206: mov rcx,7FFF40676F60h
+0x7fff40c55210: mov edx,25Dh
+0x7fff40c55215: call 00007FFF9FBE0A80h    [call 0x00007fff9fbe0a80]
+0x7fff40c5521a: mov rcx,179CC3943E0h
+0x7fff40c55224: mov rsi,[rcx]
+0x7fff40c55227: mov rcx,7FFF9DBF3368h
+0x7fff40c55231: call 00007FFF9FBE03A0h    [call 0x00007fff9fbe03a0]
+0x7fff40c55236: mov rdi,rax
+0x7fff40c55239: mov rcx,179CC3F40E8h
+0x7fff40c55243: mov rcx,[rcx]
+0x7fff40c55246: call 00007FFF40427420h    [call 0x00007fff40427420]
+0x7fff40c5524b: mov r8,rax
+0x7fff40c5524e: xor r9d,r9d
+0x7fff40c55251: mov [rdi+8],r9d
+0x7fff40c55255: mov r9,rdi
+0x7fff40c55258: mov rdx,rsi
+0x7fff40c5525b: mov ecx,80000002h
+0x7fff40c55260: call 00007FFF40A223B0h    [call 0x00007fff40a223b0]
+0x7fff40c55265: mov rsi,rax
+0x7fff40c55268: mov rdx,7FFF9DBF3368h
+0x7fff40c55272: cmp [rsi],rdx
+0x7fff40c55275: je short 00007FFF40C55289h
+0x7fff40c55277: mov rdx,rsi
+0x7fff40c5527a: mov rcx,7FFF9DBF3368h
+0x7fff40c55284: call 00007FFF9FBBC1D0h    [call 0x00007fff9fbbc1d0]
+0x7fff40c55289: cmp dword ptr [rsi+8],0
+0x7fff40c5528d: jne short 00007FFF40C552DDh
+0x7fff40c5528f: mov rcx,179CC3F48A0h
+0x7fff40c55299: mov rcx,[rcx]
+0x7fff40c5529c: call 00007FFF40427420h    [call 0x00007fff40427420]
+0x7fff40c552a1: mov rcx,rax
+0x7fff40c552a4: call 00007FFF40C51AE0h    [call 0x00007fff40c51ae0]
+0x7fff40c552a9: mov rcx,179CC3F48A8h
+0x7fff40c552b3: mov rcx,[rcx]
+0x7fff40c552b6: call 00007FFF40427420h    [call 0x00007fff40427420]
+0x7fff40c552bb: mov rcx,rax
+0x7fff40c552be: call 00007FFF40C51AE0h    [call 0x00007fff40c51ae0]
+0x7fff40c552c3: mov rcx,179CC3F48B0h
+0x7fff40c552cd: mov rcx,[rcx]
+0x7fff40c552d0: call 00007FFF40427420h    [call 0x00007fff40427420]
+0x7fff40c552d5: mov rcx,rax
+0x7fff40c552d8: call 00007FFF40C51AE0h    [call 0x00007fff40c51ae0]
+0x7fff40c552dd: nop
+0x7fff40c552de: add rsp,28h
+0x7fff40c552e2: pop rsi
+0x7fff40c552e3: pop rdi
+0x7fff40c552e4: ret
+-- end MyControlCenter.CustomizeCtrl+<>c.<SetDeepSleepAsync>b__40_0 (50 instructions) --
+
+====================================================================================================
+MyControlCenter.CustomizeCtrl+<SetDeepSleepAsync>d__40.MoveNext
+  token=0x06000ca5  signature=MyControlCenter.CustomizeCtrl+<SetDeepSleepAsync>d__40.MoveNext()
+  native=0xffffffffffffffff  hotSize=6  codeBytes=0
+  (no native code captured)
+
+====================================================================================================
+MyControlCenter.CustomizeCtrl+<SetDeepSleepAsync>d__40.MoveNext
+  token=0x06000ca5  signature=MyControlCenter.CustomizeCtrl+<SetDeepSleepAsync>d__40.MoveNext()
+  native=0x7fff40c56000  hotSize=526  codeBytes=528
+0x7fff40c56000: push rbp
+0x7fff40c56001: push rsi
+0x7fff40c56002: sub rsp,38h
+0x7fff40c56006: lea rbp,[rsp+40h]
+0x7fff40c5600b: xor eax,eax
+0x7fff40c5600d: mov [rbp-10h],rax
+0x7fff40c56011: mov [rbp-20h],rsp
+0x7fff40c56015: mov [rbp+10h],rcx
+0x7fff40c56019: mov rcx,[rbp+10h]
+0x7fff40c5601d: mov ecx,[rcx]
+0x7fff40c5601f: test ecx,ecx
+0x7fff40c56021: je near ptr 00007FFF40C5611Fh
+0x7fff40c56027: mov rcx,7FFF40676F60h
+0x7fff40c56031: mov edx,25Eh
+0x7fff40c56036: call 00007FFF9FBE0A80h    [call 0x00007fff9fbe0a80]
+0x7fff40c5603b: mov rcx,179CC394418h
+0x7fff40c56045: mov rcx,[rcx]
+0x7fff40c56048: test rcx,rcx
+0x7fff40c5604b: jne short 00007FFF40C560A1h
+0x7fff40c5604d: mov rcx,7FFF9DC09718h
+0x7fff40c56057: call 00007FFF9FBE03A0h    [call 0x00007fff9fbe03a0]
+0x7fff40c5605c: mov rsi,rax
+0x7fff40c5605f: mov rdx,179CC3943F8h
+0x7fff40c56069: mov rdx,[rdx]
+0x7fff40c5606c: test rdx,rdx
+0x7fff40c5606f: je near ptr 00007FFF40C56116h
+0x7fff40c56075: lea rcx,[rsi+8]
+0x7fff40c56079: call 00007FFF9FBDE050h    [call 0x00007fff9fbde050]
+0x7fff40c5607e: mov rdx,7FFF40C55200h
+0x7fff40c56088: mov [rsi+18h],rdx
+0x7fff40c5608c: mov rcx,179CC394418h
+0x7fff40c56096: mov rdx,rsi
+0x7fff40c56099: call 00007FFF9FBDE020h    [call 0x00007fff9fbde020]
+0x7fff40c5609e: mov rcx,rsi
+0x7fff40c560a1: call 00007FFF9E9EDB70h    [call 0x00007fff9e9edb70]
+0x7fff40c560a6: mov ecx,[rax]
+0x7fff40c560a8: mov [rbp-10h],rax
+0x7fff40c560ac: mov rcx,179CC398178h
+0x7fff40c560b6: mov rcx,[rcx]
+0x7fff40c560b9: cmp dword ptr [rcx+8],18h
+0x7fff40c560bd: jbe short 00007FFF40C56111h
+0x7fff40c560bf: mov rax,[rcx+0D0h]
+0x7fff40c560c6: lea rcx,[rax+8]
+0x7fff40c560ca: mov rcx,[rcx]
+0x7fff40c560cd: lea rdx,[rbp-10h]
+0x7fff40c560d1: call qword ptr [rax+18h]
+0x7fff40c560d4: test al,al
+0x7fff40c560d6: jne short 00007FFF40C5613Fh
+0x7fff40c560d8: mov rdx,[rbp+10h]
+0x7fff40c560dc: xor ecx,ecx
+0x7fff40c560de: mov [rdx],ecx
+0x7fff40c560e0: mov rdx,[rbp+10h]
+0x7fff40c560e4: lea rcx,[rdx+28h]
+0x7fff40c560e8: mov rdx,[rbp-10h]
+0x7fff40c560ec: call 00007FFF9FBDE020h    [call 0x00007fff9fbde020]
+0x7fff40c560f1: mov rcx,[rbp+10h]
+0x7fff40c560f5: cmp [rcx],ecx
+0x7fff40c560f7: mov rcx,[rbp+10h]
+0x7fff40c560fb: add rcx,8
+0x7fff40c560ff: lea rdx,[rbp-10h]
+0x7fff40c56103: mov r8,[rbp+10h]
+0x7fff40c56107: call 00007FFF40C46E28h    [call 0x00007fff40c46e28]
+0x7fff40c5610c: jmp near ptr 00007FFF40C56197h
+0x7fff40c56111: call 00007FFF9FED6620h    [call 0x00007fff9fed6620]
+0x7fff40c56116: mov rcx,rsi
+0x7fff40c56119: call 00007FFF9E8FF8D0h    [call 0x00007fff9e8ff8d0]
+0x7fff40c5611e: int 3
+0x7fff40c5611f: mov rcx,[rbp+10h]
+0x7fff40c56123: mov rcx,[rcx+28h]
+0x7fff40c56127: mov [rbp-10h],rcx
+0x7fff40c5612b: mov rcx,[rbp+10h]
+0x7fff40c5612f: xor eax,eax
+0x7fff40c56131: mov [rcx+28h],rax
+0x7fff40c56135: mov rcx,[rbp+10h]
+0x7fff40c56139: mov dword ptr [rcx],0FFFFFFFFh
+0x7fff40c5613f: mov rcx,[rbp-10h]
+0x7fff40c56143: mov eax,[rcx+3Ch]
+0x7fff40c56146: and eax,11000000h
+0x7fff40c5614b: cmp eax,1000000h
+0x7fff40c56150: je short 00007FFF40C56158h
+0x7fff40c56152: call 00007FFF9E15E640h    [call 0x00007fff9e15e640]
+0x7fff40c56157: nop
+0x7fff40c56158: mov rcx,[rbp+10h]
+0x7fff40c5615c: mov dword ptr [rcx],0FFFFFFFEh
+0x7fff40c56162: mov rcx,179CC398178h
+0x7fff40c5616c: mov rcx,[rcx]
+0x7fff40c5616f: cmp dword ptr [rcx+8],0C3h
+0x7fff40c56176: jbe short 00007FFF40C5619Fh
+0x7fff40c56178: mov rax,[rcx+628h]
+0x7fff40c5617f: lea rcx,[rax+8]
+0x7fff40c56183: mov rcx,[rcx]
+0x7fff40c56186: mov rdx,[rbp+10h]
+0x7fff40c5618a: cmp [rdx],edx
+0x7fff40c5618c: mov rdx,[rbp+10h]
+0x7fff40c56190: add rdx,8
+0x7fff40c56194: call qword ptr [rax+18h]
+0x7fff40c56197: nop
+0x7fff40c56198: lea rsp,[rbp-8]
+0x7fff40c5619c: pop rsi
+0x7fff40c5619d: pop rbp
+0x7fff40c5619e: ret
+0x7fff40c5619f: call 00007FFF9FED6620h    [call 0x00007fff9fed6620]
+0x7fff40c561a4: int 3
+0x7fff40c561a5: push rbp
+0x7fff40c561a6: push rsi
+0x7fff40c561a7: sub rsp,28h
+0x7fff40c561ab: mov rbp,[rcx+20h]
+0x7fff40c561af: mov [rsp+20h],rbp
+0x7fff40c561b4: lea rbp,[rbp+40h]
+0x7fff40c561b8: mov r8,rdx
+0x7fff40c561bb: mov rcx,[rbp+10h]
+0x7fff40c561bf: mov dword ptr [rcx],0FFFFFFFEh
+0x7fff40c561c5: mov rcx,179CC398178h
+0x7fff40c561cf: mov rcx,[rcx]
+0x7fff40c561d2: cmp dword ptr [rcx+8],0C2h
+0x7fff40c561d9: jbe short 00007FFF40C56208h
+0x7fff40c561db: mov rax,[rcx+620h]
+0x7fff40c561e2: lea rcx,[rax+8]
+0x7fff40c561e6: mov rcx,[rcx]
+0x7fff40c561e9: mov rdx,[rbp+10h]
+0x7fff40c561ed: cmp [rdx],edx
+0x7fff40c561ef: mov rdx,[rbp+10h]
+0x7fff40c561f3: add rdx,8
+0x7fff40c561f7: call qword ptr [rax+18h]
+0x7fff40c561fa: lea rax,[7FFF40C56197h]
+0x7fff40c56201: add rsp,28h
+0x7fff40c56205: pop rsi
+0x7fff40c56206: pop rbp
+0x7fff40c56207: ret
+0x7fff40c56208: call 00007FFF9FED6620h    [call 0x00007fff9fed6620]
+0x7fff40c5620d: int 3
+-- end MyControlCenter.CustomizeCtrl+<SetDeepSleepAsync>d__40.MoveNext (131 instructions) --
+
+====================================================================================================
+MyControlCenter.MySettingManager+<>c__DisplayClass97_0.<SetDeepSleepTime>b__0
+  token=0x06001223  signature=MyControlCenter.MySettingManager+<>c__DisplayClass97_0.<SetDeepSleepTime>b__0()
+  native=0x7fff40dd1f60  hotSize=1017  codeBytes=1017
+0x7fff40dd1f60: push rdi
+0x7fff40dd1f61: push rsi
+0x7fff40dd1f62: push rbp
+0x7fff40dd1f63: push rbx
+0x7fff40dd1f64: sub rsp,38h
+0x7fff40dd1f68: mov rsi,rcx
+0x7fff40dd1f6b: cmp byte ptr [rsi+14h],0
+0x7fff40dd1f6f: je near ptr 00007FFF40DD220Ah
+0x7fff40dd1f75: mov rdi,[rsi+8]
+0x7fff40dd1f79: mov rcx,179CC398178h
+0x7fff40dd1f83: mov rcx,[rcx]
+0x7fff40dd1f86: cmp dword ptr [rcx+8],7
+0x7fff40dd1f8a: jbe near ptr 00007FFF40DD2353h
+0x7fff40dd1f90: mov rbx,[rcx+48h]
+0x7fff40dd1f94: mov rcx,7FFF9DBF3368h
+0x7fff40dd1f9e: call 00007FFF9FBE03A0h    [call 0x00007fff9fbe03a0]
+0x7fff40dd1fa3: mov rbp,rax
+0x7fff40dd1fa6: mov rcx,179CC2BEED8h
+0x7fff40dd1fb0: mov rcx,[rcx]
+0x7fff40dd1fb3: call 00007FFF40427420h    [call 0x00007fff40427420]
+0x7fff40dd1fb8: mov rdx,rax
+0x7fff40dd1fbb: mov r8d,[rsi+10h]
+0x7fff40dd1fbf: mov [rbp+8],r8d
+0x7fff40dd1fc3: mov r8,rbp
+0x7fff40dd1fc6: lea rcx,[rbx+8]
+0x7fff40dd1fca: mov rcx,[rcx]
+0x7fff40dd1fcd: call qword ptr [rbx+18h]
+0x7fff40dd1fd0: mov rdx,rax
+0x7fff40dd1fd3: mov rcx,rdi
+0x7fff40dd1fd6: call 00007FFF40D6ED30h    [call 0x00007fff40d6ed30]
+0x7fff40dd1fdb: mov rdi,[rsi+8]
+0x7fff40dd1fdf: mov rcx,179CC398178h
+0x7fff40dd1fe9: mov rcx,[rcx]
+0x7fff40dd1fec: cmp dword ptr [rcx+8],7
+0x7fff40dd1ff0: jbe near ptr 00007FFF40DD2353h
+0x7fff40dd1ff6: mov rbx,[rcx+48h]
+0x7fff40dd1ffa: mov rcx,7FFF9DBF3368h
+0x7fff40dd2004: call 00007FFF9FBE03A0h    [call 0x00007fff9fbe03a0]
+0x7fff40dd2009: mov rbp,rax
+0x7fff40dd200c: mov rcx,179CC2BEEE0h
+0x7fff40dd2016: mov rcx,[rcx]
+0x7fff40dd2019: call 00007FFF40427420h    [call 0x00007fff40427420]
+0x7fff40dd201e: mov rdx,rax
+0x7fff40dd2021: mov r8d,[rsi+10h]
+0x7fff40dd2025: mov [rbp+8],r8d
+0x7fff40dd2029: mov r8,rbp
+0x7fff40dd202c: lea rcx,[rbx+8]
+0x7fff40dd2030: mov rcx,[rcx]
+0x7fff40dd2033: call qword ptr [rbx+18h]
+0x7fff40dd2036: mov rdx,rax
+0x7fff40dd2039: mov rcx,rdi
+0x7fff40dd203c: call 00007FFF40D6ED30h    [call 0x00007fff40d6ed30]
+0x7fff40dd2041: mov rdi,[rsi+8]
+0x7fff40dd2045: mov rcx,179CC3F48B0h
+0x7fff40dd204f: mov rcx,[rcx]
+0x7fff40dd2052: call 00007FFF40427420h    [call 0x00007fff40427420]
+0x7fff40dd2057: mov rdx,rax
+0x7fff40dd205a: mov rcx,rdi
+0x7fff40dd205d: call 00007FFF40D6ED30h    [call 0x00007fff40d6ed30]
+0x7fff40dd2062: mov rcx,7FFF40676F60h
+0x7fff40dd206c: mov edx,309h
+0x7fff40dd2071: call 00007FFF9FBE0A80h    [call 0x00007fff9fbe0a80]
+0x7fff40dd2076: mov rcx,179CC2BE580h
+0x7fff40dd2080: mov rcx,[rcx]
+0x7fff40dd2083: call 00007FFF40427420h    [call 0x00007fff40427420]
+0x7fff40dd2088: mov rcx,179CC395300h
+0x7fff40dd2092: mov rdx,rax
+0x7fff40dd2095: call 00007FFF9FBDE020h    [call 0x00007fff9fbde020]
+0x7fff40dd209a: mov rcx,179CC395308h
+0x7fff40dd20a4: mov [rsp+30h],rcx
+0x7fff40dd20a9: mov rdx,179CC398178h
+0x7fff40dd20b3: mov rdx,[rdx]
+0x7fff40dd20b6: cmp dword ptr [rdx+8],37h
+0x7fff40dd20ba: jbe near ptr 00007FFF40DD2353h
+0x7fff40dd20c0: mov rax,[rdx+1C8h]
+0x7fff40dd20c7: lea rdx,[rax+8]
+0x7fff40dd20cb: mov rcx,[rdx]
+0x7fff40dd20ce: lea rdx,[rsi+10h]
+0x7fff40dd20d2: call qword ptr [rax+18h]
+0x7fff40dd20d5: mov rcx,[rsp+30h]
+0x7fff40dd20da: mov rdx,rax
+0x7fff40dd20dd: call 00007FFF9FBDE020h    [call 0x00007fff9fbde020]
+0x7fff40dd20e2: mov rcx,179CC398178h
+0x7fff40dd20ec: mov rcx,[rcx]
+0x7fff40dd20ef: cmp dword ptr [rcx+8],1Dh
+0x7fff40dd20f3: jbe near ptr 00007FFF40DD2353h
+0x7fff40dd20f9: mov rdi,[rcx+0F8h]
+0x7fff40dd2100: mov rcx,[rsi+8]
+0x7fff40dd2104: mov rbx,[rcx+28h]
+0x7fff40dd2108: mov rcx,179CC2BEC38h
+0x7fff40dd2112: mov rcx,[rcx]
+0x7fff40dd2115: call 00007FFF40427420h    [call 0x00007fff40427420]
+0x7fff40dd211a: mov r8,rax
+0x7fff40dd211d: mov rdx,rbx
+0x7fff40dd2120: lea rcx,[rdi+8]
+0x7fff40dd2124: mov rcx,[rcx]
+0x7fff40dd2127: call qword ptr [rdi+18h]
+0x7fff40dd212a: mov rdi,rax
+0x7fff40dd212d: mov rcx,7FFF9DBF3368h
+0x7fff40dd2137: call 00007FFF9FBE03A0h    [call 0x00007fff9fbe03a0]
+0x7fff40dd213c: mov rbx,rax
+0x7fff40dd213f: mov rcx,179CC2BED40h
+0x7fff40dd2149: mov rcx,[rcx]
+0x7fff40dd214c: call 00007FFF40427420h    [call 0x00007fff40427420]
+0x7fff40dd2151: mov r8,rax
+0x7fff40dd2154: mov dword ptr [rbx+8],1
+0x7fff40dd215b: mov dword ptr [rsp+20h],4
+0x7fff40dd2163: mov r9,rbx
+0x7fff40dd2166: mov rdx,rdi
+0x7fff40dd2169: mov ecx,80000002h
+0x7fff40dd216e: call 00007FFF40A05810h    [call 0x00007fff40a05810]
+0x7fff40dd2173: mov rcx,179CC398178h
+0x7fff40dd217d: mov rcx,[rcx]
+0x7fff40dd2180: cmp dword ptr [rcx+8],1Dh
+0x7fff40dd2184: jbe near ptr 00007FFF40DD2353h
+0x7fff40dd218a: mov rdi,[rcx+0F8h]
+0x7fff40dd2191: mov rcx,[rsi+8]
+0x7fff40dd2195: mov rbx,[rcx+28h]
+0x7fff40dd2199: mov rcx,179CC2BEC38h
+0x7fff40dd21a3: mov rcx,[rcx]
+0x7fff40dd21a6: call 00007FFF40427420h    [call 0x00007fff40427420]
+0x7fff40dd21ab: mov r8,rax
+0x7fff40dd21ae: mov rdx,rbx
+0x7fff40dd21b1: lea rcx,[rdi+8]
+0x7fff40dd21b5: mov rcx,[rcx]
+0x7fff40dd21b8: call qword ptr [rdi+18h]
+0x7fff40dd21bb: mov rdi,rax
+0x7fff40dd21be: mov rcx,7FFF9DBF3368h
+0x7fff40dd21c8: call 00007FFF9FBE03A0h    [call 0x00007fff9fbe03a0]
+0x7fff40dd21cd: mov rbx,rax
+0x7fff40dd21d0: mov rcx,179CC2BEC40h
+0x7fff40dd21da: mov rcx,[rcx]
+0x7fff40dd21dd: call 00007FFF40427420h    [call 0x00007fff40427420]
+0x7fff40dd21e2: mov r8,rax
+0x7fff40dd21e5: mov r9d,[rsi+10h]
+0x7fff40dd21e9: mov [rbx+8],r9d
+0x7fff40dd21ed: mov dword ptr [rsp+20h],4
+0x7fff40dd21f5: mov r9,rbx
+0x7fff40dd21f8: mov rdx,rdi
+0x7fff40dd21fb: mov ecx,80000002h
+0x7fff40dd2200: call 00007FFF40A05810h    [call 0x00007fff40a05810]
+0x7fff40dd2205: jmp near ptr 00007FFF40DD2336h
+0x7fff40dd220a: mov rdi,[rsi+8]
+0x7fff40dd220e: mov rcx,179CC2BE770h
+0x7fff40dd2218: mov rcx,[rcx]
+0x7fff40dd221b: call 00007FFF40427420h    [call 0x00007fff40427420]
+0x7fff40dd2220: mov rdx,rax
+0x7fff40dd2223: mov rcx,rdi
+0x7fff40dd2226: call 00007FFF40D6ED30h    [call 0x00007fff40d6ed30]
+0x7fff40dd222b: mov rdi,[rsi+8]
+0x7fff40dd222f: mov rcx,179CC2BE778h
+0x7fff40dd2239: mov rcx,[rcx]
+0x7fff40dd223c: call 00007FFF40427420h    [call 0x00007fff40427420]
+0x7fff40dd2241: mov rdx,rax
+0x7fff40dd2244: mov rcx,rdi
+0x7fff40dd2247: call 00007FFF40D6ED30h    [call 0x00007fff40d6ed30]
+0x7fff40dd224c: mov rdi,[rsi+8]
+0x7fff40dd2250: mov rcx,179CC3F48B0h
+0x7fff40dd225a: mov rcx,[rcx]
+0x7fff40dd225d: call 00007FFF40427420h    [call 0x00007fff40427420]
+0x7fff40dd2262: mov rdx,rax
+0x7fff40dd2265: mov rcx,rdi
+0x7fff40dd2268: call 00007FFF40D6ED30h    [call 0x00007fff40d6ed30]
+0x7fff40dd226d: mov rcx,7FFF40676F60h
+0x7fff40dd2277: mov edx,309h
+0x7fff40dd227c: call 00007FFF9FBE0A80h    [call 0x00007fff9fbe0a80]
+0x7fff40dd2281: mov rcx,179CC2BED48h
+0x7fff40dd228b: mov rcx,[rcx]
+0x7fff40dd228e: call 00007FFF40427420h    [call 0x00007fff40427420]
+0x7fff40dd2293: mov rcx,179CC395300h
+0x7fff40dd229d: mov rdx,rax
+0x7fff40dd22a0: call 00007FFF9FBDE020h    [call 0x00007fff9fbde020]
+0x7fff40dd22a5: mov rcx,179CC398178h
+0x7fff40dd22af: mov rcx,[rcx]
+0x7fff40dd22b2: cmp dword ptr [rcx+8],1Dh
+0x7fff40dd22b6: jbe near ptr 00007FFF40DD2353h
+0x7fff40dd22bc: mov rdi,[rcx+0F8h]
+0x7fff40dd22c3: mov rcx,[rsi+8]
+0x7fff40dd22c7: mov rbx,[rcx+28h]
+0x7fff40dd22cb: mov rcx,179CC2BEC38h
+0x7fff40dd22d5: mov rcx,[rcx]
+0x7fff40dd22d8: call 00007FFF40427420h    [call 0x00007fff40427420]
+0x7fff40dd22dd: mov r8,rax
+0x7fff40dd22e0: mov rdx,rbx
+0x7fff40dd22e3: lea rcx,[rdi+8]
+0x7fff40dd22e7: mov rcx,[rcx]
+0x7fff40dd22ea: call qword ptr [rdi+18h]
+0x7fff40dd22ed: mov rdi,rax
+0x7fff40dd22f0: mov rcx,7FFF9DBF3368h
+0x7fff40dd22fa: call 00007FFF9FBE03A0h    [call 0x00007fff9fbe03a0]
+0x7fff40dd22ff: mov rbx,rax
+0x7fff40dd2302: mov rcx,179CC2BED40h
+0x7fff40dd230c: mov rcx,[rcx]
+0x7fff40dd230f: call 00007FFF40427420h    [call 0x00007fff40427420]
+0x7fff40dd2314: mov r8,rax
+0x7fff40dd2317: xor r9d,r9d
+0x7fff40dd231a: mov [rbx+8],r9d
+0x7fff40dd231e: mov dword ptr [rsp+20h],4
+0x7fff40dd2326: mov r9,rbx
+0x7fff40dd2329: mov rdx,rdi
+0x7fff40dd232c: mov ecx,80000002h
+0x7fff40dd2331: call 00007FFF40A05810h    [call 0x00007fff40a05810]
+0x7fff40dd2336: mov rcx,[rsi+8]
+0x7fff40dd233a: mov edx,1
+0x7fff40dd233f: mov rax,[rcx]
+0x7fff40dd2342: mov rax,[rax+40h]
+0x7fff40dd2346: call qword ptr [rax+38h]
+0x7fff40dd2349: nop
+0x7fff40dd234a: add rsp,38h
+0x7fff40dd234e: pop rbx
+0x7fff40dd234f: pop rbp
+0x7fff40dd2350: pop rsi
+0x7fff40dd2351: pop rdi
+0x7fff40dd2352: ret
+0x7fff40dd2353: call 00007FFF9FED6620h    [call 0x00007fff9fed6620]
+0x7fff40dd2358: int 3
+-- end MyControlCenter.MySettingManager+<>c__DisplayClass97_0.<SetDeepSleepTime>b__0 (216 instructions) --
+
+-- selected 4 method(s) --

@@ -1,0 +1,167 @@
+# GCUService 受保护方法体与 EC 写入目录
+
+日期：2026-08-20
+程序集：GCUService.exe 1.2.0.0
+
+## 结论
+
+控制台确实可以继续反编译，但不能只把磁盘上的 DLL 扔给 dnSpy。
+程序集使用模块初始化器在运行时安装受保护方法体；磁盘上的绝大多数业务方法只有 `ldnull; throw` 桩。静态扫描统计：
+
+- 总方法：10385
+- 有 CIL 方法体：10382
+- `ldnull; throw` 桩：10204
+- 普通静态 CIL：178
+
+隔离宿主执行模块初始化器后，使用 `RuntimeHelpers.PrepareMethod` 仅准备、不调用所有非泛型方法，再通过 CLRMD 的只读 PSS 进程快照读取 JIT 原生方法体：
+
+- 已准备方法：10385
+- 有原生入口：10385
+- 受保护业务方法可以按 CLR token 和完整签名恢复到原生代码
+
+这不是完整 C# 源码恢复，而是更适合本项目的“方法名/签名 + 原生指令 + 调用关系 + EC 地址/值流”恢复。
+
+## EC 写调用点覆盖
+
+`workbench/gcu_ec_write_sites.json` 是当前权威静态目录：
+
+- 573 个硬件写调用点
+- 310 个含硬件写调用的方法
+- 306 个直接 EC 写方法（排除底层包装器）
+- 465 个常量地址调用点
+- 108 个动态地址调用点
+- 60 个唯一常量 EC 地址
+- 568 个调用 `MyECIO.MyEcCtrl.Write`
+- 另含 WMI ECRAM、ACPI Write、SmartApcTable 路径
+
+每个调用点包含：
+
+- CLR metadata token
+- 类型、方法、完整签名
+- 传输函数
+- 常量地址或符号地址来源
+- 写值寄存器的临近指令
+- 调用前最多 12 条原生指令上下文
+- `workbench/ec_map.json` 中已知的地址名
+
+共享 OEM 程序包含多套机型实现；目录中的调用点表示“控制台具备此路径”，不表示 X6DR55 必然执行。动态抓包仍是筛选本机实际路径的证据。
+
+## JIAOLONG X6DR55 路径筛选
+
+本机不是“未知 OEM 机型”，而是已确认的蛟龙系列路径：
+
+- DMI：`JIAOLONG Series-X6DR55xx-B2`
+- `ProjectID=0x1A`、`KeyboardID=0x01`
+- `IsAMDPlatform=1`、`IsNvGpu=1`
+- `RamFan1p5Support=1`
+- `CustomizeTarget=56`、`BridgeType=0`
+- `AcRecoverySwitchSupport=1`
+
+从恢复的 `MyFanCtrl` 构造器分支看，ProjectID 0x1A、非 commercial、RamFan1p5 支持、CustomizeTarget 56 会落到：
+
+```text
+MyControlCenter.MyFan.MyFanManager_RamFan1p5_CML
+```
+
+这比把所有 Normal、NV、Intel、QC 路径混在一起更接近本机实际。生成的蛟龙候选目录：
+
+```text
+workbench/jiaolong-machine-facts.json
+jiaolong_ec_candidates.json
+workbench/Build-JiaolongECMap.py
+```
+
+其中 74 个功能属于当前 JIAOLONG 候选，60 个 CML_NV/Normal/NV 功能仅作为对照，不自动纳入 Linux 驱动。已知 EC 值也一并保存，但“读到某值”不等于“该值可安全写入”。
+
+## 同进程 Frida 反查实际选择
+
+静态路径筛选后，最终确认仍用同一个 GCUService 进程：
+
+```powershell
+.\workbench/Start-ControlCapture.ps1
+```
+
+对办公、性能、狂暴子档、自定义档逐项打 marker，退出抓取前不要重启服务。保留 GCUService PID，然后对同一 PID 的运行时快照执行：
+
+```powershell
+dotnet run --project .\re-tools\GcuRuntimeMap\GcuRuntimeMap.csproj --configuration Release -- `
+  --pid <同一 GCUService PID> `
+  --capture .\control-capture-YYYYMMDD-HHMMSS.jsonl `
+  --output .\gcu-runtime-captured-map.json
+```
+
+解析器现在同时处理：
+
+- `ec-read/ec-write/export-call` 的原生栈
+- Frida 新增的 `managed-ec-caller` 事件
+
+输出中的 `captureStackResolutions` 会把 marker、实际调用地址和 CLR 方法签名关联起来。这样能直接回答“蛟龙实际选的是 CML、CML_NV、Normal 还是其他路径”，不靠方法名猜测。
+
+## 已由静态恢复与动态抓包互证的例子
+
+- `0x0726`：`MySettingManager.UserSetAcRecoverySwitch`
+- `0x0767`：`USB_Charger_ON/OFF`、RGB 提交和其他共享触发位
+- `0x078C`：`SingleZone.SetPowerDisable_EC`、`SetBrightness_EC`
+- `0x07A6`：`BatteryProtection2.SetHealthProtectionHigh/Middle/Low`
+- `0x07B9`：`SetBatteryChargingLimit_Up`
+- `0x07D0`：`SetBatteryChargingLimit_Down`
+- `0x0751`：各机型的 `SetFanMode`、`SetFanBoost`
+- `0x0743..0x0747`：多套风扇等级/PWM写入路径
+- `0x0706`：`MyEcCtrl.SetCustomModetoEC`
+
+动态抓包中的所有写地址都存在于静态常量目录；常量地址提取的指令一致性检查为零错误。
+
+## 动态地址和间接调用
+
+108 个写调用点的地址来自字段、参数或寄存器，不能从单个常量反编译中可靠命名。`workbench/frida-power-hook.js` 已增加 `managed-ec-caller` 事件：
+
+- 在 `ReadEC/WriteEC` 导出入口采集 GCUService 原生帧
+- 每个 operation/caller/address 组合只报告一次
+- 记录调用地址、模块内偏移、符号和实际 EC 地址/值
+- `workbench/Capture-ControlCenter.py` 会写入同一 JSONL 并在终端显示
+
+下一轮操作 UI 后，可把运行时调用地址反查 `workbench/gcu-runtime-prepared-map.json`，补齐动态地址路径。反射、委托和纯原生间接调用无法仅靠静态 direct-call 图穷尽，必须靠这个探针补充。
+
+- `workbench/Build-JiaolongECMap.py`：依据本机事实筛选 JIAOLONG 候选；不调用控制台、不写硬件
+- `workbench/jiaolong-machine-facts.json`：本机 DMI、注册表支持项和已知 EC 观察值
+- `jiaolong_ec_candidates.json`：蛟龙候选功能、对照路径和地址索引
+
+```powershell
+# 反查同一 GCUService 进程的 Frida 托管调用者
+dotnet run --project .\re-tools\GcuRuntimeMap\GcuRuntimeMap.csproj --configuration Release -- --pid <PID> --capture <capture.jsonl> --output <resolved.json>
+```
+
+解析必须使用同一 PID；服务重启后 JIT 地址会变化，旧快照不能解析新进程。
+
+## 文件
+
+- `workbench/Host-GCUProtectedAssembly.ps1`：隔离加载程序集，运行模块初始化器，PrepareMethod 全部方法；不调用业务方法
+- `re-tools/GcuRuntimeMap/`：CLRMD PSS 快照、原生方法代码/调用关系/常量提取器
+- `re-tools/GcuStaticMap/`：磁盘 CIL 扫描器，用于确认保护范围
+- `workbench/Build-GCU-ECWriteMap.py`：将运行时图整理成以地址和功能为中心的目录
+- `workbench/Build-JiaolongECMap.py`：依据 JIAOLONG 事实筛选本机候选
+- `workbench/gcu-runtime-prepared-map.json`：完整运行时方法与原生代码图
+- `workbench/gcu_ec_write_sites.json`：EC 写调用点功能目录
+- `jiaolong_ec_candidates.json`：JIAOLONG 候选功能目录
+- `workbench/gcu-static-write-map.json`：静态候选摘要
+- `gcu-static-all-il.json`：完整静态 CIL 证据
+
+## 重建命令
+
+管理员权限不是隔离宿主所必需；CLRMD 快照权限取决于宿主进程权限。
+
+```powershell
+# 启动隔离宿主；记录输出 PID
+.\workbench/Host-GCUProtectedAssembly.ps1
+
+# 另一个终端生成运行时原生图
+dotnet run --project .\re-tools\GcuRuntimeMap\GcuRuntimeMap.csproj --configuration Release -- --pid <PID> --output workbench/gcu-runtime-prepared-map.json
+
+# 生成功能目录
+py .\workbench/Build-GCU-ECWriteMap.py
+
+# 按当前蛟龙机型事实筛选
+py .\workbench/Build-JiaolongECMap.py
+```
+
+不要对真实 GCUService 调用反射方法来“试参数”。隔离宿主只允许模块初始化器和 `PrepareMethod`；硬件语义必须靠原生分析或被动 Frida 捕获。

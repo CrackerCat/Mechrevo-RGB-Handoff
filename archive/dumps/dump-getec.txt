@@ -1,0 +1,330 @@
+
+====================================================================================================
+MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.GetEcFanTable
+  token=0x06001a08  signature=MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.GetEcFanTable(MyControlCenter.MyFan.FanTable.CustomizeTable ByRef)
+  native=0x7fff40f89e30  hotSize=1405  codeBytes=1407
+  direct calls to EC transports: 8
+0x7fff40f89e30: push r14
+0x7fff40f89e32: push rdi
+0x7fff40f89e33: push rsi
+0x7fff40f89e34: push rbp
+0x7fff40f89e35: push rbx
+0x7fff40f89e36: sub rsp,30h
+0x7fff40f89e3a: xor eax,eax
+0x7fff40f89e3c: mov [rsp+28h],rax
+0x7fff40f89e41: mov rsi,rcx
+0x7fff40f89e44: mov rdi,rdx
+0x7fff40f89e47: xor ecx,ecx
+0x7fff40f89e49: mov [rsp+28h],ecx
+0x7fff40f89e4d: xor ebx,ebx
+0x7fff40f89e4f: test ebx,ebx
+0x7fff40f89e51: jne short 00007FFF40F89E70h
+0x7fff40f89e53: mov rcx,[rdi+40h]
+0x7fff40f89e57: cmp dword ptr [rcx+8],0
+0x7fff40f89e5b: jbe near ptr 00007FFF40F8A3A7h
+0x7fff40f89e61: xor edx,edx
+0x7fff40f89e63: movsxd rdx,edx
+0x7fff40f89e66: mov byte ptr [rcx+rdx*8+14h],0
+0x7fff40f89e6b: jmp near ptr 00007FFF40F89F0Fh
+0x7fff40f89e70: mov rbp,[rsi+3C0h]
+0x7fff40f89e77: mov rcx,179CC398178h
+0x7fff40f89e81: mov rcx,[rcx]
+0x7fff40f89e84: cmp dword ptr [rcx+8],80h
+0x7fff40f89e8b: jbe near ptr 00007FFF40F8A3A7h
+0x7fff40f89e91: mov r14,[rcx+410h]
+0x7fff40f89e98: mov rcx,179CC398178h
+0x7fff40f89ea2: mov rcx,[rcx]
+0x7fff40f89ea5: cmp dword ptr [rcx+8],79h
+0x7fff40f89ea9: jbe near ptr 00007FFF40F8A3A7h
+0x7fff40f89eaf: mov rax,[rcx+3D8h]
+0x7fff40f89eb6: lea rcx,[rax+8]
+0x7fff40f89eba: mov rcx,[rcx]
+0x7fff40f89ebd: mov rdx,rsi
+0x7fff40f89ec0: call qword ptr [rax+18h]
+0x7fff40f89ec3: mov rdx,rax
+0x7fff40f89ec6: lea rcx,[r14+8]
+0x7fff40f89eca: mov rcx,[rcx]
+0x7fff40f89ecd: call qword ptr [r14+18h]
+0x7fff40f89ed1: mov rdx,rax
+0x7fff40f89ed4: mov rcx,rbp
+0x7fff40f89ed7: lea r8d,[rbx+0EFFh]
+0x7fff40f89ede: movzx r8d,r8w
+0x7fff40f89ee2: lea r9,[rsp+28h]
+0x7fff40f89ee7: cmp [rcx],ecx
+0x7fff40f89ee9: call 00007FFF40A0E960h    [call 0x00007fff40a0e960]
+0x7fff40f89eee: mov rcx,[rdi+40h]
+0x7fff40f89ef2: cmp ebx,[rcx+8]
+0x7fff40f89ef5: jae near ptr 00007FFF40F8A3A7h
+0x7fff40f89efb: movsxd rdx,ebx
+0x7fff40f89efe: mov eax,[rsp+28h]
+0x7fff40f89f02: mov [rcx+rdx*8+14h],al
+0x7fff40f89f06: cmp ebx,0Fh
+0x7fff40f89f09: jge near ptr 00007FFF40F89FAAh
+0x7fff40f89f0f: mov rbp,[rsi+3C0h]
+0x7fff40f89f16: mov rcx,179CC398178h
+0x7fff40f89f20: mov rcx,[rcx]
+0x7fff40f89f23: cmp dword ptr [rcx+8],80h
+0x7fff40f89f2a: jbe near ptr 00007FFF40F8A3A7h
+0x7fff40f89f30: mov r14,[rcx+410h]
+0x7fff40f89f37: mov rcx,179CC398178h
+0x7fff40f89f41: mov rcx,[rcx]
+0x7fff40f89f44: cmp dword ptr [rcx+8],79h
+0x7fff40f89f48: jbe near ptr 00007FFF40F8A3A7h
+0x7fff40f89f4e: mov rax,[rcx+3D8h]
+0x7fff40f89f55: lea rcx,[rax+8]
+0x7fff40f89f59: mov rcx,[rcx]
+0x7fff40f89f5c: mov rdx,rsi
+0x7fff40f89f5f: call qword ptr [rax+18h]
+0x7fff40f89f62: mov rdx,rax
+0x7fff40f89f65: lea rcx,[r14+8]
+0x7fff40f89f69: mov rcx,[rcx]
+0x7fff40f89f6c: call qword ptr [r14+18h]
+0x7fff40f89f70: mov rdx,rax
+0x7fff40f89f73: mov rcx,rbp
+0x7fff40f89f76: lea r8d,[rbx+0F11h]
+0x7fff40f89f7d: movzx r8d,r8w
+0x7fff40f89f81: lea r9,[rsp+28h]
+0x7fff40f89f86: cmp [rcx],ecx
+0x7fff40f89f88: call 00007FFF40A0E960h    [call 0x00007fff40a0e960]
+0x7fff40f89f8d: mov rcx,[rdi+40h]
+0x7fff40f89f91: cmp ebx,[rcx+8]
+0x7fff40f89f94: jae near ptr 00007FFF40F8A3A7h
+0x7fff40f89f9a: movsxd rdx,ebx
+0x7fff40f89f9d: mov eax,[rsp+28h]
+0x7fff40f89fa1: mov [rcx+rdx*8+15h],al
+0x7fff40f89fa5: jmp near ptr 00007FFF40F8A040h
+0x7fff40f89faa: mov rbp,[rsi+3C0h]
+0x7fff40f89fb1: mov rcx,179CC398178h
+0x7fff40f89fbb: mov rcx,[rcx]
+0x7fff40f89fbe: cmp dword ptr [rcx+8],80h
+0x7fff40f89fc5: jbe near ptr 00007FFF40F8A3A7h
+0x7fff40f89fcb: mov r14,[rcx+410h]
+0x7fff40f89fd2: mov rcx,179CC398178h
+0x7fff40f89fdc: mov rcx,[rcx]
+0x7fff40f89fdf: cmp dword ptr [rcx+8],79h
+0x7fff40f89fe3: jbe near ptr 00007FFF40F8A3A7h
+0x7fff40f89fe9: mov rax,[rcx+3D8h]
+0x7fff40f89ff0: lea rcx,[rax+8]
+0x7fff40f89ff4: mov rcx,[rcx]
+0x7fff40f89ff7: mov rdx,rsi
+0x7fff40f89ffa: call qword ptr [rax+18h]
+0x7fff40f89ffd: mov rdx,rax
+0x7fff40f8a000: lea rcx,[r14+8]
+0x7fff40f8a004: mov rcx,[rcx]
+0x7fff40f8a007: call qword ptr [r14+18h]
+0x7fff40f8a00b: mov rdx,rax
+0x7fff40f8a00e: mov rcx,rbp
+0x7fff40f8a011: lea r8d,[rbx+0F10h]
+0x7fff40f8a018: movzx r8d,r8w
+0x7fff40f8a01c: lea r9,[rsp+28h]
+0x7fff40f8a021: cmp [rcx],ecx
+0x7fff40f8a023: call 00007FFF40A0E960h    [call 0x00007fff40a0e960]
+0x7fff40f8a028: mov rcx,[rdi+40h]
+0x7fff40f8a02c: cmp ebx,[rcx+8]
+0x7fff40f8a02f: jae near ptr 00007FFF40F8A3A7h
+0x7fff40f8a035: movsxd rdx,ebx
+0x7fff40f8a038: mov eax,[rsp+28h]
+0x7fff40f8a03c: mov [rcx+rdx*8+15h],al
+0x7fff40f8a040: mov rbp,[rsi+3C0h]
+0x7fff40f8a047: mov rcx,179CC398178h
+0x7fff40f8a051: mov rcx,[rcx]
+0x7fff40f8a054: cmp dword ptr [rcx+8],80h
+0x7fff40f8a05b: jbe near ptr 00007FFF40F8A3A7h
+0x7fff40f8a061: mov r14,[rcx+410h]
+0x7fff40f8a068: mov rcx,179CC398178h
+0x7fff40f8a072: mov rcx,[rcx]
+0x7fff40f8a075: cmp dword ptr [rcx+8],79h
+0x7fff40f8a079: jbe near ptr 00007FFF40F8A3A7h
+0x7fff40f8a07f: mov rax,[rcx+3D8h]
+0x7fff40f8a086: lea rcx,[rax+8]
+0x7fff40f8a08a: mov rcx,[rcx]
+0x7fff40f8a08d: mov rdx,rsi
+0x7fff40f8a090: call qword ptr [rax+18h]
+0x7fff40f8a093: mov rdx,rax
+0x7fff40f8a096: lea rcx,[r14+8]
+0x7fff40f8a09a: mov rcx,[rcx]
+0x7fff40f8a09d: call qword ptr [r14+18h]
+0x7fff40f8a0a1: mov rdx,rax
+0x7fff40f8a0a4: mov rcx,rbp
+0x7fff40f8a0a7: lea r8d,[rbx+0F20h]
+0x7fff40f8a0ae: movzx r8d,r8w
+0x7fff40f8a0b2: lea r9,[rsp+28h]
+0x7fff40f8a0b7: cmp [rcx],ecx
+0x7fff40f8a0b9: call 00007FFF40A0E960h    [call 0x00007fff40a0e960]
+0x7fff40f8a0be: mov rcx,[rdi+40h]
+0x7fff40f8a0c2: cmp ebx,[rcx+8]
+0x7fff40f8a0c5: jae near ptr 00007FFF40F8A3A7h
+0x7fff40f8a0cb: movsxd rdx,ebx
+0x7fff40f8a0ce: mov eax,[rsp+28h]
+0x7fff40f8a0d2: movzx eax,al
+0x7fff40f8a0d5: mov r8d,eax
+0x7fff40f8a0d8: shr r8d,1Fh
+0x7fff40f8a0dc: add r8d,eax
+0x7fff40f8a0df: sar r8d,1
+0x7fff40f8a0e2: mov [rcx+rdx*8+16h],r8b
+0x7fff40f8a0e7: inc ebx
+0x7fff40f8a0e9: cmp ebx,0Fh
+0x7fff40f8a0ec: jle near ptr 00007FFF40F89E4Fh
+0x7fff40f8a0f2: cmp byte ptr [rsi+3E1h],0
+0x7fff40f8a0f9: je near ptr 00007FFF40F8A39Ch
+0x7fff40f8a0ff: xor ebx,ebx
+0x7fff40f8a101: test ebx,ebx
+0x7fff40f8a103: jne short 00007FFF40F8A122h
+0x7fff40f8a105: mov rcx,[rdi+48h]
+0x7fff40f8a109: cmp dword ptr [rcx+8],0
+0x7fff40f8a10d: jbe near ptr 00007FFF40F8A3A7h
+0x7fff40f8a113: xor edx,edx
+0x7fff40f8a115: movsxd rdx,edx
+0x7fff40f8a118: mov byte ptr [rcx+rdx*8+14h],0
+0x7fff40f8a11d: jmp near ptr 00007FFF40F8A1C1h
+0x7fff40f8a122: mov rbp,[rsi+3C0h]
+0x7fff40f8a129: mov rcx,179CC398178h
+0x7fff40f8a133: mov rcx,[rcx]
+0x7fff40f8a136: cmp dword ptr [rcx+8],80h
+0x7fff40f8a13d: jbe near ptr 00007FFF40F8A3A7h
+0x7fff40f8a143: mov r14,[rcx+410h]
+0x7fff40f8a14a: mov rcx,179CC398178h
+0x7fff40f8a154: mov rcx,[rcx]
+0x7fff40f8a157: cmp dword ptr [rcx+8],79h
+0x7fff40f8a15b: jbe near ptr 00007FFF40F8A3A7h
+0x7fff40f8a161: mov rax,[rcx+3D8h]
+0x7fff40f8a168: lea rcx,[rax+8]
+0x7fff40f8a16c: mov rcx,[rcx]
+0x7fff40f8a16f: mov rdx,rsi
+0x7fff40f8a172: call qword ptr [rax+18h]
+0x7fff40f8a175: mov rdx,rax
+0x7fff40f8a178: lea rcx,[r14+8]
+0x7fff40f8a17c: mov rcx,[rcx]
+0x7fff40f8a17f: call qword ptr [r14+18h]
+0x7fff40f8a183: mov rdx,rax
+0x7fff40f8a186: mov rcx,rbp
+0x7fff40f8a189: lea r8d,[rbx+0F2Fh]
+0x7fff40f8a190: movzx r8d,r8w
+0x7fff40f8a194: lea r9,[rsp+28h]
+0x7fff40f8a199: cmp [rcx],ecx
+0x7fff40f8a19b: call 00007FFF40A0E960h    [call 0x00007fff40a0e960]
+0x7fff40f8a1a0: mov rcx,[rdi+48h]
+0x7fff40f8a1a4: cmp ebx,[rcx+8]
+0x7fff40f8a1a7: jae near ptr 00007FFF40F8A3A7h
+0x7fff40f8a1ad: movsxd rdx,ebx
+0x7fff40f8a1b0: mov eax,[rsp+28h]
+0x7fff40f8a1b4: mov [rcx+rdx*8+14h],al
+0x7fff40f8a1b8: cmp ebx,0Fh
+0x7fff40f8a1bb: jge near ptr 00007FFF40F8A25Ch
+0x7fff40f8a1c1: mov rbp,[rsi+3C0h]
+0x7fff40f8a1c8: mov rcx,179CC398178h
+0x7fff40f8a1d2: mov rcx,[rcx]
+0x7fff40f8a1d5: cmp dword ptr [rcx+8],80h
+0x7fff40f8a1dc: jbe near ptr 00007FFF40F8A3A7h
+0x7fff40f8a1e2: mov r14,[rcx+410h]
+0x7fff40f8a1e9: mov rcx,179CC398178h
+0x7fff40f8a1f3: mov rcx,[rcx]
+0x7fff40f8a1f6: cmp dword ptr [rcx+8],79h
+0x7fff40f8a1fa: jbe near ptr 00007FFF40F8A3A7h
+0x7fff40f8a200: mov rax,[rcx+3D8h]
+0x7fff40f8a207: lea rcx,[rax+8]
+0x7fff40f8a20b: mov rcx,[rcx]
+0x7fff40f8a20e: mov rdx,rsi
+0x7fff40f8a211: call qword ptr [rax+18h]
+0x7fff40f8a214: mov rdx,rax
+0x7fff40f8a217: lea rcx,[r14+8]
+0x7fff40f8a21b: mov rcx,[rcx]
+0x7fff40f8a21e: call qword ptr [r14+18h]
+0x7fff40f8a222: mov rdx,rax
+0x7fff40f8a225: mov rcx,rbp
+0x7fff40f8a228: lea r8d,[rbx+0F41h]
+0x7fff40f8a22f: movzx r8d,r8w
+0x7fff40f8a233: lea r9,[rsp+28h]
+0x7fff40f8a238: cmp [rcx],ecx
+0x7fff40f8a23a: call 00007FFF40A0E960h    [call 0x00007fff40a0e960]
+0x7fff40f8a23f: mov rcx,[rdi+48h]
+0x7fff40f8a243: cmp ebx,[rcx+8]
+0x7fff40f8a246: jae near ptr 00007FFF40F8A3A7h
+0x7fff40f8a24c: movsxd rdx,ebx
+0x7fff40f8a24f: mov eax,[rsp+28h]
+0x7fff40f8a253: mov [rcx+rdx*8+15h],al
+0x7fff40f8a257: jmp near ptr 00007FFF40F8A2F2h
+0x7fff40f8a25c: mov rbp,[rsi+3C0h]
+0x7fff40f8a263: mov rcx,179CC398178h
+0x7fff40f8a26d: mov rcx,[rcx]
+0x7fff40f8a270: cmp dword ptr [rcx+8],80h
+0x7fff40f8a277: jbe near ptr 00007FFF40F8A3A7h
+0x7fff40f8a27d: mov r14,[rcx+410h]
+0x7fff40f8a284: mov rcx,179CC398178h
+0x7fff40f8a28e: mov rcx,[rcx]
+0x7fff40f8a291: cmp dword ptr [rcx+8],79h
+0x7fff40f8a295: jbe near ptr 00007FFF40F8A3A7h
+0x7fff40f8a29b: mov rax,[rcx+3D8h]
+0x7fff40f8a2a2: lea rcx,[rax+8]
+0x7fff40f8a2a6: mov rcx,[rcx]
+0x7fff40f8a2a9: mov rdx,rsi
+0x7fff40f8a2ac: call qword ptr [rax+18h]
+0x7fff40f8a2af: mov rdx,rax
+0x7fff40f8a2b2: lea rcx,[r14+8]
+0x7fff40f8a2b6: mov rcx,[rcx]
+0x7fff40f8a2b9: call qword ptr [r14+18h]
+0x7fff40f8a2bd: mov rdx,rax
+0x7fff40f8a2c0: mov rcx,rbp
+0x7fff40f8a2c3: lea r8d,[rbx+0F40h]
+0x7fff40f8a2ca: movzx r8d,r8w
+0x7fff40f8a2ce: lea r9,[rsp+28h]
+0x7fff40f8a2d3: cmp [rcx],ecx
+0x7fff40f8a2d5: call 00007FFF40A0E960h    [call 0x00007fff40a0e960]
+0x7fff40f8a2da: mov rcx,[rdi+48h]
+0x7fff40f8a2de: cmp ebx,[rcx+8]
+0x7fff40f8a2e1: jae near ptr 00007FFF40F8A3A7h
+0x7fff40f8a2e7: movsxd rdx,ebx
+0x7fff40f8a2ea: mov eax,[rsp+28h]
+0x7fff40f8a2ee: mov [rcx+rdx*8+15h],al
+0x7fff40f8a2f2: mov rbp,[rsi+3C0h]
+0x7fff40f8a2f9: mov rcx,179CC398178h
+0x7fff40f8a303: mov rcx,[rcx]
+0x7fff40f8a306: cmp dword ptr [rcx+8],80h
+0x7fff40f8a30d: jbe near ptr 00007FFF40F8A3A7h
+0x7fff40f8a313: mov r14,[rcx+410h]
+0x7fff40f8a31a: mov rcx,179CC398178h
+0x7fff40f8a324: mov rcx,[rcx]
+0x7fff40f8a327: cmp dword ptr [rcx+8],79h
+0x7fff40f8a32b: jbe short 00007FFF40F8A3A7h
+0x7fff40f8a32d: mov rax,[rcx+3D8h]
+0x7fff40f8a334: lea rcx,[rax+8]
+0x7fff40f8a338: mov rcx,[rcx]
+0x7fff40f8a33b: mov rdx,rsi
+0x7fff40f8a33e: call qword ptr [rax+18h]
+0x7fff40f8a341: mov rdx,rax
+0x7fff40f8a344: lea rcx,[r14+8]
+0x7fff40f8a348: mov rcx,[rcx]
+0x7fff40f8a34b: call qword ptr [r14+18h]
+0x7fff40f8a34f: mov rdx,rax
+0x7fff40f8a352: mov rcx,rbp
+0x7fff40f8a355: lea r8d,[rbx+0F50h]
+0x7fff40f8a35c: movzx r8d,r8w
+0x7fff40f8a360: lea r9,[rsp+28h]
+0x7fff40f8a365: cmp [rcx],ecx
+0x7fff40f8a367: call 00007FFF40A0E960h    [call 0x00007fff40a0e960]
+0x7fff40f8a36c: mov rax,[rdi+48h]
+0x7fff40f8a370: cmp ebx,[rax+8]
+0x7fff40f8a373: jae short 00007FFF40F8A3A7h
+0x7fff40f8a375: movsxd rdx,ebx
+0x7fff40f8a378: mov ecx,[rsp+28h]
+0x7fff40f8a37c: movzx ecx,cl
+0x7fff40f8a37f: mov r8d,ecx
+0x7fff40f8a382: shr r8d,1Fh
+0x7fff40f8a386: add r8d,ecx
+0x7fff40f8a389: sar r8d,1
+0x7fff40f8a38c: mov [rax+rdx*8+16h],r8b
+0x7fff40f8a391: inc ebx
+0x7fff40f8a393: cmp ebx,0Fh
+0x7fff40f8a396: jle near ptr 00007FFF40F8A101h
+0x7fff40f8a39c: add rsp,30h
+0x7fff40f8a3a0: pop rbx
+0x7fff40f8a3a1: pop rbp
+0x7fff40f8a3a2: pop rsi
+0x7fff40f8a3a3: pop rdi
+0x7fff40f8a3a4: pop r14
+0x7fff40f8a3a6: ret
+0x7fff40f8a3a7: call 00007FFF9FED6620h    [call 0x00007fff9fed6620]
+0x7fff40f8a3ac: int 3
+-- end MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.GetEcFanTable (321 instructions) --
+
+-- selected 1 method(s) --

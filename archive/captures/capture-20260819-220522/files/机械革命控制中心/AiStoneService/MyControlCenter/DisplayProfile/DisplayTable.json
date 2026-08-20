@@ -1,0 +1,74 @@
+{
+  "DisplayTableSetting": {
+    "DisplaySwitch": false,
+    "CurrentSelectName": "VibrantMode",
+    "ProfileNameList": [
+      {
+        "colorProfileName": "VibrantMode",
+        "brightness": 50,
+        "ColorTemp": 6500,
+        "ColorR": 128.0,
+        "ColorG": 128.0,
+        "ColorB": 128.0,
+        "VibrantValue": 1.5,
+        "Constrast": 1.0,
+        "Gamma": 1.0
+      },
+      {
+        "colorProfileName": "InternetMode",
+        "brightness": 55,
+        "ColorTemp": 6500,
+        "ColorR": 98.0,
+        "ColorG": 88.0,
+        "ColorB": 114.0,
+        "VibrantValue": 1.0,
+        "Constrast": 1.0,
+        "Gamma": 1.0
+      },
+      {
+        "colorProfileName": "VideoMode",
+        "brightness": 55,
+        "ColorTemp": 6500,
+        "ColorR": 110.0,
+        "ColorG": 119.0,
+        "ColorB": 114.0,
+        "VibrantValue": 1.0,
+        "Constrast": 1.0,
+        "Gamma": 1.0
+      },
+      {
+        "colorProfileName": "LowBlueMode",
+        "brightness": 50,
+        "ColorTemp": 5000,
+        "ColorR": 128.0,
+        "ColorG": 128.0,
+        "ColorB": 128.0,
+        "VibrantValue": 1.0,
+        "Constrast": 1.0,
+        "Gamma": 1.0
+      },
+      {
+        "colorProfileName": "CinemaMode",
+        "brightness": 55,
+        "ColorTemp": 6000,
+        "ColorR": 107.0,
+        "ColorG": 119.0,
+        "ColorB": 116.0,
+        "VibrantValue": 1.0,
+        "Constrast": 1.0,
+        "Gamma": 1.0
+      },
+      {
+        "colorProfileName": "PhotoMode",
+        "brightness": 55,
+        "ColorTemp": 6500,
+        "ColorR": 98.0,
+        "ColorG": 129.0,
+        "ColorB": 114.0,
+        "VibrantValue": 1.0,
+        "Constrast": 1.0,
+        "Gamma": 1.0
+      }
+    ]
+  }
+}

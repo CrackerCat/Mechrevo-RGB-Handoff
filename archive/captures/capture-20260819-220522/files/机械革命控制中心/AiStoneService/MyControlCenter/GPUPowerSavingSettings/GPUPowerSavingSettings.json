@@ -1,0 +1,16 @@
+{
+  "GPUPowerSaving": {
+    "currentSaveingMode": 0,
+    "DisconnectMonitor": false,
+    "DC_Once": false,
+    "DC_HZ": false,
+    "MODE_HZ": false,
+    "Auto": false,
+    "currentHZ": 180,
+    "currentHZList": [
+      "60",
+      "180"
+    ],
+    "AutoEnable": false
+  }
+}

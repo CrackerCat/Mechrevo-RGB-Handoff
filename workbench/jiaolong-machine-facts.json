@@ -1,0 +1,73 @@
+{
+  "machine": {
+    "product": "JIAOLONG Series",
+    "board": "JIAOLONG Series-X6DR55xx-B2",
+    "family": "DRR",
+    "bios": "N.1.40MRO56",
+    "ec_firmware": "1.46",
+    "project_id": 26,
+    "project_id_hex": "0x1A",
+    "keyboard_id": 1,
+    "keyboard_solution": "SingleZone/EC",
+    "cpu": "AMD Ryzen 7 8840HX",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU"
+  },
+  "registry_support": {
+    "CustomizeTarget": 56,
+    "BridgeType": 0,
+    "ProjectID": 26,
+    "IsAMDPlatform": 1,
+    "IsNvGpu": 1,
+    "RamFan1p5Support": 1,
+    "FanSettingsSupport": 1,
+    "TurboModeSupport": 1,
+    "IsTurboSubModeSupport": 1,
+    "FanBoostBtnSupport": 1,
+    "AcRecoverySwitchSupport": 1,
+    "AcRecoverySwitchBiosSupport": 0,
+    "IsSmartBalanceSupport": 0,
+    "iGPUModeOnlySupport": 1,
+    "DGPUDirectConnectionSupport": 1,
+    "KeyboardSupport": 1,
+    "RGBLightbarSupport": 0,
+    "LightbarSupport": 0
+  },
+  "registry_state": {
+    "BatteryHealthProtectionStatus": 2,
+    "USBCharger": 0,
+    "AcRecoverySwitch": 0,
+    "DeepSleepStatus": 1,
+    "DeepSleepTime": 1800,
+    "HighPerformancePowerModeStatus": 1,
+    "MyFan3.FanMode": 1,
+    "MyFan3.OfficeMode": 2,
+    "MyFan3.PowerSettingMode": 2,
+    "MyFan3.TurboModeLevel": 2,
+    "MyFan3.FanEnhanced": 0,
+    "SMAPCTable": {
+      "PL1": 145,
+      "PL2": 145,
+      "PL4": 174,
+      "TccOffset": 95,
+      "ConfigurableTGP": 50,
+      "DynamicBoost": 15,
+      "DefaultTGP": 50
+    }
+  },
+  "known_ec_values": {
+    "0x07A7": 145,
+    "0x07A8": 145,
+    "0x07A9": 174,
+    "0x0743": 0,
+    "0x0744": 50,
+    "0x07E8": 16,
+    "0x078C": 128,
+    "0x07A6": 41
+  },
+  "evidence": [
+    "DMI and EC identity from capture reports and ec_map.json.",
+    "Registry values read from HKLM\\SOFTWARE\\OEM\\GamingCenter2 on 2026-08-20.",
+    "MyFanCtrl constructor native branch tests RamFan1p5 support, commercial status, and CustomizeTarget; with ProjectID 0x1A, CustomizeTarget 56, non-commercial, the static branch falls through to RamFan1p5_CML.",
+    "Known EC values are observations only; they do not prove every corresponding control write is safe."
+  ]
+}

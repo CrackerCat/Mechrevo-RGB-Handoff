@@ -1,0 +1,14 @@
+{
+  "Desktop": {
+    "IsDefault": false,
+    "AppName": "Desktop",
+    "AliasName": null,
+    "AppPath": "",
+    "OfficeEnable": false,
+    "OfficeProfileIndex": 0,
+    "GameEnable": true,
+    "GameProfileIndex": 0,
+    "TurboEnable": false,
+    "TurboProfileIndex": 0
+  }
+}

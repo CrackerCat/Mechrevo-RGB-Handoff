@@ -1,0 +1,153 @@
+蛟龙潮玩版 X6DR55  Linux 驱动交接（2026-08-20）
+BIOS N.1.40MRO56
+DMI: MECHREVO / JIAOLONG Series / board JIAOLONG Series-X6DR55xx-B2 / family DRR
+
+============================================================
+0. 写驱动前先读这几条
+============================================================
+  本机灯控是 Uniwill EC RAM，不是 ITE HID 048D。
+  访问：\_SB.INOU.ECRR(addr) / ECRW(addr,value)，地址 0x000-0xFFF，每次完等 6ms。
+  文档：https://docs.kernel.org/wmi/devices/uniwill-laptop.html
+  不要用 WMI GetSetULong(Data=地址)。那样等于给该地址写 0。
+  不要用 tuxedo_keyboard。不要把 320F:5055（外接 VXE V87）当本机键盘。
+  完整 ADDR 表：workbench/gcu_ecspec.json + workbench/ec_map.json
+  Linux 源码：/home/pp/项目/Driver/linux/   模块 linux-driver/inou_ec.ko + linux-driver/mechrevo_ec.py
+
+============================================================
+1. 身份
+============================================================
+  ACPI: INOU0000 (\_SB.INOU)   AMW0 PNP0C14   EC0_
+  Windows 驱动: UWACPIDriver.sys  Uniwill 10.48.11.331
+  控制中心: CCUWinUI 5.56.60.20 → MQTT Keyboard/Ctrl SetEffectALL → GCUService（壳）
+  本机: ProjectID=0x1A (26)  KBID=0x01  SUPPORT1=0xA1  SUPPORT2 bit2=RGB 键盘
+  RGBKB_Type=SingleZone  RGBKB_Solution=EC
+  内置键盘: i8042 PS/2。触控板: ACPI UNIW0001 I2C HID。无灯条。
+
+============================================================
+2. 键盘灯（Windows 复位 EC 后已对照）
+============================================================
+  档位: RGB 0-255 → level = clamp(ceil(v/5), 0..50)，软件常量 RATIO=5 MAX=50。
+  现色:  0x0769 R   0x076A G   0x076B B
+  默认色: 0x076C R   0x076D G   0x076E B   （出厂常 0/50/50）
+  提交:  0x0767 |= 0x20（RGBKeybaord_Trigger），写完会被 EC 清回 0。
+  亮度:  0x078C
+    Windows/驱动 RMW: (old & 0x0F) | (level << 5) | 0x10，level 0..4。
+    本次 Frida 校验抓到 0x50、0x90；0x10 apply 位会被 EC 清除。
+    低半字节还承载键盘电源等状态，亮度写必须保留，不能整字节套固定表。
+  总电源（archive/dumps/control-capture-20260820-100548.jsonl 动态确认）:
+    状态 = 0x078C bit 0x02；1=关闭，0=开启。
+    关闭: 原值重写 0x0767、原值重写 0x07C5，然后 RMW 0x078C|=0x02；抓到 0x80→0x82。
+    开启: RMW 0x078C&=~0x02，原值重写 0x0767/0x07C5，重写保存 RGB，再以 0x0767 bit0x20 提交。
+    0x07C5 本次读/写值均为 0x20；只允许原值重写，不能猜其余位。
+  对照:
+    单色粉 4档  769/76A/76B=32/01/27
+    零档        颜色不变，亮度 level 0
+    多彩 4档    769/76A/76B=00/00/00，固件动画
+  2026-08-20 Linux 实机确认: RGB 50/0/0 + trigger 能正确显示纯红。
+  2026-08-20 Linux 实机反证: 直接写 0x078C=0 不能熄灯；必须操作 bit 0x02。
+  Linux 单色: 写三色 + 0x0767 bit0x20；多彩: 三色写 0 后提交。
+
+============================================================
+3. 风扇
+============================================================
+  RPM L = (0x0464<<8)|0x0465     RPM R = (0x046C<<8)|0x046B
+  duty% = raw/2                  0x075B 左  0x075C 右
+  0x0751 控制（GCU 枚举，纠正旧说）:
+    0x00 Normal    0x10 Turbo（现机性能档）
+    0x40 FanBoost  0x80 UserFan   0x81-0x85 UserLevel1-5
+  自动曲线 RamFan1p5:
+    CPU Up 0x0F00 / Down 0x0F10 / Duty 0x0F20
+    GPU Up 0x0F30 / Down 0x0F40 / Duty 0x0F50
+    状态 0x0F5D 0x0F5E  控制 0x0F5F
+  模式字节 0x07E8。现机 OperatingMode=2 = FAN_TURBO_MODE。
+  M3T1: 48°30% → 60°50% → 80°90% → 85°100%。
+  旧代码把 0x40 当手动是错的。要用户曲线写 0x80+档，再写 duty*2。
+  TUXEDO 参考实现把 0x40 当独立 full-fan 位：启用时 read-modify-write `value|0x40`，恢复时 `value&~0x40`。
+  2026-08-20 Linux 实机验证：原值 0x30、duty 43%、RPM 2909/2961；置位后 0x70、duty 100%、RPM 5014/5009；清位后精确恢复 0x30，8 秒后 duty 38%、RPM 2712/2705。
+  FanBoost RMW、0x80 手动模式和 0x075B/C duty 均已由用户在 Linux 实机验证可用；仍不得覆盖 0x0751 中无关位。
+
+============================================================
+4. 功耗（AMD + 5060，别写 Intel PL）
+============================================================
+  EC 0x0783/784/785 全 0。AMD SPL/sPPT/fPPT 当前 0x07A7-0x07A9=145/145/174。
+  GPU 0x0743 控制字当前 0x00，0x0744 当前 50；TUXEDO 将 0x0743 位定义为 general/DB/cTGP enable，并把 0x0744 视作 offset。控制字为 0 时不能把 0x0744 单独当生效功耗上限。
+  NVIDIA 610.57.04 实际报告 Current GPU Ceiling Power Limit=115W、Default=50W、Min=5W、Max=115W，说明 EC 0x0744=50 与当前 115W ceiling 不是简单一一对应。
+  控制中心档（UserPofiles）:
+    Mode1 办公   SPL75  sPPT85  fPPT85   TGP100   风扇 M1T1
+    Mode2        SPL45  全 45 Whisper    TGP50关  风扇 M2T1
+    Mode3 性能   SPL145 sPPT145 fPPT174  TGP115 GPU+105  风扇 M3T1
+    Mode4 自定义 现档 145/145/174        TGP100 DB+15    风扇 M4T1
+  狂暴/性能还有子档（UI TurboSubMode，字符串弱/中/强；GCU TURBO_MODE_1-4）。
+  0x07E8 实机当前读 0x10，旧记录“OperatingMode=2”不成立，暂只作为 raw 状态读取。
+  Linux amd-pstate-epp 已启用；powerprofilesctl 的 balanced↔performance 实机切换成功，EPP 从 balance_performance↔performance，且不会改上述 EC 功耗字节。这是当前可安全开放的 CPU 性能控制。
+  在抓到 Windows 各档切换的完整 WriteEC/DeviceIoControl 序列前，不写 0x07A7-0x07A9、0x0743-0x0746 或 0x07E8。
+  电池健康三档（动态确认，不是自由充电上限）:
+    0x07A6 RMW mask 0x30；长效=0x00、均衡=0x10、工作站=0x20。
+    实际完整值依次抓到 0x09、0x19、0x29，低位 0x09 必须保留。
+    0x07B9/0x07D0 在三档切换中未被访问，只是共享代码里的阈值候选。
+  关机 USB 供电: 0x0767 bit0x10 RMW；开抓到 0x00→0x10，关抓到 0x10→0x00。
+  来电自动开机: 0x0726 bit0x08 RMW；开 0x00→0x08，关 0x08→0x00。
+  两项按控制中心约束互斥；驱动启用一项时若另一项已开返回 -EBUSY。
+  高性能电源模式开/关没有 EC/SMAPC/UEFI 写，是 Windows 电源计划状态。
+  深度睡眠只抓了 off 且无硬件写，仍未确认；需抓 on、两个不同分钟值、off。
+
+============================================================
+5. Linux 落地顺序
+============================================================
+  1. cd linux-driver && make；模块默认使用当前 Clang/LLVM 内核工具链。
+  2. insmod ./inou_ec.ko（在 linux-driver/ 内）。probe 只读 0x0740/0x073C，并且仅在 0x1A/0x01 时绑定；probe 不写 EC。
+  3. python3 ./mechrevo_ec.py status。只通过解码后的 sysfs 文件读取状态。
+  4. 确认 project=26、keyboard=1 后，才执行 rgb 255 0 0；期望纯红、最亮。
+  5. 内核严格串行 ECRR/ECRW，每次 ACPI 调用后等待 6-7ms。
+  6. 不导出 ec_read/ec_write、wmbb、setb、acpi_call 后备或任意地址参数。
+  sysfs: /sys/bus/acpi/devices/INOU0000:00/
+    只读: project_id keyboard_id fan_rpm cpu_power_limits gpu_power operating_mode
+    读写: rgb brightness effect keyboard_power battery_health shutdown_usb_power ac_recovery
+          fan_mode fan_duty
+  新接口编码:
+    keyboard_power 0/1
+    battery_health long-life/balanced/workstation
+    shutdown_usb_power 0/1
+    ac_recovery 0/1
+  rgb 写三色并触发 0x20；CLI 的 rgb 命令在写颜色后设置亮度 4。
+
+============================================================
+6. 坑
+============================================================
+  workbench/Capture.ps1 曾 GetSetULong(地址) 把 767/769/78C 写成 0，单色锁死。
+  关机断电才能复位 EC。已从 workbench/Capture.ps1 删掉 Set 类探测。
+  GCUService 方法体 JIT 解密，模块 dump 仍是桩。协议以 RAM 对照+元数据为准。
+  RGBKeyboard.reg 是多模具 UI 模板，26_* 才是本机，import 救不了 EC。
+  电池 DCLight=0：软件策略关灯，插电再测。
+  外设 USB 不要当灯控: 320F:5055 VXE V87 / 373B:11DC 鼠标接收器。
+  GetSetULong(地址) 等于写 0，别再干。
+
+
+============================================================
+7. 静态逆向补全的 EC 内存结构（2026-08-20 纯静态，无需提权/抓包）
+============================================================
+  完整结构文档：JIAOLONG_EC_MEMORY_MAP.md（本目录）。
+  方法：CLRMD 运行时快照(已存的 workbench/gcu-runtime-prepared-map.json) + Iced 离线反汇编
+        + 元数据 #Strings 提取；工具 re-tools/GcuMethodDump/ 可复跑任意方法。
+  本机路径：MyFanManager_RamFan1p5_CML + FanTable_Manager1p5_CML。
+
+  新增确认（都有方法级证据，详见文档各节）：
+    0x0751  SetFanMode 6 分支直写：0x00 平衡 / 0x10 性能 / 0xA0 狂暴 / 0x80 自定义
+    0x0782  默认模式字节（只读，GetDefaultMode）
+    0x07A5  RMW 状态字节：bit0-1 电源LED(值1/2) bit2 静音 bit4 超频 bit7 电源状态
+    0x07A6  bit2 麦克风LED bit3 触控板LED bit4-5 电池保护（RMW）
+    0x0741  AP-Exist 主机在位（Set_APExistToEC 直写 0/1，表刷新前后环绕）
+    0x0743-0x0746 GPU 字节直写：DB使能/ConfigurableTGP/DB总目标/DB上限
+            （Intel/QC 系同址重载为风扇 L1-L4 PWM，AMD 勿用）
+    0x07AC  SmartBalance 开关（基类 RMW）
+    0x07C5  状态字节：whisper/风扇独立控制/安全跳过/电池logo(0x40)
+    0x07E8  仅基类写 0（CML 用 0x0751），勿写
+    0x0F00-0x0F5F 风扇曲线 96 字节（CPU 48+GPU 48）：CPU/GPU x UpT/DownT/Duty(×2)，i=0..15
+    0x0F5F=表槽加载命令(槽1/2/3) 0x0F5D=0xFD 0x0F5E=0xC9 握手；SetFanTableActivated 纯内存
+    SMAPCTABLE 9 字节：{0}=PL1 {1}=PL2 {2}=PL4 {4}=TccOffset {5}=ConfigurableTGP
+             {7}=DynamicBoost，{3}/{6}/{8} 未键写；IOCTL 0x9C40A500 RMW；NVRAM=FwVars
+    深度睡眠 = 注册表 + RunCmd（powercfg），无 EC 接口（之前抓不到硬写的谜底）
+
+  workbench/ec_map.json 已加 static_re_evidence 段与 18 条 evidence 标注。
+
+=== 目录整理（2026-08-20 晚）：抓包/证据文本已归档到 archive/，抓包路径改为 archive/dumps/。 ===

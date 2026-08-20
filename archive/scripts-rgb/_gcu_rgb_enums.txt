@@ -1,0 +1,250 @@
+﻿==== LightingModel.RGBKB_Type ====
+  Normal = 0
+  SingleZone = 1
+  FourZone = 2
+  FourZoneSingleColor = 3
+  MEZone_1st = 4
+  MEZone_2nd_101 = 5
+  MEZone_2nd_102 = 6
+  MEZone_3p1nd_101 = 7
+  MEZone_3p1nd_102 = 8
+  MEZone_3p1nd_103 = 9
+  MEZone_3p1nd_104 = 10
+  MEZone_2p1nd_85 = 11
+  MEZone_2p1nd_86 = 12
+  MEZone_2p1nd_87 = 13
+  MEZone_2p1nd_88 = 14
+  MEZone_2p2nd = 15
+  MEZone_Lighbar = 16
+  MEZone_2p2nd_97 = 17
+  MEZone_2p2nd_98 = 18
+  MEZone_2p2nd_99 = 19
+  MEZone_2p2nd_100 = 20
+  MEZone_3nd_98 = 21
+  MEZone_3nd_99 = 22
+  MEZone_Lighbar2 = 23
+  MEZone_Lighbar3 = 24
+  MEZone_Lighbar4 = 25
+  MEZone_Lighbar4_logo = 26
+  MEZone_Lighbar4_hinge = 27
+  MEZone_Lighbar4_sync = 28
+==== LightingModel.RGBKB_Mode ====
+  NA = 0
+  Lighting = 1
+  Welcome = 2
+  Night = 3
+==== LightingModel.RGBKB_Effect ====
+  Single = 0
+  Breathing = 1
+  Wave = 2
+  Reactive = 3
+  Rainbow = 4
+  Ripple = 5
+  Raindrop = 6
+  Neon = 7
+  Marquee = 8
+  Stack = 9
+  Impact = 10
+  Spark = 11
+  Aurora = 12
+  Music = 13
+  UserMode = 14
+  Gaming = 15
+  Flash = 16
+  Mix = 17
+  RippleO = 18
+  UnKnown = 19
+  Alphabet = 20
+  StarHitting = 21
+  StarSpark = 22
+  Thinking = 23
+  Manual = 24
+  BatteryPercent = 25
+  ColorfulWave = 26
+  Dawn = 27
+  ColorMarquee = 28
+  Twinkling = 29
+  Sine = 30
+  Interlace = 31
+  Diagonal = 32
+==== LightingModel.RGBKB_Direction ====
+  LeftRight = 0
+  RightLeft = 1
+  DownUp = 2
+  UpDown = 3
+  OnKeyPressed = 4
+  Sync = 5
+  None = -1
+==== LightingModel.RGBKB_PowerMode ====
+  None = 0
+  AC = 1
+  DC = 2
+==== LightingModel.RGBKB_Solution ====
+  UNKNOWN = 0
+  EC = 1
+  ITE = 2
+==== LightingModel.EC_SPEC ====
+  UInt64 EC_SUPPORT_BYTE2 = 1894
+  UInt64 EC_TRIGGER_BYTE = 1895
+  UInt64 EC_RGBKB_LEVEL_R = 1897
+  UInt64 EC_RGBKB_LEVEL_G = 1898
+  UInt64 EC_RGBKB_LEVEL_B = 1899
+  UInt64 EC_RGBKB_LEVEL_DEFAULT_R = 1900
+  UInt64 EC_RGBKB_LEVEL_DEFAULT_G = 1901
+  UInt64 EC_RGBKB_LEVEL_DEFAULT_B = 1902
+  Byte EC_RGBKEYBOARD_SUPPORT_BIT = 4
+  Byte EC_RGBKEYBOARD_TRIGGER_BIT = 32
+  Byte EC_RGBKEYBOARD_WELCOME_ON_BIT = 128
+  UInt64 EC_PROJECT_ID_BYTE = 1856
+  Byte EC_PROJECT_LEGANCY = 0
+  Byte EC_PROJECT_GIxKN = 1
+  Byte EC_PROJECT_GJxKN = 2
+  Byte EC_PROJECT_GKxCN = 3
+  Byte EC_PROJECT_GIxCN = 4
+  Byte EC_PROJECT_GJxCN = 5
+  Byte EC_PROJECT_GK5CN_X = 6
+  Byte EC_PROJECT_GK7CN_S = 7
+  Byte EC_PROJECT_GK7CPCS_GK5CQ7Z = 8
+  Byte EC_PROJECT_IDP = 11
+  Byte EC_PROJECT_ID6Y = 12
+  Byte EC_PROJECT_ID7Y = 13
+  Byte EC_PROJECT_PF4MU_PF4MN_PF5MU = 14
+  Byte EC_PROJECT_CML_Gaming = 15
+  Byte EC_PROJECT_GK7NXXR = 16
+  Byte EC_PROJECT_GM5MU1Y = 17
+==== Define.ECSpec+RGBLightBarCtrlByteFlag ====
+  ApExit = 1
+  PowerSaveMode = 2
+  Switch_S0 = 4
+  Switch_S3 = 8
+  LB10NoKey = 16
+  LB10KeyPress = 32
+  Switch_Breath_MordenStandby = 64
+  WelcomeLightMode = 128
+==== MyControlCenter.MyRgbKeyboard.SingleZone ====
+  String className = 
+  MyEcCtrl EcCtrl = 
+  SAVE_EC_LIGHTING_EFFECT_DATA _DefaultEcEffectData = 
+  COLOR_CELL EcDefaultRgb = 
+  COLOR_CELL DefaultRgb = 
+  COLOR_CELL SavedDefaultRgb = 
+  Object timer_init_lock = 
+  Object _colorLock = 
+  SAVE_EC_LIGHTING_EFFECT_DATA _EcEffectData = {
+  "save_effect": 0,
+  "bSaved": false,
+  "MonochromeIndex": 0,
+  "ManualIndex1": 0,
+  "ManualIndex2": 0,
+  "ManualIndex3": 0,
+  "ManualIndex4": 0,
+  "ManualIndex5": 0,
+  "ManualIndex6": 0,
+  "ManualInterval": 0,
+  "BreathingIndex": 0,
+  "UserDefineColor": {
+    "isCircular": false,
+    "ColorBlocks": 0,
+    "ColorBuffer": null
+  }
+}
+  List`1 m_color_cell = System.Collections.Generic.List`1[MyControlCenter.MyRgbKeyboard.COLOR_CELL]
+  Timer _TimersTimer = System.Timers.Timer
+  Boolean timer_initialized = False
+  Int32 m_Manual_colors_index = -1
+  Int32 projectid = 0
+  String project = 
+  String _SaveDefaultEffect = DefaultEffect
+  String _SaveDefaultRgbLevel = DefaultRgbLevel
+  Int32 RGB_LEVEL_SCALES = 50
+  Int32 RGB_LEVEL_MIN = 1
+  Int32 RGB_LEVEL_MAX = 50
+  Int32 RGB_VALUE_TO_LEVEL_RATIO = 5
+  Int32 MONOCHROME_COLOR_INDEX_MIN = 1
+  Int32 MONOCHROME_COLOR_INDEX_MAX = 30
+  Int32 MANUAL_COLORS_COUNT = 6
+  Object _powerLock = 
+  Object _brightnessLock = 
+  RGBKB_Mode _Mode = 
+  String _SaveDCLight = 
+  String _SaveACLight = 
+  String _SaveEffectType = 
+  String _SavePowerSwich = 
+  LM_ITE_RGB _KeyboardControl = 
+  LM_EC_RGB _EcKeyboardControl = 
+  RGBKB_PowerStatus _PowerStatus = 
+  Boolean _NightModSwitch = 
+  RGB_S _LastNightModeColor = 
+  Byte _LastEffectRun = 
+  SAVE_LIGHTING_EFFECT_DATA _EffectData = 
+  SAVE_LIGHTING_EFFECT_DATA _WelcomeEffectData = 
+  RGBKB_PowerMode CurrentPowerMode = 
+  UInt32 _DC_LightLevel = 
+  UInt32 _AC_LightLevel = 
+  Boolean _CloseAnimation = 
+  Int32 mbLogo = 
+  Int32 customizeTarget = 
+  List`1 _APEffectList = 
+  List`1 _UserModeEffectList = 
+  Boolean _InitIsDone = 
+  Boolean _BeforeNightIsZero = 
+  method Void CreateInstance_ControlBrigtnessEvent(Object sender, EventArgs e)
+  method Byte Translate_EC_EffectIndex(RGBKB_Effect layoutEffect)
+  method Int32 RGBValueToLevel(Int32 value, String colorName, Int32 BaseRGB_Value, Int32 MinBsse)
+  method Void TranalteColorCellsRgbToLevel()
+  method String GetEffectString(Byte effect)
+  method Void InitalizeKeyboardEffect(Boolean unplug, Boolean runeffect)
+  method Void SetACDCLight(Boolean unplug, UInt32 aclevel, UInt32 dclevel)
+  method Void AsyncWelcome()
+  method Task InitalizeWelcomeKeyboardEffect(RGBKB_PowerStatus power, Boolean IsAppExists, Boolean unplug)
+  method Void SaveEffectData()
+  method Boolean SetEffect(Object data)
+  method Boolean SetWelcomeEffect(Object data)
+  method Void SetPowerStatus(RGBKB_PowerStatus powerstatus, Byte logo_hinge_status, String powerSwitchName)
+  method Void SetPowerDisable_EC(Boolean enable)
+  method Void SetBrightness_EC(UInt32 level, Boolean syncEC)
+  method Void SetBrinessByScanCode(Int32 scancode)
+  method UInt32 ConvertToLevel(BitArray bit)
+  method Void UpdatedBrightness()
+  method Void UnPlugged()
+  method Void Plugged()
+  method Void PluggedSetBrightness(UInt32 brightness)
+  method Void SetBrightness(UInt32 level)
+  method Void SetBrightness_Scancode(UInt32 level)
+  method UInt32 GetBrightness()
+  method Void SetBrightness_ACDC(UInt32 ACBrightness, UInt32 DCBrighteness, Boolean saveACDC)
+  method Void SetBrightnessStrategy(Byte brightness, Boolean saveACDC)
+  method Void RunWelcomeEffect()
+  method Void RunEffct(Byte saved, Byte control)
+  method Void CloseAnimation()
+  method Void Uninstall()
+  method Int32 GetMonochromeIndex()
+  method Int32 GetManualIndex1()
+  method Int32 GetManualIndex2()
+  method Int32 GetManualIndex3()
+  method Int32 GetManualIndex4()
+  method Int32 GetManualIndex5()
+  method Int32 GetManualIndex6()
+  method Int32 GetManualInterval()
+  method Int32 GetBreathingIndex()
+  method String GetDefaultData()
+  method Task`1 GetDefaultEffectData(Int32 _monoIndex)
+  method COLOR_CELL GetDefaultRGB()
+  method COLOR_CELL GetEcDefaultRGB()
+  method Task`1 GetSavedDefaultRGB()
+  method Void SetSavedDefaultRGB(COLOR_CELL _cell)
+  method Void SetRGBColor(Int32 R, Int32 G, Int32 B)
+  method Void SetRGBLevel(Int32 level_r, Int32 level_g, Int32 level_b)
+  method Void StopRainbowMode()
+  method Void StartRainbowMode()
+  method Void InitManualMode()
+  method Void StartManualMode()
+  method Void StopManualMode()
+  method Void _TimersTimer_Elapsed(Object sender, ElapsedEventArgs e)
+  method Void ManualMix(SAVE_EC_LIGHTING_EFFECT_DATA EcEffectData)
+  method Int32 GetManualColorIndex(Int32 idx, SAVE_EC_LIGHTING_EFFECT_DATA EcEffectData)
+  method Void StopBreathingMode()
+  method Void StartBreathingMode(Int32 BreathingColorIndex)
+  method Void SetColorMode(SAVE_EC_LIGHTING_EFFECT_DATA _effect_data)
+  method Void ReadECRAM(UInt16 Addr, UInt64& Value)
+  method Void WriteECRAM(UInt16 Addr, UInt64 Value, String memberName)

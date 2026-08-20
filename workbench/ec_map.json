@@ -1,0 +1,887 @@
+{
+ "machine": {
+  "product": "JIAOLONG Series",
+  "board": "JIAOLONG Series-X6DR55xx-B2",
+  "family": "DRR",
+  "bios": "N.1.40MRO56",
+  "vendor": "MECHREVO"
+ },
+ "windows_stack": {
+  "ui": "CCUWinUI MQTT localhost",
+  "service": "GCUService / GCUBridge",
+  "dll": "ACPIDriverDll.dll -> \\\\.\\ACPIDriver",
+  "kmdf": "UWACPIDriver.sys  ACPI\\\\INOU0000",
+  "wmi": [
+   "root\\\\WMI AcpiTest_MULong InstanceName='ACPI\\\\PNP0C14\\\\1_1'",
+   "root\\\\WMI AcpiODM_Demo InstanceName='ACPI\\\\PNP0C14\\\\2_0'",
+   "methods: WMIReadECRAM / WMIWriteECRAM / GetUlongEx6 / GetUlongEx7"
+  ],
+  "dll_exports": [
+   "ReadEC",
+   "WriteEC",
+   "ReadIO",
+   "WriteIO",
+   "ReadIndexIO",
+   "WriteIndexIO",
+   "ReadCMOS",
+   "WriteCMOS",
+   "ReadMEMB",
+   "WriteMEMB",
+   "ReadPCI",
+   "WritePCI",
+   "TempRead1",
+   "TempRead2",
+   "TempRead3",
+   "TempWrite1",
+   "TempWrite2",
+   "TempWrite3",
+   "SMAPCTable"
+  ]
+ },
+ "linux_acpi": {
+  "device": "INOU0000",
+  "path": "\\_SB.INOU",
+  "present_on_this_machine": true,
+  "methods": {
+   "ECRR": {
+    "args": [
+     "Integer addr"
+    ],
+    "ret": "Integer byte",
+    "ioctl": "0x9C40A488",
+    "export": "ReadEC"
+   },
+   "ECRW": {
+    "args": [
+     "Integer addr",
+     "Integer value"
+    ],
+    "ret": "Integer",
+    "ioctl": "0x9C40A48C",
+    "export": "WriteEC"
+   },
+   "SMCR": {
+    "export": "ReadCMOS",
+    "ioctl": "0x9C40A480"
+   },
+   "SMCW": {
+    "export": "WriteCMOS",
+    "ioctl": "0x9C40A484"
+   },
+   "BRMM": {
+    "export": "ReadMEMB",
+    "ioctl": "0x9C40A490"
+   },
+   "BWMM": {
+    "export": "WriteMEMB",
+    "ioctl": "0x9C40A498"
+   },
+   "DRCP": {
+    "export": "ReadPCI",
+    "ioctl": "0x9C40A4A0"
+   },
+   "DWCP": {
+    "export": "WritePCI",
+    "ioctl": "0x9C40A4A4"
+   },
+   "POIR": {
+    "export": "ReadIO",
+    "ioctl": "0x9C40A4C0"
+   },
+   "POIW": {
+    "export": "WriteIO",
+    "ioctl": "0x9C40A4C4"
+   },
+   "DROI": {
+    "export": "ReadIndexIO",
+    "ioctl": "0x9C40A4C8"
+   },
+   "DWOI": {
+    "export": "WriteIndexIO",
+    "ioctl": "0x9C40A4CC"
+   },
+   "DR1T": {
+    "export": "TempRead1",
+    "ioctl": "0x9C40A4D0"
+   },
+   "DR2T": {
+    "export": "TempRead2",
+    "ioctl": "0x9C40A4D4"
+   },
+   "DR3T": {
+    "export": "TempRead3",
+    "ioctl": "0x9C40A4D8"
+   },
+   "RW1T": {
+    "export": "TempWrite1",
+    "ioctl": "0x9C40A4DC"
+   },
+   "RW2T": {
+    "export": "TempWrite2",
+    "ioctl": "0x9C40A4E0"
+   },
+   "RW3T": {
+    "export": "TempWrite3",
+    "ioctl": "0x9C40A4E4"
+   },
+   "SMRW": {
+    "export": "SMAPCTable",
+    "ioctl": "0x9C40A500"
+   }
+  },
+  "eval": "IOCTL_ACPI_EVAL_METHOD 0x32C004, input signature AeiC, output AeoB",
+  "wmi_also_present": [
+   "ABBC0F6A-8EA1-11D1-00A0-C90629100000 Clevo-style GET",
+   "ABBC0F6B-8EA1-11D1-00A0-C90629100000 Clevo-style SET",
+   "PNP0C14 AMW0 uid=1, PNP0C14 AOD uid=AOD"
+  ],
+  "do_not_use": "tuxedo_keyboard / tuxedo_io — not this mold"
+ },
+ "known_literals": {
+  "ADDR_SINGLEKBL_ENABLE": "0x78C confirmed by log",
+  "SetRGBLevel": "0x767"
+ },
+ "dynamic_validated": {
+  "capture": "archive/dumps/control-capture-20260820-100548.jsonl",
+  "transport": "GCUService.exe -> ECRW -> IOCTL 0x9C40A48C",
+  "addresses": {
+   "0x0726": {
+    "name": "ac_recovery",
+    "mask": "0x08",
+    "encoding": "1=enabled, 0=disabled",
+    "operation": "read-modify-write"
+   },
+   "0x0767": {
+    "name": "trigger_and_shutdown_usb_power",
+    "bits": {
+     "0x10": "shutdown USB power: 1=enabled, 0=disabled",
+     "0x20": "RGB commit trigger"
+    },
+    "operation": "read-modify-write"
+   },
+   "0x078C": {
+    "name": "single_zone_keyboard_control",
+    "bits": {
+     "0x02": "keyboard power: 1=off, 0=on"
+    },
+    "brightness": "(old & 0x0F) | (level << 5) | 0x10"
+   },
+   "0x07A6": {
+    "name": "battery_health_mode",
+    "mask": "0x30",
+    "values": {
+     "0x00": "long-life",
+     "0x10": "balanced",
+     "0x20": "workstation"
+    },
+    "operation": "read-modify-write"
+   },
+   "0x07C5": {
+    "name": "single_zone_keyboard_power_preparation",
+    "evidence": "Control Center read and rewrote the byte unchanged during keyboard power off/on; observed value 0x20."
+   }
+  }
+ },
+ "ec_ram": {
+  "ADDR_EC_BIF_DC_BYTE1": {
+   "addr": 1026,
+   "hex": "0x0402"
+  },
+  "ADDR_EC_BIF_DC_BYTE2": {
+   "addr": 1027,
+   "hex": "0x0403"
+  },
+  "ADDR_EC_BIF_DV_BYTE1": {
+   "addr": 1032,
+   "hex": "0x0408"
+  },
+  "ADDR_EC_BIF_DV_BYTE2": {
+   "addr": 1033,
+   "hex": "0x0409"
+  },
+  "ADDR_EC_BST_BPR_BYTE1": {
+   "addr": 1076,
+   "hex": "0x0434"
+  },
+  "ADDR_EC_BST_BPR_BYTE2": {
+   "addr": 1077,
+   "hex": "0x0435"
+  },
+  "ADDR_EC_BST_BRC_BYTE1": {
+   "addr": 1078,
+   "hex": "0x0436"
+  },
+  "ADDR_EC_BST_BRC_BYTE2": {
+   "addr": 1079,
+   "hex": "0x0437"
+  },
+  "ADDR_EC_BST_BPV_BYTE1": {
+   "addr": 1080,
+   "hex": "0x0438"
+  },
+  "ADDR_EC_BST_BPV_BYTE2": {
+   "addr": 1081,
+   "hex": "0x0439"
+  },
+  "ADDR_SystemID": {
+   "addr": 1110,
+   "hex": "0x0456"
+  },
+  "ADDR_SILENTMODE_STATUS_BYTE": {
+   "addr": 1115,
+   "hex": "0x045B"
+  },
+  "ADDR_EC_MAIN_FAN_RPM_BYTE1": {
+   "addr": 1124,
+   "hex": "0x0464"
+  },
+  "ADDR_EC_MAIN_FAN_RPM_BYTE2": {
+   "addr": 1125,
+   "hex": "0x0465"
+  },
+  "ADDR_EC_BIOS_INFO5": {
+   "addr": 1126,
+   "hex": "0x0466"
+  },
+  "ADDR_EC_SECOND_FAN_RPM_BYTE2": {
+   "addr": 1131,
+   "hex": "0x046B"
+  },
+  "ADDR_EC_SECOND_FAN_RPM_BYTE1": {
+   "addr": 1132,
+   "hex": "0x046C"
+  },
+  "ADDR_BATTERY_ALERT_BYTE": {
+   "addr": 1172,
+   "hex": "0x0494"
+  },
+  "ADDR_BIOS_INFO_3_BYTE": {
+   "addr": 1183,
+   "hex": "0x049F"
+  },
+  "ADDR_EC_BT1CycleCount_BYTE1": {
+   "addr": 1190,
+   "hex": "0x04A6"
+  },
+  "ADDR_EC_BT1CycleCount_BYTE2": {
+   "addr": 1191,
+   "hex": "0x04A7"
+  },
+  "ADDR_AP_BIOS_CONTROL_BYTE": {
+   "addr": 1798,
+   "hex": "0x0706"
+  },
+  "ADDR_AP_OEM_BYTE9": {
+   "addr": 1830,
+   "hex": "0x0726"
+  },
+  "ADDR_AP_OEM_BYTE10_CUSTOM_LIGHT_TEST": {
+   "addr": 1831,
+   "hex": "0x0727"
+  },
+  "ADDR_ESHUTTER_STATUS": {
+   "addr": 1831,
+   "hex": "0x0727"
+  },
+  "ADDR_CPU_DOUBLE_FLAG_SUPPORT": {
+   "addr": 1831,
+   "hex": "0x0727"
+  },
+  "ADDR_AP_OEM_BYTEB": {
+   "addr": 1832,
+   "hex": "0x0728"
+  },
+  "ADDR_GPU_STATUS": {
+   "addr": 1834,
+   "hex": "0x072A"
+  },
+  "ADDR_GAMING_PL1_DEFAULT_VALUE": {
+   "addr": 1840,
+   "hex": "0x0730"
+  },
+  "ADDR_GAMING_PL2_DEFAULT_VALUE": {
+   "addr": 1841,
+   "hex": "0x0731"
+  },
+  "ADDR_GAMING_PL4_DEFAULT_VALUE": {
+   "addr": 1842,
+   "hex": "0x0732"
+  },
+  "ADDR_GAMING_D_DEFAULT_VALUE": {
+   "addr": 1843,
+   "hex": "0x0733"
+  },
+  "ADDR_OFFICE_PL1_DEFAULT_VALUE": {
+   "addr": 1844,
+   "hex": "0x0734"
+  },
+  "ADDR_OFFICE_PL2_DEFAULT_VALUE": {
+   "addr": 1845,
+   "hex": "0x0735"
+  },
+  "ADDR_OFFICE_PL4_DEFAULT_VALUE": {
+   "addr": 1846,
+   "hex": "0x0736"
+  },
+  "ADDR_OFFICE_D_DEFAULT_VALUE": {
+   "addr": 1847,
+   "hex": "0x0737"
+  },
+  "ADDR_MYFAN3_CPU_TAU": {
+   "addr": 1848,
+   "hex": "0x0738"
+  },
+  "ADDR_PROJECT_ID_BYTE": {
+   "addr": 1856,
+   "hex": "0x0740"
+  },
+  "ADDR_AP_OEM_BYTE": {
+   "addr": 1857,
+   "hex": "0x0741",
+   "evidence": "AP-Exist (Application Processor present): MyEcCtrl.Set_APExistToEC (0x0600064d, native 0x7fff40a10d30) plain-writes 0/1; wrapped 0->1 around RefreshDefaultFanTableAll (0x06001a11) table reload; other families use the same address as Support/FanAlert byte."
+  },
+  "ADDR_FAN_ALERT_BYTE": {
+   "addr": 1857,
+   "hex": "0x0741",
+   "evidence": "AP-Exist (Application Processor present): MyEcCtrl.Set_APExistToEC (0x0600064d, native 0x7fff40a10d30) plain-writes 0/1; wrapped 0->1 around RefreshDefaultFanTableAll (0x06001a11) table reload; other families use the same address as Support/FanAlert byte."
+  },
+  "ADDR_SUPPORT_BYTE5": {
+   "addr": 1858,
+   "hex": "0x0742"
+  },
+  "ADDR_MYFAN2_L1_PWM": {
+   "addr": 1859,
+   "hex": "0x0743",
+   "evidence": "overload note: 0x0743 = Intel/QC fan L1 PWM (SetFan_L1_PWM); on this AMD machine the CML family uses it as GPU dynamic-boost enable"
+  },
+  "ADDR_ConfigurableTGP_DynamicBoost_CTRL_BYTE": {
+   "addr": 1859,
+   "hex": "0x0743",
+   "evidence": "GPU dynamic-boost enable; CML.SetGpuDynamicBoostEnable(0x060018f7): Read(0x743) then Write(0x743, param) plain byte; also GPUFeatures SetGpuConfigurableTgpFunCtrlEnable/SetGpuDynamicBoostFunCtrlEnable; Intel/QC family overload = fan L1 PWM (do not use on AMD)"
+  },
+  "ADDR_MYFAN2_L2_PWM": {
+   "addr": 1860,
+   "hex": "0x0744"
+  },
+  "ADDR_ConfigurableTGP_VALUE": {
+   "addr": 1860,
+   "hex": "0x0744",
+   "evidence": "GpuFeatures/CML SetGpuConfigurableTGPTarget plain byte write (value=target e.g. 50); Intel/QC overload = fan L2 PWM"
+  },
+  "ADDR_MYFAN2_L3_PWM": {
+   "addr": 1861,
+   "hex": "0x0745"
+  },
+  "ADDR_DynamicBoost_TotalProcessingPowerTarget_VALUE": {
+   "addr": 1861,
+   "hex": "0x0745",
+   "evidence": "CML.SetGpuDynamicBoostTotalProcessingPowerTarget(0x060018f9) plain byte write; Intel/QC overload = fan L3 PWM"
+  },
+  "ADDR_MYFAN2_L4_PWM": {
+   "addr": 1862,
+   "hex": "0x0746"
+  },
+  "ADDR_DynamicBoost_MaxinumTGP_VALUE": {
+   "addr": 1862,
+   "hex": "0x0746",
+   "evidence": "CML.SetGpuDynamicBoostMaxinumTGP(0x060018fa) plain byte write; Intel/QC overload = fan L4 PWM"
+  },
+  "ADDR_MYFAN2_L5_PWM": {
+   "addr": 1863,
+   "hex": "0x0747"
+  },
+  "ADDR_LIGHTBAR_CONTROL_BYTE": {
+   "addr": 1864,
+   "hex": "0x0748"
+  },
+  "ADDR_REDBAR_CONTROL_BYTE": {
+   "addr": 1865,
+   "hex": "0x0749"
+  },
+  "ADDR_GREENBAR_CONTROL_BYTE": {
+   "addr": 1866,
+   "hex": "0x074A"
+  },
+  "ADDR_BLUEBAR_CONTROL_BYTE": {
+   "addr": 1867,
+   "hex": "0x074B"
+  },
+  "ADDR_OEMSERVICE_PROJECT_ID_BYTE": {
+   "addr": 1868,
+   "hex": "0x074C"
+  },
+  "ADDR_BIOS_OEM_BYTE": {
+   "addr": 1870,
+   "hex": "0x074E"
+  },
+  "ADDR_MAFAN_CONTROL_BYTE": {
+   "addr": 1873,
+   "hex": "0x0751",
+   "evidence": "CML.SetFanMode(0x060018de): 6 direct writes, values 0x00(normal)/0x10(turbo)/0xA0(fanboost)/selector(custom 0x80); window mode dump"
+  },
+  "ADDR_CPU_VRM_CURRENT_LIMIT_BYTE": {
+   "addr": 1875,
+   "hex": "0x0753"
+  },
+  "ADDR_CPU_VRM_MAXI_CURRENT_LIMIT_BYTE": {
+   "addr": 1876,
+   "hex": "0x0754"
+  },
+  "ADDR_EC_MAIN_FAN_L_DUTY_BYTE": {
+   "addr": 1883,
+   "hex": "0x075B"
+  },
+  "ADDR_EC_MAIN_FAN_R_DUTY_BYTE": {
+   "addr": 1884,
+   "hex": "0x075C"
+  },
+  "ADDR_TRIGGER_BYTE2": {
+   "addr": 1885,
+   "hex": "0x075D"
+  },
+  "ADDR_SUPPORT_BYTE1": {
+   "addr": 1893,
+   "hex": "0x0765"
+  },
+  "ADDR_SUPPORT_BYTE2": {
+   "addr": 1894,
+   "hex": "0x0766"
+  },
+  "ADDR_TRIGGER_BYTE": {
+   "addr": 1895,
+   "hex": "0x0767"
+  },
+  "ADDR_STAUTS_BYTE": {
+   "addr": 1896,
+   "hex": "0x0768"
+  },
+  "ADDR_AP_EC_LOGO_R": {
+   "addr": 1897,
+   "hex": "0x0769"
+  },
+  "ADDR_RGBKB_LEVEL_R": {
+   "addr": 1897,
+   "hex": "0x0769"
+  },
+  "ADDR_AP_EC_LOGO_G": {
+   "addr": 1898,
+   "hex": "0x076A"
+  },
+  "ADDR_RGBKB_LEVEL_G": {
+   "addr": 1898,
+   "hex": "0x076A"
+  },
+  "ADDR_AP_EC_LOGO_B": {
+   "addr": 1899,
+   "hex": "0x076B"
+  },
+  "ADDR_RGBKB_LEVEL_B": {
+   "addr": 1899,
+   "hex": "0x076B"
+  },
+  "ADDR_RGBKB_LEVEL_DEFAULT_R": {
+   "addr": 1900,
+   "hex": "0x076C"
+  },
+  "ADDR_RGBKB_LEVEL_DEFAULT_G": {
+   "addr": 1901,
+   "hex": "0x076D"
+  },
+  "ADDR_RGBKB_LEVEL_DEFAULT_B": {
+   "addr": 1902,
+   "hex": "0x076E"
+  },
+  "ADDR_RGBKB_MUSIC_NO": {
+   "addr": 1903,
+   "hex": "0x076F"
+  },
+  "ADDR_ROMID": {
+   "addr": 1905,
+   "hex": "0x0771"
+  },
+  "ADDR_ROMID2": {
+   "addr": 1906,
+   "hex": "0x0772"
+  },
+  "ADDR_BIOS_OEM_BYTE2": {
+   "addr": 1922,
+   "hex": "0x0782",
+   "evidence": "CML.GetDefaultMode(0x060018eb): single MyEcCtrl.Read(0x0782); default power mode byte, read-only"
+  },
+  "ADDR_PL1_SETTING_VALUE": {
+   "addr": 1923,
+   "hex": "0x0783"
+  },
+  "ADDR_PL2_SETTING_VALUE": {
+   "addr": 1924,
+   "hex": "0x0784"
+  },
+  "ADDR_PL4_SETTING_VALUE": {
+   "addr": 1925,
+   "hex": "0x0785"
+  },
+  "ADDR_L1_PWM_DEFAULT_MYFAN3": {
+   "addr": 1926,
+   "hex": "0x0786"
+  },
+  "ADDR_TimAP_TccOffset_Setting": {
+   "addr": 1926,
+   "hex": "0x0786"
+  },
+  "ADDR_L2_PWM_DEFAULT_MYFAN3": {
+   "addr": 1927,
+   "hex": "0x0787"
+  },
+  "ADDR_TimAP_FanSwitchSpeedT100mSec": {
+   "addr": 1927,
+   "hex": "0x0787"
+  },
+  "ADDR_L3_PWM_DEFAULT_MYFAN3": {
+   "addr": 1928,
+   "hex": "0x0788"
+  },
+  "ADDR_L1_PWM_DEFAULT_MYFAN2": {
+   "addr": 1929,
+   "hex": "0x0789"
+  },
+  "ADDR_L4_PWM_DEFAULT_MYFAN3": {
+   "addr": 1929,
+   "hex": "0x0789"
+  },
+  "ADDR_L2_PWM_DEFAULT_MYFAN2": {
+   "addr": 1930,
+   "hex": "0x078A"
+  },
+  "ADDR_L5_PWM_DEFAULT_MYFAN3": {
+   "addr": 1930,
+   "hex": "0x078A"
+  },
+  "ADDR_L3_PWM_DEFAULT_MYFAN2": {
+   "addr": 1931,
+   "hex": "0x078B"
+  },
+  "ADDR_MYFAN3_GPU_SETTING": {
+   "addr": 1931,
+   "hex": "0x078B"
+  },
+  "ADDR_L4_PWM_DEFAULT_MYFAN2": {
+   "addr": 1932,
+   "hex": "0x078C"
+  },
+  "ADDR_SINGLEKBL_ENABLE": {
+   "addr": 1932,
+   "hex": "0x078C"
+  },
+  "ADDR_AP_OEM_BYTE2": {
+   "addr": 1932,
+   "hex": "0x078C"
+  },
+  "ADDR_AP_EC_LOGO_CONFIRM": {
+   "addr": 1932,
+   "hex": "0x078C"
+  },
+  "ADDR_L5_PWM_DEFAULT_MYFAN2": {
+   "addr": 1933,
+   "hex": "0x078D"
+  },
+  "ADDR_SINGLEKBL_SUPPORTPOWER": {
+   "addr": 1934,
+   "hex": "0x078E"
+  },
+  "ADDR_SUPPORT_BYTE6": {
+   "addr": 1934,
+   "hex": "0x078E"
+  },
+  "ADDR_MYFANI_MIN_SPEED": {
+   "addr": 1950,
+   "hex": "0x079E",
+   "evidence": "MyFanManager_Intel/QC SetOfficeModeAdv_ExtraSpeed writes (office-mode fan extra speed) - Intel/QC family only"
+  },
+  "ADDR_MYFANI_MIN_TEMP": {
+   "addr": 1951,
+   "hex": "0x079F"
+  },
+  "ADDR_MYFANI_EXTRA_SPEED": {
+   "addr": 1952,
+   "hex": "0x07A0"
+  },
+  "ADDR_BIOS_OEM_BYTE3": {
+   "addr": 1955,
+   "hex": "0x07A3"
+  },
+  "ADDR_AP_BIOS_BYTE": {
+   "addr": 1956,
+   "hex": "0x07A4"
+  },
+  "ADDR_AP_OEM_BYTE3": {
+   "addr": 1957,
+   "hex": "0x07A5",
+   "evidence": "status byte; CML setters RMW proof: SetPowerLedStatus(0x060018ec) mask 0xFC val 1/2; SetFanQuietModeEnable(0x060018ed) mask 0xFB val 0x04; SetOverBoostMode(0x060018ee) mask 0xEF val 0x10; SetPowerStatus(0x060018ef) mask 0x7F val 0x80"
+  },
+  "ADDR_AP_OEM_BYTE4": {
+   "addr": 1958,
+   "hex": "0x07A6",
+   "evidence": "misc status byte; battery protection RMW mask 0x30 (long-life 0x00 / balanced 0x10 / workstation 0x20, dynamic capture); touchpad LED bit3 (mask 0xF7); mic-mute LED bit2 (mask 0xFB); MyFanManager.SetApExist plain write is Intel/QC family only. NOTE: table-reload AP-Exist is 0x0741, not this byte (MyEcCtrl.Set_APExistToEC 0x0600064d)."
+  },
+  "ADDR_BATTERYSAVER_PL1_DEFAULT_VALUE": {
+   "addr": 1959,
+   "hex": "0x07A7"
+  },
+  "ADDR_BATTERYSAVER_PL2_DEFAULT_VALUE": {
+   "addr": 1960,
+   "hex": "0x07A8"
+  },
+  "ADDR_BATTERYSAVER_PL4_DEFAULT_VALUE": {
+   "addr": 1961,
+   "hex": "0x07A9"
+  },
+  "ADDR_BATTERYSAVER_D_DEFAULT_VALUE": {
+   "addr": 1962,
+   "hex": "0x07AA"
+  },
+  "ADDR_AP_EC_LOGO": {
+   "addr": 1963,
+   "hex": "0x07AB"
+  },
+  "ADDR_MyFanCCI_Mode_Index": {
+   "addr": 1963,
+   "hex": "0x07AB"
+  },
+  "ADDR_MyFanCCI_Mode_Profile1": {
+   "addr": 1968,
+   "hex": "0x07B0"
+  },
+  "ADDR_MyFanCCI_Mode_Profile2": {
+   "addr": 1969,
+   "hex": "0x07B1"
+  },
+  "ADDR_MyFanCCI_Mode_Profile3": {
+   "addr": 1970,
+   "hex": "0x07B2"
+  },
+  "ADDR_BATTERY_CHARGE_LIMIT_UP": {
+   "addr": 1977,
+   "hex": "0x07B9"
+  },
+  "ADDR_AP_OEM_BYTE5": {
+   "addr": 1989,
+   "hex": "0x07C5",
+   "evidence": "status/control byte: SetGpuWhisperModeSwitch, SkipFanSafetyAbnormalProtection, SetEcFanControlRespective (all value=bool), SetBatteryLogo RMW bit0x40 (and 0xBF), lightbar effect writes"
+  },
+  "ADDR_AP_OEM_BYTE6": {
+   "addr": 1990,
+   "hex": "0x07C6"
+  },
+  "ADDR_AP_OEM_BYTE7": {
+   "addr": 1991,
+   "hex": "0x07C7"
+  },
+  "ADDR_AP_OEM_BYTE8": {
+   "addr": 1992,
+   "hex": "0x07C8"
+  },
+  "ADDR_BIOS_OEM_BYTE8": {
+   "addr": 1994,
+   "hex": "0x07CA"
+  },
+  "ADDR_COMPLEX_POWER_STATUS": {
+   "addr": 1996,
+   "hex": "0x07CC"
+  },
+  "ADDR_BATTERY_CHARGE_LIMIT_DOWN": {
+   "addr": 2000,
+   "hex": "0x07D0"
+  },
+  "ADDR_ModuleID_GPU": {
+   "addr": 2002,
+   "hex": "0x07D2"
+  },
+  "ADDR_ModuleID": {
+   "addr": 2003,
+   "hex": "0x07D3"
+  },
+  "ADDR_GAMING_TCC_OFFSET_DEFAULT_VALUE": {
+   "addr": 2008,
+   "hex": "0x07D8"
+  },
+  "ADDR_OFFICE_TCC_OFFSET_DEFAULT_VALUE": {
+   "addr": 2009,
+   "hex": "0x07D9"
+  },
+  "ADDR_TURBO_TCC_OFFSET_DEFAULT_VALUE": {
+   "addr": 2010,
+   "hex": "0x07DA"
+  },
+  "ADDR_LC_FAN_VALUE": {
+   "addr": 2022,
+   "hex": "0x07E6"
+  },
+  "ADDR_LC_PUMP_VALUE": {
+   "addr": 2023,
+   "hex": "0x07E7"
+  },
+  "ADDR_EC_DEFAULT_MODE": {
+   "addr": 2024,
+   "hex": "0x07E8",
+   "evidence": "base-class only: MyFanManager_RamFan1p5.Disable/SetDefaultMode/SetFanMode (0x06001993 family) all write 0x07E8=0 (xor r9d,r9d); CML path uses 0x0751 instead; do not write"
+  },
+  "ADDR_CHANGE_PORT_ID_WKD": {
+   "addr": 2043,
+   "hex": "0x07FB"
+  },
+  "ADDR_AP_OEM_SingleZone": {
+   "addr": 3328,
+   "hex": "0x0D00"
+  },
+  "ADDR_AP_MISCSWITCH2": {
+   "addr": 3407,
+   "hex": "0x0D4F"
+  },
+  "ADDR_CPU_FAN_TABLE_TEMP_UP0": {
+   "addr": 3840,
+   "hex": "0x0F00"
+  },
+  "ADDR_TABLE_F1_CPU_TEMP_UP0": {
+   "addr": 3840,
+   "hex": "0x0F00"
+  },
+  "ADDR_CPU_FAN_TABLE_TEMP_DOWN0": {
+   "addr": 3856,
+   "hex": "0x0F10"
+  },
+  "ADDR_TABLE_F1_CPU_TEMP_DOWN0": {
+   "addr": 3856,
+   "hex": "0x0F10"
+  },
+  "ADDR_CPU_FAN_TABLE_DUTY0": {
+   "addr": 3872,
+   "hex": "0x0F20"
+  },
+  "ADDR_TABLE_F1_DUTY0": {
+   "addr": 3872,
+   "hex": "0x0F20"
+  },
+  "ADDR_GPU_FAN_TABLE_TEMP_UP0": {
+   "addr": 3888,
+   "hex": "0x0F30"
+  },
+  "ADDR_TABLE_F1_GPU_TEMP_UP0": {
+   "addr": 3888,
+   "hex": "0x0F30"
+  },
+  "ADDR_GPU_FAN_TABLE_TEMP_DOWN0": {
+   "addr": 3904,
+   "hex": "0x0F40"
+  },
+  "ADDR_TABLE_F1_GPU_TEMP_DOWN0": {
+   "addr": 3904,
+   "hex": "0x0F40"
+  },
+  "ADDR_GPU_FAN_TABLE_DUTY0": {
+   "addr": 3920,
+   "hex": "0x0F50",
+   "evidence": "GFAN duty base 0x0F50+i raw=percent*2 (SetEcFanTable_Gpu 0x06001a0b); symmetric read sar1 in GetEcFanTable 0x06001a08"
+  },
+  "ADDR_TABLE_F2_CPU_TEMP_UP0": {
+   "addr": 3920,
+   "hex": "0x0F50",
+   "evidence": "F2/CPU UpT base 0x0F00+i degC (SetEcFanTable_Cpu 0x06001a0a)"
+  },
+  "ADDR_RAMFAN1P5_TABLE_STATUS1": {
+   "addr": 3933,
+   "hex": "0x0F5D",
+   "evidence": "handshake marker 0xFD; RefreshDefaultFanTable(0x06001a13); polled via IsReadyToRead(0x06001a12)"
+  },
+  "ADDR_RAMFAN1P5_TABLE_STATUS2": {
+   "addr": 3934,
+   "hex": "0x0F5E",
+   "evidence": "handshake marker 0xC9; RefreshDefaultFanTable(0x06001a13); polled via IsReadyToRead(0x06001a12)"
+  },
+  "ADDR_RAMFAN1P5_TABLE_CTRL": {
+   "addr": 3935,
+   "hex": "0x0F5F",
+   "evidence": "table-slot load command; RefreshDefaultFanTable(0x06001a13) writes 0x0F5F=slot then 0x0F5D=0xFD, 0x0F5E=0xC9; RefreshDefaultFanTableAll(0x06001a11) calls slots 2,3,1"
+  },
+  "ADDR_TABLE_F2_CPU_TEMP_DOWN0": {
+   "addr": 3936,
+   "hex": "0x0F60"
+  },
+  "ADDR_TABLE_F2_DUTY0": {
+   "addr": 3952,
+   "hex": "0x0F70"
+  },
+  "ADDR_TABLE_F2_GPU_TEMP_UP0": {
+   "addr": 3968,
+   "hex": "0x0F80"
+  },
+  "ADDR_TABLE_F2_GPU_TEMP_DOWN0": {
+   "addr": 3984,
+   "hex": "0x0F90"
+  },
+  "ADDR_TABLE_F3_CPU_TEMP_UP0": {
+   "addr": 4000,
+   "hex": "0x0FA0"
+  },
+  "ADDR_TABLE_F3_CPU_TEMP_DOWN0": {
+   "addr": 4016,
+   "hex": "0x0FB0"
+  },
+  "ADDR_TABLE_F3_DUTY0": {
+   "addr": 4032,
+   "hex": "0x0FC0"
+  },
+  "ADDR_TABLE_F3_GPU_TEMP_UP0": {
+   "addr": 4048,
+   "hex": "0x0FD0"
+  },
+  "ADDR_TABLE_F3_GPU_TEMP_DOWN0": {
+   "addr": 4064,
+   "hex": "0x0FE0"
+  },
+  "ecOEM_EC_VER": {
+   "addr": 1108,
+   "hex": "0x0454"
+  },
+  "BIOSFuncReg": {
+   "addr": 1142,
+   "hex": "0x0476"
+  },
+  "ecOEM_SUB_VER2": {
+   "addr": 1149,
+   "hex": "0x047D"
+  },
+  "ecPowSource": {
+   "addr": 1168,
+   "hex": "0x0490"
+  },
+  "ecBt1Temperature": {
+   "addr": 1186,
+   "hex": "0x04A2"
+  },
+  "ecBt1RSOC": {
+   "addr": 1195,
+   "hex": "0x04AB"
+  },
+  "SmartBalance": {
+   "addr": 1964,
+   "hex": "0x07AC",
+   "evidence": "MyFanManager_RamFan1p5.EnableOrDisableSmartBalance (0x0600198b): enable = Read(0x7AC) -> or 0x02 -> Write; disable = Read -> and 0xFD -> Write. bit1 = smart balance on. ClearSmartBalanceEnable (0x0600198c) same mask family. Also persists a registry key (SmartBalance)."
+  },
+  "AP_SSDTempr": {
+   "addr": 2001,
+   "hex": "0x07D1"
+  },
+  "PowerLight_LEDPWM": {
+   "addr": 2040,
+   "hex": "0x07F8"
+  },
+  "EC_Color_Calibration_Support": {
+   "addr": 3406,
+   "hex": "0x0D4E"
+  }
+ },
+ "static_re_evidence": {
+  "source": "gcu-runtime-prepared-map.json + gcu_ec_write_sites.json + GCUService.unmapped.exe",
+  "document": "JIAOLONG_EC_MEMORY_MAP.md"
+ }
+}

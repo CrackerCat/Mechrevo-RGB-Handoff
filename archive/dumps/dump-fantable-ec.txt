@@ -1,0 +1,30 @@
+
+====================================================================================================
+MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.GetEcFanTable
+  token=0x06001a08  signature=MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.GetEcFanTable(MyControlCenter.MyFan.FanTable.CustomizeTable ByRef)
+  native=0x7fff40f89e30  hotSize=1405  codeBytes=1407
+  direct calls to EC transports: 8
+-- end MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.GetEcFanTable (321 instructions) --
+
+====================================================================================================
+MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.SetEcFanTable
+  token=0x06001a09  signature=MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.SetEcFanTable(MyControlCenter.MyFan.FanTable.CustomizeTable)
+  native=0x7fff40f8a3d0  hotSize=1312  codeBytes=1314
+  direct calls to EC transports: 8
+-- end MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.SetEcFanTable (295 instructions) --
+
+====================================================================================================
+MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.SetEcFanTable_Cpu
+  token=0x06001a0a  signature=MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.SetEcFanTable_Cpu(MyControlCenter.MyFan.FanTable.CustomizeTable)
+  native=0x7fff40f8a910  hotSize=614  codeBytes=615
+  direct calls to EC transports: 4
+-- end MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.SetEcFanTable_Cpu (150 instructions) --
+
+====================================================================================================
+MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.SetEcFanTable_Gpu
+  token=0x06001a0b  signature=MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.SetEcFanTable_Gpu(MyControlCenter.MyFan.FanTable.CustomizeTable)
+  native=0x7fff40f8aba0  hotSize=614  codeBytes=615
+  direct calls to EC transports: 4
+-- end MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.SetEcFanTable_Gpu (150 instructions) --
+
+-- selected 4 method(s) --

@@ -1,0 +1,9 @@
+
+====================================================================================================
+MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.SetEcFanTable_Cpu
+  token=0x06001a0a  signature=MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.SetEcFanTable_Cpu(MyControlCenter.MyFan.FanTable.CustomizeTable)
+  native=0x7fff40f8a910  hotSize=614  codeBytes=615
+  direct calls to EC transports: 4
+-- end MyControlCenter.MyFan.FanTable.FanTable_Manager1p5_CML.SetEcFanTable_Cpu (150 instructions) --
+
+-- selected 1 method(s) --

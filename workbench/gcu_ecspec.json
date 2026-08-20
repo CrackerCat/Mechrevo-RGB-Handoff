@@ -1,0 +1,375 @@
+{
+  "sources": [
+    "GCUService.exe metadata/signatures",
+    "Define.ECSpec and RamFan ECSpec static constants",
+    "installed UserPofiles and UserFanTables JSON",
+    "ACPIDriverDll.dll exports",
+    "passive DeviceIoControl trace",
+    "UEFI_Firmware.dll exports and Win32 firmware-variable APIs",
+    "Control Center zh-CN UI resources"
+  ],
+  "scope": {
+    "ec_address_space": "0x0000-0x0FFF",
+    "ec_size_bytes": 4096,
+    "static_catalog_symbols": 169,
+    "static_catalog_unique_addresses": 143,
+    "warning": "The static catalog is shared across many OEM projects. A named address is not automatically supported or writable on ProjectID 0x1A.",
+    "full_schema": "gcu_control_schema.json",
+    "flat_addr_catalog": "ec_map.json"
+  },
+  "this_machine": {
+    "model": "Mechrevo X6DR55",
+    "ProjectID": 26,
+    "ProjectID_hex": "0x1A",
+    "RGBKB_Type": "SingleZone",
+    "RGBKB_Solution": "EC",
+    "fan_table_family": "RamFan1p5",
+    "comment": "No ITE 048D path; control traffic reaches ACPIDriverDll and the ACPIDriver device."
+  },
+  "transport": {
+    "device": "\\\\.\\ACPIDriver",
+    "native_dll": "ACPIDriverDll.dll",
+    "settling_delay_ms": 6,
+    "ioctl": {
+      "CMREAD": "0x9C40A480",
+      "CMWRITE": "0x9C40A484",
+      "ECREAD": "0x9C40A488",
+      "ECWRITE": "0x9C40A48C",
+      "MMREADB": "0x9C40A490",
+      "MMREADD": "0x9C40A494",
+      "MMWRITEB": "0x9C40A498",
+      "MMWRITED": "0x9C40A49C",
+      "PEREAD": "0x9C40A4A0",
+      "PEWRITE": "0x9C40A4A4",
+      "IOREAD": "0x9C40A4C0",
+      "IOWRITE": "0x9C40A4C4",
+      "INIOREAD": "0x9C40A4C8",
+      "INIOWRITE": "0x9C40A4CC",
+      "TMPREAD1": "0x9C40A4D0",
+      "TMPREAD2": "0x9C40A4D4",
+      "TMPREAD3": "0x9C40A4D8",
+      "TMPWRITE1": "0x9C40A4DC",
+      "TMPWRITE2": "0x9C40A4E0",
+      "TMPWRITE3": "0x9C40A4E4",
+      "SMAPCTABLE": "0x9C40A500",
+      "CUSTOMCTL": "0x9C40A504"
+    },
+    "observed_ec_read_layout": {
+      "input": ["u32 address"],
+      "output": ["u32 value"],
+      "evidence": "GCUService repeatedly read 0x07CC and received 0x81 through IOCTL 0x9C40A488."
+    },
+    "observed_ec_write_layout": {
+      "input": ["u32 address", "u32 value"],
+      "evidence": "All 21 writes in control-capture-20260820-100548.jsonl used IOCTL 0x9C40A48C and returned success."
+    },
+    "uefi_firmware": {
+      "dll": "UEFI_Firmware.dll",
+      "exports": ["ReadUefi", "ReadUefiExt", "ReadUefiGPU", "WriteUefi", "WriteUefiExt"],
+      "write_abi": ["i32 start_offset", "i32 end_offset", "u8* data"],
+      "variable_size_bytes": 512,
+      "win32_apis": ["GetFirmwareEnvironmentVariableW", "GetFirmwareEnvironmentVariableExW", "SetFirmwareEnvironmentVariableW", "SetFirmwareEnvironmentVariableExW"]
+    }
+  },
+  "support_and_status_bits": {
+    "0x0765_SUPPORT_BYTE1": {
+      "AirplaneMode": "0x01",
+      "GPS": "0x02",
+      "OC": "0x04",
+      "MacroKey": "0x08",
+      "KeyboardShortcut": "0x10",
+      "WinLock": "0x20",
+      "LightBar": "0x40",
+      "FanBoost": "0x80"
+    },
+    "0x0766_SUPPORT_BYTE2": {
+      "SilentMode": "0x01",
+      "USBCharger": "0x02",
+      "RGBKeyboard": "0x04",
+      "MyBat": "0x40"
+    },
+    "0x0767_TRIGGER_BYTE": {
+      "WinLock": "0x01",
+      "LightBar": "0x02",
+      "FanBoost": "0x04",
+      "SilentMode": "0x08",
+      "RGBKeyboard": "0x20",
+      "RGBLogo": "0x40",
+      "WelcomeOn": "0x80"
+    },
+    "0x0768_STATUS_BYTE": {
+      "WinLock": "0x01",
+      "Breathing": "0x02",
+      "FanBoost": "0x04",
+      "MacroKey": "0x08",
+      "MyBatPower": "0x10"
+    },
+    "0x0751_MYFAN_CONTROL": {
+      "Normal": "0x00",
+      "Turbo": "0x10",
+      "FanBoost": "0x40",
+      "UserFan": "0x80",
+      "UserLevel1To5": ["0x81", "0x82", "0x83", "0x84", "0x85"]
+    }
+  },
+  "additional_ec_symbols_recovered_from_non_ADDR_fields": {
+    "ecOEM_EC_VER": "0x0454",
+    "BIOSFuncReg": "0x0476",
+    "ecOEM_SUB_VER2": "0x047D",
+    "ecPowSource": "0x0490",
+    "ecBt1Temperature": "0x04A2",
+    "ecBt1RSOC": "0x04AB",
+    "SmartBalance": "0x07AC",
+    "AP_SSDTempr": "0x07D1",
+    "PowerLight_LEDPWM": "0x07F8",
+    "EC_Color_Calibration_Support": "0x0D4E"
+  },
+  "structures": {
+    "ramfan1p5_ec_table": {
+      "CPU_UpT": { "base": "0x0F00", "count": 16, "element": "u8 temperature_C" },
+      "CPU_DownT": { "base": "0x0F10", "count": 16, "element": "u8 temperature_C" },
+      "CPU_Duty": { "base": "0x0F20", "count": 16, "element": "u8 duty_percent" },
+      "GPU_UpT": { "base": "0x0F30", "count": 16, "element": "u8 temperature_C" },
+      "GPU_DownT": { "base": "0x0F40", "count": 16, "element": "u8 temperature_C" },
+      "GPU_Duty": { "base": "0x0F50", "count": 16, "element": "u8 duty_percent" },
+      "reserved": ["0x0F5C"],
+      "status1": "0x0F5D",
+      "status2": "0x0F5E",
+      "control": "0x0F5F",
+      "json_record_layout": ["u32 ID", "u8 UpT", "u8 DownT", "u8 Duty"],
+      "status": "Layout and preset contents confirmed statically; writes remain unverified on this machine."
+    },
+    "smart_apc_table": {
+      "transport": "IOCTL 0x9C40A500, not ordinary ECWRITE",
+      "layout": "Sequential, nine bytes",
+      "fields": [
+        "u8 PL1",
+        "u8 PL2",
+        "u8 PL4",
+        "u8 TccOffset",
+        "u8 ConfigurableTGP",
+        "u8 DynamicBoost",
+        "u8 TargetTemperature",
+        "u8 DefaultTGP",
+        "u8 DynamicBoostCpuTdp"
+      ]
+    },
+    "power_profile": {
+      "root_fields": [
+        "ProfileName",
+        "OperatingMode",
+        "Extreme",
+        "Silent",
+        "SmartBalance",
+        "OverClockingEnabled",
+        "MemoryOverClockingEnabled"
+      ],
+      "CPU_fields": [
+        "PL1",
+        "PL2",
+        "PL4",
+        "AmdSPL",
+        "AmdSPPT",
+        "AmdFPPT",
+        "AmdTccTarget",
+        "TccOffset",
+        "TemperatureWall",
+        "TempWallTarget"
+      ],
+      "GPU_fields": [
+        "ConfigurableTGPSwitch",
+        "ConfigurableTGPTarget",
+        "DynamicBoostSwitch",
+        "DynamicBoost",
+        "DynamicBoostTotalProcessingPowerTarget",
+        "CoreClockOffsetOC",
+        "MemoryClockOffsetOC",
+        "TargetTemperature",
+        "WhisperModeSwitch"
+      ],
+      "FAN_fields": ["TableName", "FanSwitchSpeedEnabled", "FanSwitchSpeed"],
+      "installed_profile_observations": {
+        "AmdSPL_values": [35, 50, 55, 75],
+        "AmdSPPT_values": [45, 75, 85],
+        "AmdFPPT_values": [50, 90, 95],
+        "ConfigurableTGP_switch_values": [0, 1],
+        "ConfigurableTGP_target_values": [0, 55],
+        "DynamicBoost_switch_values": [0, 1],
+        "DynamicBoost_values": [0, 15, 25],
+        "Fan_tables": ["M1T1", "M2T1", "M3T1", "M4T1"]
+      }
+    },
+    "battery_protection2": {
+      "ui_modes": {
+        "long_battery_life": {
+          "resource": "strBatteryPerformance / 长效",
+          "managed_enum": "PERFORMANCEDMODE",
+          "value": 0
+        },
+        "balanced": {
+          "resource": "strBatteryBalanced / 均衡",
+          "managed_enum": "BALANCEDMODE",
+          "value": 1
+        },
+        "workstation": {
+          "resource": "strBatteryHealthy / 工作站",
+          "managed_enum": "HEALTHYMODE",
+          "value": 2
+        }
+      },
+      "hardware_mode": {
+        "address": "0x07A6",
+        "mask": "0x30",
+        "encoding": "RMW: (old & ~0x30) | (mode << 4)",
+        "observed_values": {
+          "long_battery_life": "0x09",
+          "balanced": "0x19",
+          "workstation": "0x29"
+        }
+      },
+      "internal_commands": {
+        "GET": 0,
+        "CHARGING_UP_LIMIT": 1,
+        "CHARGING_DOWN_LIMIT": 2,
+        "RECOVERY": 3,
+        "TYPE_C_ADAPTOR_PRIORITY_SWITCH_ON": 4,
+        "TYPE_C_ADAPTOR_PRIORITY_SWITCH_OFF": 5
+      },
+      "unused_by_captured_mode_changes": {
+        "upper_threshold_candidate": "0x07B9",
+        "lower_threshold_candidate": "0x07D0"
+      },
+      "status": "The UI exposes three presets, not a free charging-limit control. Captured preset changes touched only 0x07A6."
+    },
+    "singlezone_saved_effect": {
+      "purpose": "Control-center state object, not a raw EC packet",
+      "layout": [
+        "u8 save_effect",
+        "bool bSaved",
+        "i32 MonochromeIndex",
+        "i32 ManualIndex1..6",
+        "i32 ManualInterval",
+        "i32 BreathingIndex",
+        "RGBKB_Color UserDefineColor"
+      ]
+    }
+  },
+  "x6dr55_controls": {
+    "validated_writes": {
+      "keyboard_rgb": {
+        "operation": [
+          "write 0x0769 = R level 0..50",
+          "write 0x076A = G level 0..50",
+          "write 0x076B = B level 0..50",
+          "RMW 0x0767 |= 0x20"
+        ]
+      },
+      "keyboard_brightness": {
+        "address": "0x078C",
+        "encoding": "RMW preserving low nibble: (old & 0x0F) | (level << 5) | 0x10",
+        "captured_values": ["0x50", "0x90"]
+      },
+      "keyboard_rainbow": {
+        "operation": "Write RGB levels to zero, then RMW trigger bit 0x20."
+      },
+      "keyboard_power": {
+        "state": "0x078C bit 0x02; 1=off, 0=on",
+        "off_sequence": [
+          "read/rewrite 0x0767 unchanged",
+          "read/rewrite 0x07C5 unchanged (observed 0x20)",
+          "RMW 0x078C |= 0x02 (observed 0x80 -> 0x82)"
+        ],
+        "on_sequence": [
+          "RMW 0x078C &= ~0x02 (observed 0x82 -> 0x80)",
+          "read/rewrite 0x0767 unchanged",
+          "read/rewrite 0x07C5 unchanged",
+          "rewrite saved RGB 0x0769..0x076B",
+          "RMW 0x0767 |= 0x20"
+        ]
+      },
+      "battery_health": {
+        "address": "0x07A6",
+        "operation": "RMW mask 0x30 with mode 0/1/2 shifted left four bits"
+      },
+      "shutdown_usb_power": {
+        "address": "0x0767",
+        "operation": "RMW bit 0x10; 1=enabled, 0=disabled"
+      },
+      "ac_recovery": {
+        "address": "0x0726",
+        "operation": "RMW bit 0x08; 1=enabled, 0=disabled",
+        "constraint": "Mutually exclusive with shutdown USB power"
+      },
+      "fan_boost": {
+        "operation": "RMW 0x0751 bit 0x40 only."
+      },
+      "fan_mode_and_duty": {
+        "evidence": "User-verified on this X6DR55 through the Linux inou_ec driver.",
+        "operation": [
+          "write 0x0751 mode 0x00/0x10/0x40/0x80/0x81..0x85",
+          "manual duty: write 0x0751 = 0x80",
+          "write 0x075B = left_percent * 2",
+          "write 0x075C = right_percent * 2"
+        ]
+      }
+    },
+    "observed_without_hardware_write": {
+      "high_performance_power_mode": "Both off/on marker intervals had no EC, SMAPC, UEFI or firmware-variable write; treat as Windows power-plan state.",
+      "deep_sleep_off": "No hardware write observed. Only the off state was captured, so the protocol remains unresolved."
+    },
+    "validated_reads": {
+      "fan_mode_and_flags": "0x0751",
+      "fan_duty_raw_divide_by_2": ["0x075B", "0x075C"],
+      "left_fan_rpm": ["0x0464 high", "0x0465 low"],
+      "right_fan_rpm": ["0x046C high", "0x046B low"],
+      "project_id": "0x0740",
+      "complex_power_status": "0x07CC"
+    },
+    "static_candidates_requiring_dynamic_capture": {
+      "amd_power_limits": ["0x07A7", "0x07A8", "0x07A9"],
+      "gpu_power": ["0x0743", "0x0744", "0x0745", "0x0746"],
+      "platform_mode": ["0x07CC", "0x07E8", "0x07AC"],
+      "deep_sleep": {
+        "ui_fields": ["DeepSleep", "DeepSleepTime", "SelectedTime"],
+        "registry_state": "SOFTWARE\\OEM\\GamingCenter2\\MySetting\\DeepSleep",
+        "candidate_payload": ["Action", "Mins"],
+        "next_capture": "Toggle on, change at least two time values, then toggle off."
+      }
+    }
+  },
+  "managed_trace_targets": {
+    "MyECIO.MyEcCtrl.Read": "0x0600062A",
+    "MyECIO.MyEcCtrl.Write": "0x0600062B",
+    "MyECIO.MyEcCtrl.SetCustomModetoEC": "0x0600064C",
+    "MyControlCenter.WMIEC.WMIReadECRAM": "0x06001482",
+    "MyControlCenter.WMIEC.WMIWriteECRAM": "0x06001483",
+    "SingleZone.SetPowerDisable_EC": "0x06001734",
+    "SingleZone.SetBrightness_EC": "0x06001735",
+    "SingleZone.SetRGBLevel": "0x06001755",
+    "SingleZone.ReadECRAM": "0x06001761",
+    "SingleZone.WriteECRAM": "0x06001762",
+    "RamFan1p5.SetFanMode": "0x060019AE",
+    "RamFan1p5.SetPL1Value": "0x060019B3",
+    "RamFan1p5.SetPL2Value": "0x060019B4",
+    "RamFan1p5.SetPL4Value": "0x060019B5",
+    "RamFan1p5.SetPowerLedStatus": "0x060019BE",
+    "RamFan1p5.SetFanTableThread": "0x060019D0",
+    "RamFan1p5.SetOperatingModeProfileIndex": "0x060019D5",
+    "RamFan1p5.SetModeSwitchChange": "0x060019D9",
+    "BatteryProtection2.SetBatteryChargingLimit_Up": "0x06000A7A",
+    "BatteryProtection2.SetBatteryChargingLimit_Down": "0x06000A7C",
+    "BatteryProtection2.SetHealthProtectionHigh": "0x06000A76",
+    "BatteryProtection2.SetHealthProtectionMiddle": "0x06000A77",
+    "BatteryProtection2.SetHealthProtectionLow": "0x06000A78",
+    "note": "Tokens identify CLR methods in this exact GCUService build. The native IOCTL hook remains the authoritative hardware trace."
+  },
+  "not_plain_ec_ram": {
+    "SmartApcTable": "Dedicated IOCTL 0x9C40A500",
+    "BIOS_RAM_and_iGPU_only": "WMI methods",
+    "GPU_clock_offsets_and_some_DynamicBoost_controls": "NVIDIA APIs and overclocking objects may be involved",
+    "high_performance_power_mode": "Captured off/on without EC, SMAPC, UEFI or firmware-variable writes; it is a Windows power-plan option.",
+    "display_profiles": "ICC/registry/application state",
+    "firmware_settings": "UEFI_Firmware.dll was loaded during the capture but no UEFI or firmware-variable call was made by the tested actions.",
+    "warning": "Do not assign an EC address to a UI field unless ECWRITE or a before/after EC change proves it."
+  }
+}

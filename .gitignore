@@ -1,0 +1,14 @@
+# kernel build artifacts
+linux-driver/*.ko
+linux-driver/*.o
+linux-driver/*.mod*
+linux-driver/.*.cmd
+linux-driver/Module.symvers
+linux-driver/modules.order
+linux-driver/.tmp_versions/
+# python cache
+__pycache__/
+*.pyc
+# large runtime captures (track metadata, ignore raw dumps if needed)
+# workbench/GCUService.live.bin
+# workbench/GCUService.unmapped.exe
