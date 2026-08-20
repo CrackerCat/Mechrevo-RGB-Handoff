@@ -35,7 +35,16 @@ def w(name, val):
         (SYSFS / name).write_text(str(val)+"\n")
         return None
     except PermissionError:
-        return "need root — add sudoers or run niri with pkexec"
+        # Try privilege escalation via pkexec (polkit dialog) or sudo -n
+        for cmd in (["pkexec","tee",str(SYSFS / name)], ["sudo","-n","tee",str(SYSFS / name)]):
+            try:
+                proc = subprocess.run(cmd, input=str(val)+"\n", text=True,
+                                      capture_output=True, timeout=10)
+                if proc.returncode == 0:
+                    return None
+            except Exception:
+                continue
+        return "need root — run: pkexec python3 niri_mechrevo.py <cmd>  or  sudo visudo add NOPASSWD for /sys/bus/acpi/devices/INOU0000:*/"
     except Exception as e:
         return str(e)
 
