@@ -70,15 +70,9 @@ def cmd_status(args):
     return 0
 
 def cmd_gui(args):
-    # spawn the PyQt5 GUI (floating window rule in niri)
+    # GUI now runs as user and escalates per-write via sudo -n/pkexec
     gui = Path(__file__).with_name("mechrevo_gui.py")
-    # niri will float it via window rule; just spawn
-    # Use sudo -E if not root
-    if SYSFS and not os.access(SYSFS / "fan_mode", os.W_OK):
-        # try pkexec
-        subprocess.Popen(["pkexec","python3",str(gui)])
-    else:
-        subprocess.Popen(["python3",str(gui)])
+    subprocess.Popen(["python3",str(gui)])
     return 0
 
 def cmd_fanboost_toggle(args):

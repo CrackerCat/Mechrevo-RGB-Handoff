@@ -5,15 +5,16 @@ Mechrevo X6DR55 Control Center — PyQt5 GUI for inou_ec (structured EC only)
 - No raw EC address is ever exposed. All writes go via decoded sysfs
   attributes provided by inou_ec (inou_ec.h). See JIAOLONG_EC_MEMORY_MAP.md
 - Requires inou_ec.ko loaded and sysfs at /sys/bus/acpi/devices/INOU0000:*/
-  Writes need root: run via `sudo -E python3 mechrevo_gui.py` or pkexec.
+  GUI runs as user; writes escalate via sudo -n (if /etc/sudoers.d/mechrevo
+  installed) or pkexec dialog. No need for sudo -E which breaks Wayland.
 - Niri integration: add to ~/.config/niri/binds.kdl:
-    Mod+M { spawn "sudo" "-E" "python3" "/path/to/mechrevo_gui.py"; }
-  Or spawn as floating window via window rule in rules.kdl.
+    Mod+M { spawn "python3" "/path/to/mechrevo_gui.py"; }
 
 Tested on niri 26.04 + PyQt5 + CachyOS.
 """
 import sys
 import os
+import subprocess
 from pathlib import Path
 
 # Ensure Wayland for niri if not set
@@ -53,7 +54,16 @@ def write_attr(dev, name, value):
         (dev / name).write_text(str(value) + "\n")
         return None
     except PermissionError:
-        return "Permission denied — run with sudo / pkexec"
+        # Escalate via sudo -n (passwordless if sudoers installed) or pkexec
+        for cmd in (["sudo","-n","tee",str(dev / name)], ["pkexec","tee",str(dev / name)]):
+            try:
+                proc = subprocess.run(cmd, input=str(value)+"\n", text=True,
+                                      capture_output=True, timeout=10)
+                if proc.returncode == 0:
+                    return None
+            except Exception:
+                continue
+        return "Permission denied — install /etc/sudoers.d/mechrevo or run via pkexec"
     except Exception as e:
         return str(e)
 

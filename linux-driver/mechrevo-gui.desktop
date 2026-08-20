@@ -1,7 +1,7 @@
 [Desktop Entry]
 Name=Mechrevo Control Center
 Comment=Structured control for JIAOLONG X6DR55 (inou_ec)
-Exec=pkexec env DISPLAY=$DISPLAY XAUTHORITY=$XAUTHORITY QT_QPA_PLATFORM=wayland python3 /run/media/pp/788C54B75C867274/Mechrevo-RGB-Handoff/linux-driver/mechrevo_gui.py
+Exec=python3 /run/media/pp/788C54B75C867274/Mechrevo-RGB-Handoff/linux-driver/mechrevo_gui.py
 Icon=computer
 Terminal=false
 Type=Application
