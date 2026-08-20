@@ -1,6 +1,6 @@
-// Mechrevo X6DR55 — niri integration for inou_ec 0.7
+// Mechrevo X6DR55 - niri integration for inou_ec 0.7
 // Include via: include "mechrevo.kdl" in ~/.config/niri/config.kdl
-// Requires: inou_ec.ko loaded, python-pyqt5, libnotify (notify-send)
+// Requires: inou_ec.ko loaded, python-pyqt5, libnotify
 
 binds {
     // Control Center GUI (floating)
@@ -13,14 +13,10 @@ binds {
     Mod+Ctrl+S { spawn "python3" "/run/media/pp/788C54B75C867274/Mechrevo-RGB-Handoff/linux-driver/niri_mechrevo.py" "smart-toggle"; }
 }
 
-window-rules {
+window-rule {
     // Make Mechrevo GUI floating, centered
-    window-rule {
-        match app-id="mechrevo-gui"
-        open-floating true
-        default-column-width { proportion 0.6; }
-        default-window-height { proportion 0.7; }
-    }
-    // Optional: dim behind
-    // layer-rule { match namespace="mechrevo" ... }
+    match app-id="mechrevo-gui"
+    open-floating true
+    default-column-width { proportion 0.6; }
+    default-window-height { proportion 0.7; }
 }
