@@ -35,8 +35,8 @@ def w(name, val):
         (SYSFS / name).write_text(str(val)+"\n")
         return None
     except PermissionError:
-        # Try privilege escalation via pkexec (polkit dialog) or sudo -n
-        for cmd in (["pkexec","tee",str(SYSFS / name)], ["sudo","-n","tee",str(SYSFS / name)]):
+        # Try sudo -n first (passwordless via /etc/sudoers.d/mechrevo), then pkexec
+        for cmd in (["sudo","-n","tee",str(SYSFS / name)], ["pkexec","tee",str(SYSFS / name)]):
             try:
                 proc = subprocess.run(cmd, input=str(val)+"\n", text=True,
                                       capture_output=True, timeout=10)
@@ -44,7 +44,7 @@ def w(name, val):
                     return None
             except Exception:
                 continue
-        return "need root — run: pkexec python3 niri_mechrevo.py <cmd>  or  sudo visudo add NOPASSWD for /sys/bus/acpi/devices/INOU0000:*/"
+        return "need root — install: sudo cp mechrevo.sudoers.example /etc/sudoers.d/mechrevo && sudo sed -i s/pp/$USER/g /etc/sudoers.d/mechrevo && sudo chmod 440 /etc/sudoers.d/mechrevo; or run pkexec"
     except Exception as e:
         return str(e)
 

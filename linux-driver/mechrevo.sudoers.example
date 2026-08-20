@@ -8,4 +8,10 @@ pp ALL=(ALL) NOPASSWD: /usr/bin/python3 /run/media/pp/788C54B75C867274/Mechrevo-
 pp ALL=(ALL) NOPASSWD: /usr/bin/python3 /home/pp/.config/niri/scripts/niri_mechrevo.py *
 pp ALL=(ALL) NOPASSWD: /usr/bin/python3 /home/pp/.config/niri/scripts/mechrevo_gui.py
 # Alternative: allow direct tee to sysfs (covers manual echo)
-pp ALL=(ALL) NOPASSWD: /usr/bin/tee /sys/bus/acpi/devices/INOU0000\:00/*
+pp ALL=(ALL) NOPASSWD: /usr/bin/tee /sys/bus/acpi/devices/INOU0000:00/*
+pp ALL=(ALL) NOPASSWD: /usr/bin/tee /sys/bus/acpi/devices/INOU0000:00/fan_mode
+pp ALL=(ALL) NOPASSWD: /usr/bin/tee /sys/bus/acpi/devices/INOU0000:00/quiet_mode
+pp ALL=(ALL) NOPASSWD: /usr/bin/tee /sys/bus/acpi/devices/INOU0000:00/smart_balance
+pp ALL=(ALL) NOPASSWD: /usr/bin/tee /sys/bus/acpi/devices/INOU0000:00/battery_health
+pp ALL=(ALL) NOPASSWD: /usr/bin/tee /sys/bus/acpi/devices/INOU0000:00/fan_*
+pp ALL=(ALL) NOPASSWD: /usr/bin/tee /sys/bus/acpi/devices/INOU0000:00/*
